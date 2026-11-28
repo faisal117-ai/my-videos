@@ -26,6 +26,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 12. Distant armies/crowds (a long row of tiny soldiers with banners, no single figure standing out, no faces) are FINE in
    pictures and thumbnails even in a prophet's story (user, 27 Nov): nobody will take them for the prophet.
 13. NO dark/calm first frames (tested 27–28 Nov: stars calm hook 17.8 % stayed vs bright 28–30 %). First frame stays bright, bold hook text.
+14. FILMS: background sound 12 dB under the voice with the low rumble cut (`tools/mix.py <dir> <mp4> 12`); measure voice vs
+   bed before showing any film (user 28 Nov: Ibrahim film 'so much noise'). I cannot hear audio, so always measure it.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.

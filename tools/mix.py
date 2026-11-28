@@ -23,11 +23,13 @@ def main() -> None:
     d = Path(sys.argv[1])
     video = Path(sys.argv[2])
     offset = float(sys.argv[3]) if len(sys.argv) > 3 else 5.0
+    # Films (user 28 Nov: "so much noise"): pass offset 12 and the bed loses its low rumble below 150 Hz.
+    hp = ",highpass=f=150" if offset >= 10 else ""
     voice, bed = d / "assets/narration.wav", d / "assets/ambience.wav"
     gain = (lufs(voice) - offset) - lufs(bed)
     tmp = video.with_suffix(".mix.mp4")
     pre = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[v1][v2];"
-           f"[2:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain:.2f}dB[bed];"
+           f"[2:a]aresample=48000,aformat=channel_layouts=stereo,volume={gain:.2f}dB{hp}[bed];"
            f"[bed][v1]sidechaincompress=threshold=0.05:ratio=2.5:attack=20:release=250:makeup=1[duck];"
            f"[v2][duck]amix=inputs=2:normalize=0:duration=longest,afade=t=in:st=0:d=0.05")
     # Two-pass loudnorm: measure the whole mix, then apply one fixed (linear) gain. Single-pass
