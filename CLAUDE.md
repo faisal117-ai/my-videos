@@ -28,6 +28,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 13. NO dark/calm first frames (tested 27–28 Nov: stars calm hook 17.8 % stayed vs bright 28–30 %). First frame stays bright, bold hook text.
 14. FILMS: background sound 12 dB under the voice with the low rumble cut (`tools/mix.py <dir> <mp4> 12`); measure voice vs
    bed before showing any film (user 28 Nov: Ibrahim film 'so much noise'). I cannot hear audio, so always measure it.
+15. Respectful wording about the Prophet ﷺ and all prophets: never words like 'mocked' / 'مذاق اڑایا' for what was done or said
+   to them; report neutrally ('a woman said…', 'کہا'). (user, 29 Nov)
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.

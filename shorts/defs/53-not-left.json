@@ -2,7 +2,7 @@
  "id": "53-not-left",
  "lines": [
   "Feel like Allah left you? Listen.",
-  "When revelation paused, a woman mocked the Prophet, sallallahu alayhi wa sallam: your Lord has left you. Then Allah sent this:",
+  "When revelation paused, a woman said to the Prophet, sallallahu alayhi wa sallam: your Lord has left you. Then Allah sent this:",
   "Your Lord has not taken leave of you, nor has He detested you.",
   "Not left. Not forgotten.",
   "The same Lord is yours. He has not left you. Send this to someone who needs it."
@@ -19,8 +19,8 @@
    "reveal": false
   },
   {
-   "text": "When revelation paused, a woman mocked the Prophet ﷺ.",
-   "ur": "جب وحی رکی تو ایک عورت نے نبی ﷺ کا مذاق اڑایا",
+   "text": "When revelation paused, a woman said: “Your Lord has left you.”",
+   "ur": "جب وحی رکی تو ایک عورت نے کہا: آپ کے رب نے آپ کو چھوڑ دیا",
    "mood": {
     "warm": 0.12,
     "cool": 0
