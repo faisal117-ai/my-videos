@@ -391,3 +391,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
   Mon 7: 10 Badr: the dua before the battle (8:9; Muslim) → film | 16 3:139 do not lose heart
   Films: Battles of Islam EP 1 Badr, EN Sat 5 / UR Sun 6 17:00 (film-guidelines, mix.py 12, Quran first).
   Bright style (rule 13), hook ≤ 6–8 words, hook → verse fast, Arabic RTL fixed, covers 1000 ms.
+- 29 Nov: Wed 2 Dec Shorts built: 52-king (2:258, 27.6 s, hook 3.26 s, title 'Bring the Sun From the West? 2:258 ☀️' 98, score 97) and 53-not-left (93:3, Bukhari 4950 'a woman mocked', 27.9 s, hook 3.38 s, title '93:3: The Verse for Lonely Nights 🤍' 98, score 97). Awaiting approval.

@@ -1,0 +1,98 @@
+{
+ "id": "52-king",
+ "lines": [
+  "A king claimed: I give life and death.",
+  "He argued with Prophet Ibrahim, alayhis salaam, about his Lord.",
+  "Prophet Ibrahim answered: Indeed, Allah brings up the sun from the east, so bring it up from the west.",
+  "And the king was left speechless.",
+  "No power stands against Allah. Trust the One who moves the sun. Full movie below."
+ ],
+ "beats": [
+  {
+   "hook": true,
+   "text": "A king claimed: I give life and death.",
+   "ur": "ایک بادشاہ کا دعویٰ: زندگی اور موت میرے اختیار میں ہے",
+   "mood": {
+    "warm": 0.2,
+    "cool": 0
+   },
+   "reveal": false
+  },
+  {
+   "text": "He argued with Ibrahim (AS) about his Lord.",
+   "ur": "اس نے ابراہیمؑ سے ان کے رب کے بارے میں جھگڑا کیا",
+   "ref": "Al-Baqarah 2:258",
+   "mood": {
+    "warm": 0.15,
+    "cool": 0
+   }
+  },
+  {
+   "q": "2:258",
+   "ar_words": [
+    26,
+    35
+   ],
+   "en": "Indeed, Allah brings up the sun from the east, so bring it up from the west",
+   "ur_a": [
+    "اللہ سورج کو",
+    "مغرب سے نکال لا"
+   ],
+   "ref": "Al-Baqarah 2:258",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Speechless.",
+   "ur": "وہ ششدر رہ گیا",
+   "mood": {
+    "warm": 0.15,
+    "cool": 0
+   },
+   "size": 120
+  },
+  {
+   "text": "No power stands against Allah. Trust the One who moves the sun.",
+   "ur": "اللہ کے سامنے کوئی طاقت نہیں ٹھہرتی۔ اُس پر بھروسہ کیجیے جو سورج کو چلاتا ہے",
+   "mood": {
+    "warm": 0.3,
+    "cool": 0
+   },
+   "follow": "Full movie ↓",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. An ancient Mesopotamian kingdom (Babylon era). Absolutely no prophet; any people are tiny, distant and faceless.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A huge golden royal throne on a high stone dais in a grand sunlit ancient Mesopotamian palace hall with tall columns and a blue sky through open arches; the empty throne is the key object, lower centre. No people.",
+   "s2": "A shadowy royal court hall: tall stone columns, torches, a long carpet leading to a distant empty throne, tense atmosphere. No people visible.",
+   "s3": "The sun rising over the eastern horizon of a wide ancient river plain with palm trees and a distant ziggurat, clear bright morning sky.",
+   "s4": "A dramatic sunrise: a brilliant gold sun lifting into a deep blue sky over the walls of an ancient city, light flooding everything.",
+   "s5": "A peaceful bright morning over the ancient river plain: the sun high in a clear blue sky, palm trees, fields, birds."
+  }
+ },
+ "pauses": {
+  "2": 0.4,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

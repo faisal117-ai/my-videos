@@ -1,0 +1,97 @@
+{
+ "id": "53-not-left",
+ "lines": [
+  "Feel like Allah left you? Listen.",
+  "When revelation paused, a woman mocked the Prophet, sallallahu alayhi wa sallam: your Lord has left you. Then Allah sent this:",
+  "Your Lord has not taken leave of you, nor has He detested you.",
+  "Not left. Not forgotten.",
+  "The same Lord is yours. He has not left you. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "hook": true,
+   "text": "Feel like Allah left you? Listen.",
+   "ur": "لگتا ہے اللہ نے آپ کو چھوڑ دیا؟ سنیے",
+   "mood": {
+    "warm": 0.2,
+    "cool": 0
+   },
+   "reveal": false
+  },
+  {
+   "text": "When revelation paused, a woman mocked the Prophet ﷺ.",
+   "ur": "جب وحی رکی تو ایک عورت نے نبی ﷺ کا مذاق اڑایا",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "ref": "Sahih al-Bukhari 4950"
+  },
+  {
+   "q": "93:3",
+   "ar_words": [
+    1,
+    5
+   ],
+   "en": "Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]",
+   "ur_a": [
+    "تمہارے رب نے",
+    "ناراض ہوا"
+   ],
+   "ref": "Ad-Duha 93:3",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Not left. Not forgotten.",
+   "ur": "نہ چھوڑا، نہ بھلایا",
+   "mood": {
+    "warm": 0.15,
+    "cool": 0
+   },
+   "size": 110
+  },
+  {
+   "text": "The same Lord is yours. He has not left you.",
+   "ur": "وہی رب آپ کا ہے۔ اس نے آپ کو نہیں چھوڑا",
+   "mood": {
+    "warm": 0.3,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Quiet, intimate, hopeful. ABSOLUTELY NO PEOPLE, no human figures, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A single empty wooden chair by a bright window in a quiet sunlit room, a closed door behind it; the feeling of waiting alone. The chair is the key object, lower centre.",
+   "s2": "The rocky mountains around Makkah at night under heavy clouds, no moon, silent and lonely.",
+   "s3": "Soft forenoon sunlight (duha) spreading over quiet desert hills, bright clear sky, peaceful.",
+   "s4": "A brilliant sunrise over desert hills: a gold sun breaking into a deep blue sky, light flooding the valley.",
+   "s5": "An open window in a bright room with morning sun pouring onto a prayer rug, a small plant on the sill, birds outside."
+  }
+ },
+ "pauses": {
+  "2": 0.4,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

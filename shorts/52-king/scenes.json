@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. An ancient Mesopotamian kingdom (Babylon era). Absolutely no prophet; any people are tiny, distant and faceless.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A huge golden royal throne on a high stone dais in a grand sunlit ancient Mesopotamian palace hall with tall columns and a blue sky through open arches; the empty throne is the key object, lower centre. No people.",
+  "s2": "A shadowy royal court hall: tall stone columns, torches, a long carpet leading to a distant empty throne, tense atmosphere. No people visible.",
+  "s3": "The sun rising over the eastern horizon of a wide ancient river plain with palm trees and a distant ziggurat, clear bright morning sky.",
+  "s4": "A dramatic sunrise: a brilliant gold sun lifting into a deep blue sky over the walls of an ancient city, light flooding everything.",
+  "s5": "A peaceful bright morning over the ancient river plain: the sun high in a clear blue sky, palm trees, fields, birds."
+ },
+ "aspect": "9:16"
+}
