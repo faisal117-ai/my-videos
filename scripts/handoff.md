@@ -382,3 +382,12 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 28 Nov ~19:20: user: 'so much noise' in Ibrahim film. Cause: film bed only 5 LU under voice + bass rumble (<300 Hz). Fix: mix.py offset 12 + highpass 150 Hz for films (rule: films always 'mix.py <dir> <mp4> 12'). Remixed UR (96 MB) and EN (93 MB, aac 128k). UR swap into post 439753044 (Sun 17:00) awaits approval; EN is live (4FWmNlF2mn0): re-upload decision with user.
 - 29 Nov 02:22 PKT: user: keep EN film as is; UR film swapped to the quieter-bed remix (post 445832901, Sun 17:00, media fae362b, thumbnail kept).
 - 29 Nov: yt-viral re-run (reports/Viral niche 29 Nov.md): Badr/battles strongly validated; Isa (AS) cradle + big-question + comfort-to-you strong; 65:3 weak.
+- 29 Nov: user APPROVED next week (from Viral niche 29 Nov):
+  Wed 2: 10 Ibrahim & the king (2:258) → Ibrahim film | 16 93:3 "Your Lord has not left you"
+  Thu 3: 10 Isa (AS) speaks from the cradle (19:29–33), no person shown | 16 Musa's dua 28:24, answered
+  Fri 4: 10 Badr teaser 313 vs 1,000 → film Sat | 16 12:87 never despair of Allah's relief
+  Sat 5: 10 "Why did Allah create you?" (51:56) | 16 Zakariya's dua in old age, answered (19:2–9)
+  Sun 6: 10 Badr: few in your eyes (8:44) → film | 16 2:286 not beyond your capacity
+  Mon 7: 10 Badr: the dua before the battle (8:9; Muslim) → film | 16 3:139 do not lose heart
+  Films: Battles of Islam EP 1 Badr, EN Sat 5 / UR Sun 6 17:00 (film-guidelines, mix.py 12, Quran first).
+  Bright style (rule 13), hook ≤ 6–8 words, hook → verse fast, Arabic RTL fixed, covers 1000 ms.
