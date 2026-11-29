@@ -109,3 +109,5 @@ Evidence: research_notes/Film retention fixes/ (our films diagnosis, niche top-1
 ## Cold open = suspense trailer (user, 29 Nov 2026)
 After the climax scene, a 10–15 s teaser of 3–4 later moments (one picture each, one short line each, no answers given),
 then the one big question. Every teaser must be paid off later in the film.
+Linking (user, 29 Nov): the teaser must flow out of the cold-open scene with a bridge line (e.g. "…and they were only the first of his signs")
+and into the big question with a turn word ("But…"), never a bare list.
