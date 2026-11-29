@@ -408,3 +408,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Nov: Isa EN preview (cold open + ch1, 1:43) built in long/05-isa: crowd voice Adam dark, 23 Gemini scenes (people-free where Maryam (AS) is meant), rendering; next: frame + sound check, send to user.
 - 29 Nov: Isa EN preview rendered: long/05-isa/05-isa-preview.mp4 (1:43, 25 MB, -14.8 LUFS, bed 12 dB under voice). Frame check OK (no figure for Maryam (AS)/child; cradle empty). Sent to user for approval.
 - 29 Nov 17:05 PKT: Ibrahim UR film EP 4 live: https://youtu.be/gWCj2hJ48oE. The reminder's link swap into 48-fire-hi was not needed: that post (uuid 8528820876309056952) was deleted by the user on 25 Nov (Hindustani test ended).
+- 29 Nov 17:21 PKT: Studio checklist sent to user: valley Short qiYjc0nE-7Y Related video → Ibrahim EN 4FWmNlF2mn0; Ibrahim UR gWCj2hJ48oE pin comment + end screen → Sulaiman UR s_Ja6UvoWRQ. Fire-hi step dropped (post deleted 25 Nov).
