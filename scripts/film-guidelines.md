@@ -88,3 +88,20 @@ High CTR + low AVD = misleading packaging → demoted. Low CTR + high AVD = good
 | Last 20 s | End screen: the next film (big) + Subscribe button |
 | Description / pinned comment | First line film links; pinned comment = the same question |
 Starts with the next film (Ibrahim EP 4 keeps its current spoken ending + subscribe end card; no re-render for the chip).
+
+## FILM FORMAT v3 (proposal 29 Nov 2026, after Ibrahim EN day 1: AVD 1:10 = 7.6 %)
+Evidence: research_notes/Film retention fixes/ (our films diagnosis, niche top-10 long videos, retention tactics).
+1. COLD OPEN 0:00–0:45: start INSIDE the most dramatic scene (climax first), present tense, sound effects, voiced
+   dialogue of non-holy speakers (crowd, villain) with a second voice; no holy figure on screen (objects, places,
+   distant crowds, villain, sound). End the open on a stakes line + ONE big question held to the end.
+   Never give the ending away in the open (Ibrahim's "O fire, be coolness" at 0:16 killed the suspense).
+2. 0:45–1:10: one promise line ("This is the story the Quran tells about … not the one you've heard"). NO spoken
+   title, no "This is the story of…", no background lecture. Title only on screen.
+3. Story from 1:10 in order, 6–8 chapters of 1–1.5 min; first payoff before 2:00; every chapter ends on an open
+   question (not a summary); a re-hook ("but what came next would…") every 2–3 min; voice the viewer's objection.
+4. Pacing like our Shorts: lines ≤ 8 s (≤ 20 words); a new picture or new framing every 4–6 s; quotes split across
+   pictures; sound effects on every event; pause before every reveal; second voice for non-holy speakers.
+5. Length 8–10 min (Ibrahim 15:27 was too long for our pace). Lesson ≤ 10 % at the end, then a cliffhanger
+   into the next film (series chain).
+6. Audio: bed 12 dB under the voice (mix.py 12); humming only; measured before showing.
+7. Targets to judge it: ≥ 60 % still watching at 0:30, AVD ≥ 35 %.
