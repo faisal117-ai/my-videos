@@ -410,3 +410,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Nov 17:05 PKT: Ibrahim UR film EP 4 live: https://youtu.be/gWCj2hJ48oE. The reminder's link swap into 48-fire-hi was not needed: that post (uuid 8528820876309056952) was deleted by the user on 25 Nov (Hindustani test ended).
 - 29 Nov 17:21 PKT: Studio checklist sent to user: valley Short qiYjc0nE-7Y Related video → Ibrahim EN 4FWmNlF2mn0; Ibrahim UR gWCj2hJ48oE pin comment + end screen → Sulaiman UR s_Ja6UvoWRQ. Fire-hi step dropped (post deleted 25 Nov).
 - 29 Nov: user asked for the hook to preview later moments with suspense → Isa ch00 teaser beat (bird / table / plan / return) + 0.9 s pause after 'the newborn speaks'; rule added to film-guidelines.md. Re-rendering the preview (1:57).
+- 29 Nov: Isa preview v2 rendered (1:57, 28 MB, -14.8 LUFS, bed 12 dB under): teaser beat in cold open; frames checked; sent to user.
