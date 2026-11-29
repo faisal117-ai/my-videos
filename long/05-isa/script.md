@@ -14,7 +14,8 @@ BIG QUESTION opened at 0:35 and answered only in chapter 6 (4:157–158).
 | 6 | [V2] "How can we speak to one who is in the cradle a child?" (19:29) | crowd mutters |
 | 7 | And then… the newborn speaks. | hard cut to black, one heartbeat |
 | 8 | What he said that night is in the Quran. | night sky over the town |
-| 9 | And how did his life on earth end? Was he killed on a cross? By the end of this film, you will know what the Quran says. | a single hill at night, wind SFX |
+| 9 | And how did his life on earth end? Was he killed on a cross? |
+| 9b | By the end of this film, you will know what the Quran says. | a single hill at night, wind SFX |
 | 10 | This is the story of Isa, alayhis salaam, the way Allah tells it. | dawn breaking over hills (title on screen only, silent) |
 
 ## Ch 1 · A child promised to Allah (0:50–2:05)
