@@ -400,3 +400,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
   Shorts changes: Fri 4 10:00 Isa "they did not kill him" (4:157) teaser; Sun 6 10:00 Isa miracles by Allah's permission (3:49);
   Mon 7 10:00 Isa's return (Bukhari 3448). Others unchanged (Fri 16 12:87, Sat 10 51:56, Sat 16 Zakariya, Sun 16 2:286, Mon 16 3:139).
   Film content: 3:42–47, 19:16–33, 3:49, 5:110–115, 4:157–158, Bukhari 3448. Nobody shown (Isa, Maryam, angel).
+- 29 Nov: Isa film research done: reports/Prophet Isa film sources.md (Quran 51 verses exact, sahih hadith list, do-not-state list, safe wording, interfaith tone). Before voicing: confirm hadith English on sunnah.com (blocked here); drop 'seven years' line; fix 5:115 / 19:24 package typos.
