@@ -416,3 +416,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Nov: BUG fixed: insert_pauses.py didn't handle second-voice (dict) lines, so captions lagged the voice by up to 0.9 s after pauses. Tool fixed + Isa ch00 alignment repaired; re-rendering preview.
 - 29 Nov: Isa preview v3 (linked teaser, captions in sync) rendered 1:59, -14.9 LUFS; sent.
 - 29 Nov: Isa EN full film built (9:07, 10 chapters; 54 new scenes regenerated people-free after a first pass added villagers); rendering. Package: title '1 Baby Spoke From the Cradle: Prophet Isa (AS) | EP 5' + thumb 'CRUCIFIED?' (title.py 100); UPLOAD.md written.
+- 29 Nov: Isa EN film rendered: long/05-isa/05-isa.mp4 (9:07, 72 MB, -15.1 LUFS; bed 12 dB under voice, highpass). Frames checked (no holy figure). Sent to user for approval; Metricool post for Sat 5 Dec 17:00 not created yet.
