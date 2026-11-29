@@ -11,12 +11,14 @@
   "c00g",
   "c00h",
   "c00i",
-  "c01m"
+  "c01m",
+  "c00m"
  ],
  "dawn_keys": [
   "c00j",
   "c01c",
-  "c01l"
+  "c01l",
+  "c00n"
  ],
  "scenes": {
   "c00a": "An old limestone town gate at dusk, a crowd of tiny faceless villagers gathered far away beside it, a few torches, deep blue sky.",
@@ -41,6 +43,10 @@
   "c01j": "A high narrow window in a stone wall with brilliant white daylight streaming into an empty room, light rays, no figures.",
   "c01k": "A calm sky with soft white clouds and sunbeams above the temple roofs and olive hills.",
   "c01l": "Golden sunlight spreading over the hills of Palestine and the temple below, wide and peaceful.",
-  "c01m": "The empty prayer chamber at dusk, the oil lamp unlit, long blue shadows, a single star visible through the window."
+  "c01m": "The empty prayer chamber at dusk, the oil lamp unlit, long blue shadows, a single star visible through the window.",
+  "c00k": "Indoor close-up inside a dim stone workshop room: a small grey clay bird figure stands on a rough wooden table; beside it a real white dove spreads its wings mid-flight toward a small high window showing only blue sky. Tight framing, the whole frame is the room, nobody in the scene, no people anywhere, no hands, no outdoor view.",
+  "c00l": "A long empty wooden table covered with a clean white cloth on a hilltop of pale rock under a bright sky, sunbeams breaking through the clouds onto it; nothing else on the hill: no buildings, no people, no figures, no food.",
+  "c00m": "At night, a tight circle of small distant men in dark cloaks seen from far behind, whispering around one oil lamp in a narrow stone alley, faces hidden in shadow.",
+  "c00n": "A wide empty landscape at sunrise: olive hills and a long straight road leading toward a bright rising sun, the sky turning from deep blue to gold. The road and hills are completely empty: no people, no figures, no animals."
  }
 }

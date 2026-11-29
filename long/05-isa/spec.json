@@ -16,7 +16,7 @@
      "en": "O Mary, you have certainly done a thing unprecedented"
     },
     {
-     "line": 9,
+     "line": 13,
      "title": "Isa (AS)",
      "sub": "Stories of the Prophets · EP 5"
     }
@@ -30,6 +30,10 @@
     "assets/gen/c00f.jpg",
     "assets/gen/c00g.jpg",
     "assets/gen/c00h.jpg",
+    "assets/gen/c00k.jpg",
+    "assets/gen/c00l.jpg",
+    "assets/gen/c00m.jpg",
+    "assets/gen/c00n.jpg",
     "assets/gen/c00i.jpg",
     "assets/gen/c00j.jpg"
    ],
@@ -43,7 +47,11 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13
    ],
    "shakes": [
     {
@@ -156,7 +164,7 @@
    "ch": 0,
    "gain": -15,
    "prompt": "night wind over an empty hill, distant, no music",
-   "line": 8,
+   "line": 12,
    "until_end": true
   },
   {

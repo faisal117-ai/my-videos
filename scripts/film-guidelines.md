@@ -105,3 +105,7 @@ Evidence: research_notes/Film retention fixes/ (our films diagnosis, niche top-1
    into the next film (series chain).
 6. Audio: bed 12 dB under the voice (mix.py 12); humming only; measured before showing.
 7. Targets to judge it: ≥ 60 % still watching at 0:30, AVD ≥ 35 %.
+
+## Cold open = suspense trailer (user, 29 Nov 2026)
+After the climax scene, a 10–15 s teaser of 3–4 later moments (one picture each, one short line each, no answers given),
+then the one big question. Every teaser must be paid off later in the film.

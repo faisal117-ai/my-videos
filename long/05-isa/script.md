@@ -3,7 +3,9 @@ Sources: reports/Prophet Isa film sources.md (Quran: Sahih International; hadith
 [V2] = second (male) voice for the crowd, never for a prophet, Maryam (AS) or the angel. ~2.5 words/s.
 BIG QUESTION opened at 0:35 and answered only in chapter 6 (4:157–158).
 
-## Ch 0 · Cold open (0:00–0:50)
+## Ch 0 · Cold open (0:00–0:54)
+User 29 Nov: hook must preview the later moments with suspense → teaser beat added after line 7 (narration/ch00.json is the source of truth):
+bird of clay (3:49) · table from the sky (5:112–115) · a plan to kill him and the plan of Allah (3:54) · a promise he will come back (Bukhari 3448) → the cross question.
 | # | Line | Picture / sound |
 |---|---|---|
 | 1 | A town at dusk. A crowd gathers at the gate. | old stone gate at dusk, distant faceless crowd; murmur SFX |
