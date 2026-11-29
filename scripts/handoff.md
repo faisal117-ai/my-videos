@@ -405,3 +405,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Nov: user APPROVED Film format v3 (rule CLAUDE.md #16). Isa film first; first 2 minutes to user before the rest.
 - 29 Nov: Isa film script v3 drafted (long/05-isa/script.md): cold open at the gate (19:27–29) with the big question (4:157) held to ch 6; ch0–ch1 full lines, ch2–8 outlined; ~9:30. Awaiting user OK on the first 2 minutes + a second voice test for the crowd.
 - 29 Nov: second-voice support added to tts_eleven.py; crowd voice test (EN Adam dark / UR Kamran) sent for approval: tests/crowd-voice/.
+- 29 Nov: Isa EN preview (cold open + ch1, 1:43) built in long/05-isa: crowd voice Adam dark, 23 Gemini scenes (people-free where Maryam (AS) is meant), rendering; next: frame + sound check, send to user.

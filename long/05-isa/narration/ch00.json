@@ -1,0 +1,36 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "crowd": {
+   "voice_id": "IRHApOXLvnW57QJPQH2P",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "Maryam, alayhas salaam, came back to her people…",
+  "…carrying a newborn in her arms.",
+  {
+   "text": "O Maryam, you have certainly done a thing unprecedented.",
+   "voice": "crowd"
+  },
+  {
+   "text": "O sister of Aaron, your father was not a man of evil, nor was your mother unchaste.",
+   "voice": "crowd"
+  },
+  "She says nothing. She points to the child.",
+  {
+   "text": "How can we speak to one who is in the cradle a child?",
+   "voice": "crowd"
+  },
+  "And then… the newborn speaks.",
+  "What he said is in the Quran.",
+  "And how did his life on earth end? Was he killed on a cross?",
+  "By the end of this film, you will know what the Quran says."
+ ]
+}

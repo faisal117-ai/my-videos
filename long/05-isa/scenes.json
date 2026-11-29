@@ -1,0 +1,46 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic depth of field, wide 16:9 composition; keep the lower fifth simple (captions sit there). About 2,000 years ago in the hills of ancient Palestine: pale limestone, olive trees, flat-roofed stone houses. Full-frame 16:9 image, no black bars. Absolutely no prophet, no holy figure, no woman, no child, no baby, no angels, no glowing beings, no crosses, no religious symbols, no writing; ordinary men only, small, distant, faceless or from behind. Fill the whole frame edge to edge with the scene. ",
+ "aspect": "16:9",
+ "dark_keys": [
+  "c00a",
+  "c00b",
+  "c00c",
+  "c00d",
+  "c00e",
+  "c00f",
+  "c00g",
+  "c00h",
+  "c00i",
+  "c01m"
+ ],
+ "dawn_keys": [
+  "c00j",
+  "c01c",
+  "c01l"
+ ],
+ "scenes": {
+  "c00a": "An old limestone town gate at dusk, a crowd of tiny faceless villagers gathered far away beside it, a few torches, deep blue sky.",
+  "c00b": "Low close-up at ground level of a dusty road at dusk, soft sand and small stones sharp in the foreground, a distant blurred stone town gate far behind; an empty landscape with no living beings at all.",
+  "c00c": "Seen from behind and far away: a crowd of small silhouetted men holding torches high in front of the gate, no faces visible.",
+  "c00d": "Close view of rough limestone wall stones lit by flickering torchlight, sparks drifting, night.",
+  "c00e": "Close-up still life at night: an empty small wooden cradle with a folded linen cloth, standing on a stone floor beside one small oil lamp; dark stone wall behind; tight framing, no window, no doorway, no living beings.",
+  "c00f": "Low angle: many torches raised in the dark against the night sky, smoke curling, the hands and faces out of frame.",
+  "c00g": "The flat-roofed stone town under a vast starry night sky, deep silence, a thin moon, no people.",
+  "c00h": "Night inside a dark stone room: one oil lamp burning on a carved wooden stand, its warm light spreading across the dark walls, no window, no people.",
+  "c00i": "A lone rocky hill under a stormy night sky, wind bending the dry grass, clouds racing, empty, nothing on the hill.",
+  "c00j": "Dawn breaking over the hills of Palestine, olive groves, a golden sun rising over a deep blue sky.",
+  "c01a": "The great courtyard of an ancient Jerusalem-style sanctuary of massive pale limestone blocks with simple round arches and flat roofs (NOT Greek or Roman columns, no statues), bright morning sun, white doves on the steps, no people.",
+  "c01b": "A humble stone house room with a small window, soft morning sunlight across a woven rug and a clay water jar, no people.",
+  "c01c": "A quiet flat-roofed stone house in an olive grove at sunrise, smoke rising from the chimney, no people.",
+  "c01d": "A sturdy wooden door with iron studs, closed, warm lamplight glowing through its gaps, peaceful, no people.",
+  "c01e": "White doves rising into a clear blue sky above the walls of an ancient Jerusalem-style sanctuary of massive pale limestone blocks with simple round arches and flat roofs (NOT Greek or Roman columns, no statues), sunlight, no people.",
+  "c01f": "A long sunlit arched corridor inside an ancient Jerusalem-style sanctuary of massive pale limestone blocks with simple round arches and flat roofs (NOT Greek or Roman columns, no statues), leading to a small arched doorway at the far end, no people.",
+  "c01g": "A small empty stone prayer chamber with an arched niche, a clay bowl of fresh fruit and grapes lit by one sunbeam, no people.",
+  "c01h": "Close view of a clay bowl overflowing with fresh figs, grapes and pomegranates, bright sunbeam, dust motes, stone background.",
+  "c01i": "The small prayer chamber seen from its doorway, bright daylight falling through a high window onto the bowl, calm.",
+  "c01j": "A high narrow window in a stone wall with brilliant white daylight streaming into an empty room, light rays, no figures.",
+  "c01k": "A calm sky with soft white clouds and sunbeams above the temple roofs and olive hills.",
+  "c01l": "Golden sunlight spreading over the hills of Palestine and the temple below, wide and peaceful.",
+  "c01m": "The empty prayer chamber at dusk, the oil lamp unlit, long blue shadows, a single star visible through the window."
+ }
+}

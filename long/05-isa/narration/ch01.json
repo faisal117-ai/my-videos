@@ -1,0 +1,30 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "crowd": {
+   "voice_id": "IRHApOXLvnW57QJPQH2P",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "Years before, the wife of Imran made a promise to Allah.",
+  "She said: My Lord, I have pledged to You what is in my womb… so accept this from me.",
+  "But when the child was born… it was a girl.",
+  "She named her Maryam, alayhas salaam, and asked Allah to protect her and her children from Satan.",
+  "And her Lord accepted her with good acceptance.",
+  "He put her in the care of Zakariya, alayhis salaam.",
+  "Every time he entered her prayer chamber, he found provision with her.",
+  "He asked: O Maryam, from where is this?",
+  "She said: It is from Allah. Allah provides for whom He wills, without account.",
+  "Then one day, the angels came to her.",
+  "O Maryam, Allah gives you good tidings of a word from Him…",
+  "…whose name will be the Messiah, Isa, the son of Maryam.",
+  "A son? No man had ever touched her. How could this be?"
+ ]
+}
