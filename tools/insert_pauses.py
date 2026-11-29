@@ -12,6 +12,7 @@ for ch, lines in plan.items():
     tim = json.loads((a / "timings.json").read_text(encoding="utf-8"))
     take = json.loads((a / "take.json").read_text(encoding="utf-8"))
     text_lines = json.loads((d / f"narration/ch{int(ch):02d}.json").read_text(encoding="utf-8"))["lines"]
+    text_lines = [x["text"] if isinstance(x, dict) else x for x in text_lines]  # second-voice lines
     wav = a / "narration.wav"
     sr = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=sample_rate", "-of", "csv=p=0", str(wav)], capture_output=True, text=True).stdout.strip()
     # cut points: just before each chosen line's start (in the gap after the previous line)
