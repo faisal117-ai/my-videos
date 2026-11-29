@@ -34,7 +34,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    held to the end, no spoken title, chapters 1–1.5 min ending on questions, lines ≤ 8 s, new picture/framing every 4–6 s,
    SFX + second voice for non-holy speakers, 8–10 min. Send the first 2 minutes for approval before building the rest.
 17. FILM cold opens end with a suspense TEASER (user, 29 Nov): 3–4 later moments, one short line + one picture each, no answers,
-   then the big question. Every teaser is paid off later in the film.
+   then the big question. Every teaser is paid off later in the film. LINK it (user, 29 Nov): a bridge line out of the scene
+   into the teaser and a turn word ("But…") into the question, never a bare list.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.
