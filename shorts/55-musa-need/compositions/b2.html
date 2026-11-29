@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #b2 { position: absolute; inset: 0; }
+    #b2-wrap { position: absolute; left: 90px; right: 140px; top: 250px; bottom: 1120px;
+      display: flex; flex-direction: column; justify-content: flex-start; gap: 20px; }
+  </style>
+  <div id="b2" data-composition-id="b2" data-width="1080" data-height="1920">
+    <div id="b2-wrap" class="clip" data-start="0" data-duration="9.43">
+      <div id="b2-txt" class="txt"><span class="w" id="b2-w0">Musa</span> <span class="w" id="b2-w1">(AS)</span> <span class="w" id="b2-w2">fled</span> <span class="w" id="b2-w3">Egypt</span> <span class="w" id="b2-w4">with</span> <span class="w" id="b2-w5">nothing.</span></div>
+      <div id="b2-ur" class="ur" dir="rtl" lang="ur" data-layout-allow-overflow>موسیٰؑ خالی ہاتھ مصر سے نکلے</div>
+      <div id="b2-ref" class="ref">Al-Qasas 28:22–24</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b2 .w", {opacity: 0, y: 22, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "power2.out", stagger: 1.146}, 0.12);
+    tl.fromTo("#b2 .hi", {textShadow: "0 0 0px rgba(0,0,0,0)"}, {textShadow: "0 0 28px var(--accent)", duration: 0.6, ease: "power1.out"}, 4.41);
+    tl.fromTo("#b2-ur", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.35, ease: "power2.out"}, 0.15);
+    tl.fromTo("#b2-ref", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 0.35);
+    tl.fromTo("#b2-wrap", {opacity: 1}, {opacity: 0, duration: 0.22, ease: "power1.in"}, 9.19);
+    window.__timelines["b2"] = tl;
+  </script>
+</template>

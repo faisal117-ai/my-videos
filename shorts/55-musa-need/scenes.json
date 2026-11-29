@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figures, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A lone worn traveller's staff and an empty water skin lying on a sunlit desert track in clear daylight, footprints leading far away; the staff is the key object. No people.",
+  "s2": "A harsh empty desert at dusk, an ancient sandy caravan trail (no road, no asphalt) winding between rocks, long shadows, dry and exhausted mood. No people, no animals.",
+  "s3": "A single shady acacia tree beside a stone well in Madyan, a flock of sheep drinking from a trough, bright midday light. No people.",
+  "s4": "A gold sunrise over the Madyan hills behind an old stone well and a shady acacia tree, deep blue sky, warm light spreading, a few sheep. ABSOLUTELY NO PERSON, no shepherd, no figure, no silhouette.",
+  "s5": "A simple ancient Middle Eastern mud-brick house with a flat roof and an open wooden door glowing warmly, a palm tree and a few sheep beside it, Madyan hills, soft bright morning sun. No people, no chimney, no European cottage."
+ },
+ "aspect": "9:16"
+}

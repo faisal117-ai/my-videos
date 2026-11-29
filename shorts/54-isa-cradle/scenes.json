@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "An empty simple wooden cradle with a soft white cloth, standing on sunlit ground under a date palm tree in clear morning daylight; the cradle is the key object, lower centre. No people.",
+  "s2": "The ancient mud-brick and stone gate of a small Middle Eastern town (Roman era) at dusk under a cloudy sky, an empty dusty path, tense quiet mood. Plain stone with NO inscription, no letters, no carved words. No people.",
+  "s3": "A tall date palm tree with ripe dates beside a small clear stream in a bright valley, soft sunlight.",
+  "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky behind the date palm, light spilling across the valley.",
+  "s5": "A bright morning: an open window with sunlight falling on a folded prayer rug and a small plant, birds outside."
+ },
+ "aspect": "9:16"
+}

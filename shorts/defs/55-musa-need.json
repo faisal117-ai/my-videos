@@ -1,0 +1,99 @@
+{
+ "id": "55-musa-need",
+ "lines": [
+  "Alone, broke, far from home? Say this.",
+  "Prophet Musa, alayhis salaam, fled Egypt with nothing. He watered a flock for two women, then sat in the shade and said:",
+  "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ. My Lord, I am in need of whatever good You send down to me.",
+  "Then the answer came walking: my father invites you.",
+  "Shelter, work, a family. Say his dua today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "hook": true,
+   "text": "Alone, broke, far from home? Say this.",
+   "ur": "تنہا، خالی ہاتھ، گھر سے دور؟ یہ کہیے",
+   "mood": {
+    "warm": 0.2,
+    "cool": 0
+   },
+   "reveal": false
+  },
+  {
+   "text": "Musa (AS) fled Egypt with nothing.",
+   "ur": "موسیٰؑ خالی ہاتھ مصر سے نکلے",
+   "ref": "Al-Qasas 28:22–24",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "28:24",
+   "ar_words": [
+    8,
+    15
+   ],
+   "en": "My Lord, indeed I am, for whatever good You would send down to me, in need",
+   "ur_a": [
+    "پروردگار، جو خیر",
+    "اس کا محتاج ہوں"
+   ],
+   "ref": "Al-Qasas 28:24",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "The answer came walking.",
+   "ur": "جواب چل کر آیا",
+   "ref": "Al-Qasas 28:25",
+   "mood": {
+    "warm": 0.15,
+    "cool": 0
+   },
+   "size": 100
+  },
+  {
+   "text": "Shelter, work, a family. Say his dua today.",
+   "ur": "پناہ، روزگار، گھر۔ آج یہی دعا کیجیے",
+   "mood": {
+    "warm": 0.3,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figures, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A lone worn traveller's staff and an empty water skin lying on a sunlit desert track in clear daylight, footprints leading far away; the staff is the key object. No people.",
+   "s2": "A harsh empty desert at dusk, an ancient sandy caravan trail (no road, no asphalt) winding between rocks, long shadows, dry and exhausted mood. No people, no animals.",
+   "s3": "A single shady acacia tree beside a stone well in Madyan, a flock of sheep drinking from a trough, bright midday light. No people.",
+   "s4": "A gold sunrise over the Madyan hills behind an old stone well and a shady acacia tree, deep blue sky, warm light spreading, a few sheep. ABSOLUTELY NO PERSON, no shepherd, no figure, no silhouette.",
+   "s5": "A simple ancient Middle Eastern mud-brick house with a flat roof and an open wooden door glowing warmly, a palm tree and a few sheep beside it, Madyan hills, soft bright morning sun. No people, no chimney, no European cottage."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}
