@@ -141,6 +141,331 @@
      "peak": 0.5
     }
    ]
+  },
+  {
+   "title": "It Is Easy for Me",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 7,
+     "q": "19:21",
+     "w": [
+      3,
+      7
+     ],
+     "en": "your Lord says, 'It is easy for Me"
+    }
+   ],
+   "photos": [
+    "assets/gen/c02a.jpg",
+    "assets/gen/c02b.jpg",
+    "assets/gen/c02c.jpg",
+    "assets/gen/c02d.jpg",
+    "assets/gen/c02e.jpg",
+    "assets/gen/c02f.jpg",
+    "assets/gen/c02g.jpg",
+    "assets/gen/c02h.jpg",
+    "assets/gen/c02i.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "Under the Palm Tree",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "q": "19:25",
+     "w": [
+      1,
+      8
+     ],
+     "en": "And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates"
+    }
+   ],
+   "photos": [
+    "assets/gen/c03a.jpg",
+    "assets/gen/c03b.jpg",
+    "assets/gen/c03c.jpg",
+    "assets/gen/c03d.jpg",
+    "assets/gen/c03e.jpg",
+    "assets/gen/c03f.jpg",
+    "assets/gen/c03g.jpg",
+    "assets/gen/c03h.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Cradle",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "19:30",
+     "w": [
+      1,
+      8
+     ],
+     "en": "Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet"
+    }
+   ],
+   "photos": [
+    "assets/gen/c00e.jpg",
+    "assets/gen/c04b.jpg",
+    "assets/gen/c04c.jpg",
+    "assets/gen/c04d.jpg",
+    "assets/gen/c04e.jpg",
+    "assets/gen/c04f.jpg",
+    "assets/gen/c04h.jpg",
+    "assets/gen/c04i.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 2,
+     "at": 0.1,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "By Allah's Permission",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "3:49",
+     "w": [
+      11,
+      23
+     ],
+     "en": "I design for you from clay [that which is] like the form of a bird, then I breathe into it and it becomes a bird by permission of Allah"
+    }
+   ],
+   "photos": [
+    "assets/gen/c05a.jpg",
+    "assets/gen/c05b.jpg",
+    "assets/gen/c05c.jpg",
+    "assets/gen/c00k.jpg",
+    "assets/gen/c05d.jpg",
+    "assets/gen/c05e.jpg",
+    "assets/gen/c05f.jpg",
+    "assets/gen/c05g.jpg",
+    "assets/gen/c05h.jpg",
+    "assets/gen/c05i.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "A Table from the Sky",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "q": "5:114",
+     "w": [
+      5,
+      18
+     ],
+     "en": "O Allah, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You"
+    }
+   ],
+   "photos": [
+    "assets/gen/c06a.jpg",
+    "assets/gen/c00l.jpg",
+    "assets/gen/c06c.jpg",
+    "assets/gen/c06d.jpg",
+    "assets/gen/c06e.jpg",
+    "assets/gen/c00m.jpg"
+   ],
+   "photo_at": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Plan",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:54",
+     "w": [
+      1,
+      6
+     ],
+     "en": "And the disbelievers planned, but Allah planned. And Allah is the best of planners"
+    },
+    {
+     "line": 7,
+     "q": "4:157",
+     "w": [
+      10,
+      16
+     ],
+     "en": "And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them"
+    },
+    {
+     "line": 11,
+     "q": "4:158",
+     "w": [
+      1,
+      4
+     ],
+     "en": "Rather, Allah raised him to Himself"
+    }
+   ],
+   "photos": [
+    "assets/gen/c07a.jpg",
+    "assets/gen/c07b.jpg",
+    "assets/gen/c07c.jpg",
+    "assets/gen/c07d.jpg",
+    "assets/gen/c00i.jpg",
+    "assets/gen/c07f.jpg",
+    "assets/gen/c07g.jpg",
+    "assets/gen/c07h.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    11,
+    12
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 11,
+     "at": 0.1,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "He Will Return",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "text": "The son of Maryam will come down among you as a *just ruler*",
+     "ref": "Sahih al-Bukhari 3448 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/c08a.jpg",
+    "assets/gen/c08b.jpg",
+    "assets/gen/c08c.jpg",
+    "assets/gen/c08d.jpg",
+    "assets/gen/c08e.jpg"
+   ],
+   "photo_at": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "One Religion",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:59",
+     "w": [
+      1,
+      7
+     ],
+     "en": "Indeed, the example of Jesus to Allah is like that of Adam"
+    },
+    {
+     "line": 6,
+     "text": "Their mothers are different… but their *religion is one*",
+     "ref": "Sahih al-Bukhari 3443 (meaning)"
+    },
+    {
+     "line": 10,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/c03g.jpg",
+    "assets/gen/c09b.jpg",
+    "assets/gen/c09c.jpg",
+    "assets/gen/c09d.jpg",
+    "assets/gen/c09e.jpg",
+    "assets/gen/c09f.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    3,
+    4,
+    7,
+    9
+   ],
+   "shakes": [],
+   "glows": []
   }
  ],
  "sound": [
@@ -171,6 +496,54 @@
    "ch": 1,
    "gain": -16,
    "prompt": "peaceful morning in a stone courtyard, doves cooing, soft breeze, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -16,
+   "prompt": "soft wind in a quiet stone room, distant birds, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -16,
+   "prompt": "dry desert wind, then a gentle stream of flowing water, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "a hushed crowd at night, torches crackling softly, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "ancient town square ambience, distant voices and footsteps, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -16,
+   "prompt": "wind on an open hilltop, distant birds, no music",
+   "until_end": true
+  },
+  {
+   "ch": 7,
+   "gain": -16,
+   "prompt": "night wind and crickets, tense and quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 8,
+   "gain": -16,
+   "prompt": "calm morning breeze over open land, no music",
+   "until_end": true
+  },
+  {
+   "ch": 9,
+   "gain": -16,
+   "prompt": "soft dawn breeze, birdsong, no music",
    "until_end": true
   }
  ]

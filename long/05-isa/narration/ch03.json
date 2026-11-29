@@ -1,0 +1,29 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "crowd": {
+   "voice_id": "IRHApOXLvnW57QJPQH2P",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "The pains of childbirth drove her to the trunk of a palm tree.",
+  "She said: Oh, I wish I had died before this… and was forgotten.",
+  "Then a voice called to her from below her:",
+  "Do not grieve. Your Lord has placed a stream beneath you.",
+  "Shake the trunk of the palm tree toward you…",
+  "…it will drop fresh, ripe dates upon you.",
+  "So eat, and drink, and be content.",
+  "And if you see anyone, say: I have vowed a fast to the Most Merciful…",
+  "…so I will not speak to any person today.",
+  "In her hardest hour, Allah did not leave her alone.",
+  "Then she carried her son back… to her people.",
+  "You heard what they said to her. But what did the child say?"
+ ]
+}

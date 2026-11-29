@@ -1,0 +1,28 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "crowd": {
+   "voice_id": "IRHApOXLvnW57QJPQH2P",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "So who was Isa, alayhis salaam?",
+  "Allah says: The example of Isa is like that of Adam.",
+  "He created him from dust… then said to him: Be… and he was.",
+  "Not a god. Not the son of God. The servant of Allah… and His messenger.",
+  "The Prophet Muhammad, peace be upon him, said:",
+  "I am the closest of people to the son of Maryam.",
+  "The prophets are brothers. Their mothers are different… but their religion is one.",
+  "From the cradle to the sky, every sign said the same thing:",
+  "Worship Allah, my Lord and your Lord.",
+  "Next week: a few hundred believers… against an army of a thousand.",
+  "The Battle of Badr."
+ ]
+}

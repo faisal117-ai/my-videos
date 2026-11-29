@@ -1,0 +1,28 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "crowd": {
+   "voice_id": "IRHApOXLvnW57QJPQH2P",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "They said: O Isa, son of Maryam, can your Lord send down a table to us from the heaven?",
+  "He said: Fear Allah, if you are believers.",
+  "They said: We want to eat from it, and let our hearts be reassured…",
+  "…and know that you have told us the truth.",
+  "So Isa, alayhis salaam, made dua:",
+  "O Allah, our Lord, send down to us a table from the heaven…",
+  "…a festival for the first of us and the last of us, and a sign from You.",
+  "And provide for us. You are the best of providers.",
+  "Allah said: I will send it down to you.",
+  "But whoever disbelieves after that… I will punish as I have punished no one else.",
+  "Not everyone believed. And his enemies were making a plan."
+ ]
+}
