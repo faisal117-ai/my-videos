@@ -403,3 +403,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Nov: Isa film research done: reports/Prophet Isa film sources.md (Quran 51 verses exact, sahih hadith list, do-not-state list, safe wording, interfaith tone). Before voicing: confirm hadith English on sunnah.com (blocked here); drop 'seven years' line; fix 5:115 / 19:24 package typos.
 - 29 Nov: Ibrahim EN film (day 1): 54 views, AVD 1:10 = 7.6 % of 15:27. Confirms the film diagnosis (hook gives away the fire, 21 s per picture, long lines, noisy bed). New film format before the Isa script.
 - 29 Nov: user APPROVED Film format v3 (rule CLAUDE.md #16). Isa film first; first 2 minutes to user before the rest.
+- 29 Nov: Isa film script v3 drafted (long/05-isa/script.md): cold open at the gate (19:27–29) with the big question (4:157) held to ch 6; ch0–ch1 full lines, ch2–8 outlined; ~9:30. Awaiting user OK on the first 2 minutes + a second voice test for the crowd.
