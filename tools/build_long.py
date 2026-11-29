@@ -1038,6 +1038,7 @@ def main() -> None:
     for n, ch in enumerate(spec["chapters"]):
         a = d / f"assets/ch{n:02d}"
         lines = json.loads((d / f"narration/ch{n:02d}.json").read_text(encoding="utf-8"))["lines"]
+        lines = [x["text"] if isinstance(x, dict) else x for x in lines]  # second-voice lines
         timings = json.loads((a / "timings.json").read_text(encoding="utf-8"))
         align = json.loads((a / "take.json").read_text(encoding="utf-8"))
         if len(lines) != len(timings):

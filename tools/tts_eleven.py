@@ -157,7 +157,8 @@ def multi_voice(cfg, el, lines, lead, out):
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst,
                         "-af", (f"adelay={int(lead * 1000)}:all=1," if lead > 0 else "") + f"apad=pad_dur={TAIL}",
                         "-ar", "48000", "-ac", "1", str(out / "narration.wav")], check=True)
-    (out / "take.json").write_text(json.dumps({"multi_voice": [g[0] for g in groups]}), encoding="utf-8")
+    (out / "take.json").write_text(json.dumps({"multi_voice": [g[0] for g in groups], "character_start_times_seconds": starts,
+                                           "character_end_times_seconds": ends}), encoding="utf-8")
     write_timings(texts, starts, ends, lead, out)
 
 
@@ -180,7 +181,8 @@ def main() -> None:
             subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", joined,
                             "-af", (f"adelay={int(lead * 1000)}:all=1," if lead > 0 else "") + f"apad=pad_dur={TAIL}",
                             "-ar", "48000", "-ac", "1", str(out / "narration.wav")], check=True)
-        (out / "take.json").write_text(json.dumps({"mixed_v3_arabic": True}), encoding="utf-8")
+        (out / "take.json").write_text(json.dumps({"mixed_v3_arabic": True, "character_start_times_seconds": starts,
+                                                         "character_end_times_seconds": ends}), encoding="utf-8")
         write_timings(lines, starts, ends, lead, out)
         return
 
