@@ -4,6 +4,9 @@ Usage: python3 tts_eleven.py narration.json out_dir
 
 narration.json: {"eleven": {"voice_id": "...", "model_id": "eleven_multilingual_v2",
                  "settings": {...}}, "lines": ["...", "..."]}
+Second voices (voice.md: only for non-holy speakers): add "voices": {"crowd": {"voice_id": "...", "settings": {...}}}
+and write such a line as {"text": "...", "voice": "crowd"}. Consecutive lines of one voice are voiced as one take,
+the takes are joined with VOICE_GAP of silence, and timings stay per line.
 Writes out_dir/narration.wav and out_dir/timings.json ([{text, start, end}]), the same
 outputs as tts.py. The API key is added by the session's network proxy, never stored here.
 """
@@ -95,6 +98,69 @@ def mixed_take(text, el, tmp):
     return joined, starts, ends
 
 
+VOICE_GAP = 0.35  # silence where the speaker changes
+
+
+def plain_take(text, el, tmp, k):
+    """One v2 (or v3) take; Arabic runs go to v3 via mixed_take. Returns (wav, starts, ends)."""
+    if el["model_id"] != "eleven_v3" and AR.search(text):
+        sub = os.path.join(tmp, f"m{k}")
+        os.makedirs(sub)
+        return mixed_take(text, el, sub)
+    data = synth(text, el["voice_id"], el["model_id"], el["settings"])
+    mp3, wav = os.path.join(tmp, f"g{k}.mp3"), os.path.join(tmp, f"g{k}.wav")
+    Path(mp3).write_bytes(base64.b64decode(data["audio_base64"]))
+    al = data["alignment"]
+    lead = max(0.0, al["character_start_times_seconds"][0] - 0.04)
+    tail = al["character_end_times_seconds"][-1] + 0.10
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", mp3, "-af",
+                    f"atrim=start={lead:.3f}:end={tail:.3f},asetpts=PTS-STARTPTS",
+                    "-ar", "48000", "-ac", "1", wav], check=True)
+    st = [x - lead for x in al["character_start_times_seconds"]]
+    en = [x - lead for x in al["character_end_times_seconds"]]
+    if len(st) != len(text):  # model changed the length: map proportionally
+        n = len(text)
+        idx = [min(len(st) - 1, round(i * (len(st) - 1) / max(1, n - 1))) for i in range(n)]
+        st, en = [st[j] for j in idx], [en[j] for j in idx]
+    return wav, st, en
+
+
+def multi_voice(cfg, el, lines, lead, out):
+    """Lines spoken by more than one voice: one take per run of same-voice lines."""
+    voices = cfg.get("voices", {})
+    texts = [l["text"] if isinstance(l, dict) else l for l in lines]
+    who = [l.get("voice") if isinstance(l, dict) else None for l in lines]
+    groups = []
+    for i, w in enumerate(who):
+        if groups and groups[-1][0] == w:
+            groups[-1][1].append(i)
+        else:
+            groups.append((w, [i]))
+    starts, ends, wavs, t = [], [], [], 0.0
+    with tempfile.TemporaryDirectory() as tmp:
+        for k, (w, idx) in enumerate(groups):
+            v = {**el, **voices[w]} if w else el
+            v["settings"] = {**el["settings"], **(voices[w].get("settings", {}) if w else {})}
+            text = " ".join(texts[i] for i in idx)
+            print(f"[{w or 'narrator'}] {text[:70]}")
+            wav, st, en = plain_take(text, v, tmp, k)
+            gap = os.path.join(tmp, f"q{k}.wav")
+            subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", wav, "-af",
+                            f"apad=pad_dur={VOICE_GAP}", "-ar", "48000", "-ac", "1", gap], check=True)
+            starts += [x + t for x in st] + [0.0]  # +1 for the joining space
+            ends += [x + t for x in en] + [0.0]
+            t += float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", gap],
+                                      capture_output=True, text=True).stdout)
+            wavs.append(gap)
+        lst = os.path.join(tmp, "list.txt")
+        Path(lst).write_text("".join(f"file '{w}'\n" for w in wavs))
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst,
+                        "-af", (f"adelay={int(lead * 1000)}:all=1," if lead > 0 else "") + f"apad=pad_dur={TAIL}",
+                        "-ar", "48000", "-ac", "1", str(out / "narration.wav")], check=True)
+    (out / "take.json").write_text(json.dumps({"multi_voice": [g[0] for g in groups]}), encoding="utf-8")
+    write_timings(texts, starts, ends, lead, out)
+
+
 def main() -> None:
     cfg = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     out = Path(sys.argv[2])
@@ -102,6 +168,10 @@ def main() -> None:
     el = {**DEFAULT, **cfg.get("eleven", {})}
     lead = cfg.get("lead", LEAD)
     lines = cfg["lines"]
+    if any(isinstance(l, dict) and l.get("voice") for l in lines):
+        multi_voice(cfg, el, lines, lead, out)
+        return
+    lines = [l["text"] if isinstance(l, dict) else l for l in lines]
     text = " ".join(lines)
 
     if el["model_id"] != "eleven_v3" and AR.search(text):

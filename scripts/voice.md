@@ -50,3 +50,6 @@ Hasbunallahu wa ni'mal wakeel passes (EN and UR). Check every Arabic phrase with
   Queen's chiefs, the lender/borrower) may get a distinct male voice, only when a Short or film has real back-and-forth dialogue.
 - No female voice acting: women's words (e.g. the Queen of Sheba, Hajar) are quoted by the narrator.
 - Each new voice is tested and sent to the user to hear before its first use.
+- 29 Nov: tools/tts_eleven.py supports second voices per line ("voices" map + {"text","voice"} lines). Crowd test for the
+  Isa film: EN Adam "Dark and Tough" (IRHApOXLvnW57QJPQH2P), UR Kamran M (GnmcdQ5D9NktfEwK2h3j, eleven_v3);
+  tests/crowd-voice/crowd-en.mp3 / crowd-ur.mp3. Awaiting the user's OK.
