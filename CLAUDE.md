@@ -30,6 +30,9 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    bed before showing any film (user 28 Nov: Ibrahim film 'so much noise'). I cannot hear audio, so always measure it.
 15. Respectful wording about the Prophet ﷺ and all prophets: never words like 'mocked' / 'مذاق اڑایا' for what was done or said
    to them; report neutrally ('a woman said…', 'کہا'). (user, 29 Nov)
+16. FILMS follow FILM FORMAT v3 (film-guidelines.md, approved 29 Nov): cold open inside the climax scene, one big question
+   held to the end, no spoken title, chapters 1–1.5 min ending on questions, lines ≤ 8 s, new picture/framing every 4–6 s,
+   SFX + second voice for non-holy speakers, 8–10 min. Send the first 2 minutes for approval before building the rest.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.

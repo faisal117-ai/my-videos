@@ -402,3 +402,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
   Film content: 3:42–47, 19:16–33, 3:49, 5:110–115, 4:157–158, Bukhari 3448. Nobody shown (Isa, Maryam, angel).
 - 29 Nov: Isa film research done: reports/Prophet Isa film sources.md (Quran 51 verses exact, sahih hadith list, do-not-state list, safe wording, interfaith tone). Before voicing: confirm hadith English on sunnah.com (blocked here); drop 'seven years' line; fix 5:115 / 19:24 package typos.
 - 29 Nov: Ibrahim EN film (day 1): 54 views, AVD 1:10 = 7.6 % of 15:27. Confirms the film diagnosis (hook gives away the fire, 21 s per picture, long lines, noisy bed). New film format before the Isa script.
+- 29 Nov: user APPROVED Film format v3 (rule CLAUDE.md #16). Isa film first; first 2 minutes to user before the rest.

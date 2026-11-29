@@ -89,7 +89,7 @@ High CTR + low AVD = misleading packaging → demoted. Low CTR + high AVD = good
 | Description / pinned comment | First line film links; pinned comment = the same question |
 Starts with the next film (Ibrahim EP 4 keeps its current spoken ending + subscribe end card; no re-render for the chip).
 
-## FILM FORMAT v3 (proposal 29 Nov 2026, after Ibrahim EN day 1: AVD 1:10 = 7.6 %)
+## FILM FORMAT v3 (APPROVED by user 29 Nov 2026, after Ibrahim EN day 1: AVD 1:10 = 7.6 %)
 Evidence: research_notes/Film retention fixes/ (our films diagnosis, niche top-10 long videos, retention tactics).
 1. COLD OPEN 0:00–0:45: start INSIDE the most dramatic scene (climax first), present tense, sound effects, voiced
    dialogue of non-holy speakers (crowd, villain) with a second voice; no holy figure on screen (objects, places,
