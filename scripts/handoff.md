@@ -396,3 +396,7 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Nov 12:19 PKT: Wed 2 Dec scheduled: 52-king 10:00 (post 446163357, uuid 8633593411701195891) and 53-not-left 16:00 (post 446164429, uuid -4522210010348764136), media 02d7685, covers 1000. Next: Thu 3 Shorts (Isa cradle 19:29–33; Musa dua 28:24) + Badr research.
 - 29 Nov: Thu 3 Dec Shorts built: 54-isa-cradle (19:29–30, 36.2 s, hook 3.21 s, title '1 Baby, 1 Sentence: Isa (AS) 19:30 ✨' 100) and 55-musa-need (28:24–25, Arabic dua v3 STT YES, 36.4 s, hook 3.65 s, title '28:24: 1 Dua, Then a Door Opened 🤲' 98). Pictures redone: no figure at the well, no asphalt road, no inscription, Madyan mud-brick house. Awaiting approval.
 - 29 Nov 12:36 PKT: Thu 3 Dec scheduled: 54-isa-cradle 10:00 (post 446172239), 55-musa-need 16:00 (post 446172280), media c35917a, covers 1000. Next: Badr research (deep-research), then Fri Shorts (Badr teaser 8:9; 12:87).
+- 29 Nov: user APPROVED: film 5–6 Dec = Stories of the Prophets EP 5: Isa (AS) (top niche outlier + December search peak); Badr moves to 12–13 Dec.
+  Shorts changes: Fri 4 10:00 Isa "they did not kill him" (4:157) teaser; Sun 6 10:00 Isa miracles by Allah's permission (3:49);
+  Mon 7 10:00 Isa's return (Bukhari 3448). Others unchanged (Fri 16 12:87, Sat 10 51:56, Sat 16 Zakariya, Sun 16 2:286, Mon 16 3:139).
+  Film content: 3:42–47, 19:16–33, 3:49, 5:110–115, 4:157–158, Bukhari 3448. Nobody shown (Isa, Maryam, angel).
