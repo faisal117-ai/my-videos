@@ -13,8 +13,8 @@ BIG QUESTION opened at 0:35 and answered only in chapter 6 (4:157–158).
 | 5 | She says nothing. She points to the child. (19:29) | silence; empty cradle in torchlight |
 | 6 | [V2] "How can we speak to one who is in the cradle a child?" (19:29) | crowd mutters |
 | 7 | And then… the newborn speaks. | hard cut to black, one heartbeat |
-| 8 | What he said that night is in the Quran. And how his life on earth ended… two faiths tell it differently. | night sky over the town |
-| 9 | Was he killed on a cross? The Quran answers. And by the end of this film, you will know what it says. | a single hill at night, wind SFX |
+| 8 | What he said that night is in the Quran. | night sky over the town |
+| 9 | And how did his life on earth end? Was he killed on a cross? By the end of this film, you will know what the Quran says. | a single hill at night, wind SFX |
 | 10 | This is the story of Isa, alayhis salaam, the way Allah tells it. | dawn breaking over hills (title on screen only, silent) |
 
 ## Ch 1 · A child promised to Allah (0:50–2:05)
@@ -24,11 +24,12 @@ BIG QUESTION opened at 0:35 and answered only in chapter 6 (4:157–158).
 | 2 | "My Lord, I have pledged to You what is in my womb, consecrated for Your service." (3:35) | verse card |
 | 3 | But the child was a girl. She named her Maryam. (3:36) | lamp in a quiet room |
 | 4 | And she prayed that Allah protect her and her children from Satan. (3:36) | lamp brightens |
-| 5 | Allah accepted her with good acceptance, and placed her in the care of Zakariya, alayhis salaam. (3:37) | prayer chamber door |
+| 5 | Allah accepted her with good acceptance… and put her in the care of Zakariya, alayhis salaam. (3:37) | prayer chamber door |
 | 6 | Every time he entered her prayer chamber… he found provision with her. | empty chamber, a bowl in light |
 | 7 | "O Maryam, from where is this?" She said: "It is from Allah." (3:37) | close on the bowl |
-| 8 | Then one day, the angels came with news no woman had ever heard. (3:42–45) | light through a high window |
-| 9 | "Allah gives you good tidings of a word from Him, whose name will be the Messiah, Isa, the son of Maryam." (3:45) | verse card |
+| 8 | Then one day, the angels came to her. (3:42) | light through a high window |
+| 9 | "O Maryam, Allah gives you good tidings of a word from Him…" (3:45) | verse card |
+| 9b | "…whose name will be the Messiah, Isa, the son of Maryam." (3:45) | verse card |
 | 10 | A son? She had never been touched by a man. How could this be? | the empty chamber, dusk → ch 2 |
 
 ## Ch 2 · "It is easy for Me" (2:05–3:15): 19:16–21 (angel as a man, "I seek refuge in the Most Merciful", "How can I have a boy?", "It is easy for Me… a sign to the people and a mercy from Us") → ends: "Then came the hardest night of her life."
