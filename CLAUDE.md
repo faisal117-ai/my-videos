@@ -33,6 +33,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 16. FILMS follow FILM FORMAT v3 (film-guidelines.md, approved 29 Nov): cold open inside the climax scene, one big question
    held to the end, no spoken title, chapters 1–1.5 min ending on questions, lines ≤ 8 s, new picture/framing every 4–6 s,
    SFX + second voice for non-holy speakers, 8–10 min. Send the first 2 minutes for approval before building the rest.
+17. FILM cold opens end with a suspense TEASER (user, 29 Nov): 3–4 later moments, one short line + one picture each, no answers,
+   then the big question. Every teaser is paid off later in the film.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.
