@@ -420,3 +420,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov 01:34 PKT: Isa EN film APPROVED by user; scheduled Metricool post 446798878 (uuid 5913805191044482489), Sat 5 Dec 17:00, thumb + 'AI' box, media c3d6843. Next: Urdu film (Sun 6 Dec 17:00).
 - 30 Nov: Isa UR film built (9:56; Callum v3 Urdu + Kamran crowd; Maududi cards), rendering. EN honorific fix: 'Ahmad, peace be upon him' (ch05) and 'Adam, alayhis salaam' (ch09) re-voiced; EN re-render + Metricool media/description swap (post 446798878) to follow, chapters 5:45/6:35/7:37/8:20.
 - 30 Nov: Isa UR film rendered: long/05-isa-ur/05-isa-ur.mp4 (9:56, 73 MB, -14.4 LUFS, bed 12 dB under). Thumb thumbnail-ur.jpg 'صلیب پر؟ / SALEEB PAR?', title '1 Bacha Gehware Se Bola: Hazrat Isa AS | EP 5' (title.py 100). Sent for approval. EN re-render (honorific fix) running.
+- 30 Nov: Isa EN re-rendered with honorific fixes (9:10). Awaiting user OK to swap into post 446798878.
