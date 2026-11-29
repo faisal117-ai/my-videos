@@ -1,0 +1,564 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "19:27",
+     "w": [
+      6,
+      10
+     ],
+     "en": "O Mary, you have certainly done a thing unprecedented",
+     "ur": "اے مریم، یہ تو تُو نے بڑا پاپ کر ڈالا"
+    },
+    {
+     "line": 13,
+     "title": "حضرت عیسیٰ علیہ السلام",
+     "sub": "قصص الانبیاء · EP 5"
+    }
+   ],
+   "photos": [
+    "assets/gen/c00a.jpg",
+    "assets/gen/c00b.jpg",
+    "assets/gen/c00c.jpg",
+    "assets/gen/c00d.jpg",
+    "assets/gen/c00e.jpg",
+    "assets/gen/c00f.jpg",
+    "assets/gen/c00g.jpg",
+    "assets/gen/c00h.jpg",
+    "assets/gen/c00k.jpg",
+    "assets/gen/c00l.jpg",
+    "assets/gen/c00m.jpg",
+    "assets/gen/c00n.jpg",
+    "assets/gen/c00i.jpg",
+    "assets/gen/c00j.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [
+    {
+     "line": 6,
+     "at": -0.3,
+     "amp": 8,
+     "dur": 1.0
+    }
+   ],
+   "glows": [
+    {
+     "line": 6,
+     "at": 0.2,
+     "dur": 2.5,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "اللہ کی نذر کی گئی بچی",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:35",
+     "w": [
+      5,
+      14
+     ],
+     "en": "My Lord, indeed I have pledged to You what is in my womb, consecrated [for Your service], so accept this from me",
+     "ur": "میرے پروردگار! میں اس بچے کو جو میرے پیٹ میں ہے تیری نذر کرتی ہوں"
+    },
+    {
+     "line": 8,
+     "q": "3:37",
+     "w": [
+      23,
+      34
+     ],
+     "en": "It is from Allah. Indeed, Allah provides for whom He wills without account",
+     "ur": "اللہ کے پاس سے آیا ہے، اللہ جسے چاہتا ہے بے حساب دیتا ہے"
+    },
+    {
+     "line": 10,
+     "q": "3:45",
+     "w": [
+      4,
+      14
+     ],
+     "en": "O Mary, indeed Allah gives you good tidings of a word from Him, whose name will be the Messiah, Jesus, the son of Mary",
+     "ur": "اے مریمؑ! اللہ تجھے اپنے ایک فرمان کی خوش خبری دیتا ہے اُس کا نام مسیح عیسیٰ ابن مریم ہوگا"
+    }
+   ],
+   "photos": [
+    "assets/gen/c01a.jpg",
+    "assets/gen/c01b.jpg",
+    "assets/gen/c01c.jpg",
+    "assets/gen/c01d.jpg",
+    "assets/gen/c01e.jpg",
+    "assets/gen/c01f.jpg",
+    "assets/gen/c01g.jpg",
+    "assets/gen/c01h.jpg",
+    "assets/gen/c01i.jpg",
+    "assets/gen/c01j.jpg",
+    "assets/gen/c01k.jpg",
+    "assets/gen/c01l.jpg",
+    "assets/gen/c01m.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 9,
+     "at": 0.2,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "یہ میرے لیے آسان ہے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 7,
+     "q": "19:21",
+     "w": [
+      3,
+      7
+     ],
+     "en": "your Lord says, 'It is easy for Me",
+     "ur": "تیرا رب فرماتا ہے کہ ایسا کرنا میرے لیے بہت آسان ہے"
+    }
+   ],
+   "photos": [
+    "assets/gen/c02a.jpg",
+    "assets/gen/c02b.jpg",
+    "assets/gen/c02c.jpg",
+    "assets/gen/c02d.jpg",
+    "assets/gen/c02e.jpg",
+    "assets/gen/c02f.jpg",
+    "assets/gen/c02g.jpg",
+    "assets/gen/c02h.jpg",
+    "assets/gen/c02i.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "کھجور کے درخت تلے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "q": "19:25",
+     "w": [
+      1,
+      8
+     ],
+     "en": "And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates",
+     "ur": "اور تو ذرا اِس درخت کے تنے کو ہلا، تیرے اوپر تر و تازہ کھجوریں ٹپک پڑیں گی"
+    }
+   ],
+   "photos": [
+    "assets/gen/c03a.jpg",
+    "assets/gen/c03b.jpg",
+    "assets/gen/c03c.jpg",
+    "assets/gen/c03d.jpg",
+    "assets/gen/c03e.jpg",
+    "assets/gen/c03f.jpg",
+    "assets/gen/c03g.jpg",
+    "assets/gen/c03h.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "گہوارہ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "19:30",
+     "w": [
+      1,
+      8
+     ],
+     "en": "Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet",
+     "ur": "میں اللہ کا بندہ ہوں اُس نے مجھے کتاب دی، اور نبی بنایا"
+    }
+   ],
+   "photos": [
+    "assets/gen/c00e.jpg",
+    "assets/gen/c04b.jpg",
+    "assets/gen/c04c.jpg",
+    "assets/gen/c04d.jpg",
+    "assets/gen/c04e.jpg",
+    "assets/gen/c04f.jpg",
+    "assets/gen/c04h.jpg",
+    "assets/gen/c04i.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 2,
+     "at": 0.1,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "اللہ کے حکم سے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "3:49",
+     "w": [
+      11,
+      23
+     ],
+     "en": "I design for you from clay [that which is] like the form of a bird, then I breathe into it and it becomes a bird by permission of Allah",
+     "ur": "میں تمہارے سامنے مٹی سے پرندے کی صورت میں ایک مجسمہ بناتا ہوں اور اس میں پھونک مارتا ہوں، وہ اللہ کے حکم سے پرندہ بن جاتا ہے"
+    }
+   ],
+   "photos": [
+    "assets/gen/c05a.jpg",
+    "assets/gen/c05b.jpg",
+    "assets/gen/c05c.jpg",
+    "assets/gen/c00k.jpg",
+    "assets/gen/c05d.jpg",
+    "assets/gen/c05e.jpg",
+    "assets/gen/c05f.jpg",
+    "assets/gen/c05g.jpg",
+    "assets/gen/c05h.jpg",
+    "assets/gen/c05i.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "آسمان سے خوان",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "q": "5:114",
+     "w": [
+      5,
+      18
+     ],
+     "en": "O Allah, our Lord, send down to us a table [spread with food] from the heaven to be for us a festival for the first of us and the last of us and a sign from You",
+     "ur": "خدایا! ہمارے رب! ہم پر آسمان سے ایک خوان نازل کر جو ہمارے لیے اور ہمارے اگلوں پچھلوں کے لیے خوشی کا موقع قرار پائے اور تیری طرف سے ایک نشانی ہو"
+    }
+   ],
+   "photos": [
+    "assets/gen/c06a.jpg",
+    "assets/gen/c00l.jpg",
+    "assets/gen/c06c.jpg",
+    "assets/gen/c06d.jpg",
+    "assets/gen/c06e.jpg",
+    "assets/gen/c00m.jpg"
+   ],
+   "photo_at": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "سازش",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:54",
+     "w": [
+      1,
+      6
+     ],
+     "en": "And the disbelievers planned, but Allah planned. And Allah is the best of planners",
+     "ur": "جواب میں اللہ نے بھی اپنی خفیہ تدبیر کی اور ایسی تدبیروں میں اللہ سب سے بڑھ کر ہے"
+    },
+    {
+     "line": 7,
+     "q": "4:157",
+     "w": [
+      10,
+      16
+     ],
+     "en": "And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them",
+     "ur": "انہوں نے نہ اس کو قتل کیا نہ صلیب پر چڑھایا بلکہ معاملہ ان کے لیے مشتبہ کر دیا گیا"
+    },
+    {
+     "line": 11,
+     "q": "4:158",
+     "w": [
+      1,
+      4
+     ],
+     "en": "Rather, Allah raised him to Himself",
+     "ur": "بلکہ اللہ نے اس کو اپنی طرف اٹھا لیا"
+    }
+   ],
+   "photos": [
+    "assets/gen/c07a.jpg",
+    "assets/gen/c07b.jpg",
+    "assets/gen/c07c.jpg",
+    "assets/gen/c07d.jpg",
+    "assets/gen/c00i.jpg",
+    "assets/gen/c07f.jpg",
+    "assets/gen/c07g.jpg",
+    "assets/gen/c07h.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    11,
+    12
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 11,
+     "at": 0.1,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "وہ واپس آئیں گے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "text": "ابن مریم تم میں *عادل حاکم* بن کر اتریں گے",
+     "ref": "صحیح بخاری 3448 (مفہوم)"
+    }
+   ],
+   "photos": [
+    "assets/gen/c08a.jpg",
+    "assets/gen/c08b.jpg",
+    "assets/gen/c08c.jpg",
+    "assets/gen/c08d.jpg",
+    "assets/gen/c08e.jpg"
+   ],
+   "photo_at": [
+    0,
+    2,
+    3,
+    4,
+    6
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "ایک دین",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:59",
+     "w": [
+      1,
+      7
+     ],
+     "en": "Indeed, the example of Jesus to Allah is like that of Adam",
+     "ur": "اللہ کے نزدیک عیسیٰؑ کی مثال آدمؑ کی سی ہے"
+    },
+    {
+     "line": 6,
+     "text": "ان کی مائیں الگ ہیں… مگر *دین ایک* ہے",
+     "ref": "صحیح بخاری 3443 (مفہوم)"
+    },
+    {
+     "line": 10,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/c03g.jpg",
+    "assets/gen/c09b.jpg",
+    "assets/gen/c09c.jpg",
+    "assets/gen/c09d.jpg",
+    "assets/gen/c09e.jpg",
+    "assets/gen/c09f.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    3,
+    4,
+    7,
+    9
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -14,
+   "prompt": "a crowd of villagers murmuring outdoors at dusk, uneasy whispers, light wind, no music",
+   "until": [
+    0,
+    6
+   ]
+  },
+  {
+   "ch": 0,
+   "gain": -12,
+   "prompt": "a single deep heartbeat then silence, no music",
+   "line": 6,
+   "dur": 2.5
+  },
+  {
+   "ch": 0,
+   "gain": -15,
+   "prompt": "night wind over an empty hill, distant, no music",
+   "line": 12,
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "peaceful morning in a stone courtyard, doves cooing, soft breeze, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -16,
+   "prompt": "soft wind in a quiet stone room, distant birds, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -16,
+   "prompt": "dry desert wind, then a gentle stream of flowing water, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "a hushed crowd at night, torches crackling softly, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "ancient town square ambience, distant voices and footsteps, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -16,
+   "prompt": "wind on an open hilltop, distant birds, no music",
+   "until_end": true
+  },
+  {
+   "ch": 7,
+   "gain": -16,
+   "prompt": "night wind and crickets, tense and quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 8,
+   "gain": -16,
+   "prompt": "calm morning breeze over open land, no music",
+   "until_end": true
+  },
+  {
+   "ch": 9,
+   "gain": -16,
+   "prompt": "soft dawn breeze, birdsong, no music",
+   "until_end": true
+  }
+ ],
+ "lang": "ur"
+}

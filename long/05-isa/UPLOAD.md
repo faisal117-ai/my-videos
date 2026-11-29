@@ -19,10 +19,10 @@ Chapters
 3:03 Under the palm tree
 3:51 The cradle
 4:43 By Allah's permission
-5:44 A table from the sky
-6:33 The plan
-7:36 He will return
-8:18 One religion
+5:45 A table from the sky
+6:35 The plan
+7:37 He will return
+8:20 One religion
 
 Sources: Quran (Sahih International): Al Imran 3:35–59; Maryam 19:16–36; Al-Ma'idah 5:110–117; An-Nisa 4:157–158; As-Saff 61:6. Hadith (meaning): Sahih al-Bukhari 3448, 3443.
 No prophet, no Maryam (AS), no angel and no disciple is shown in any form. Scenes are AI-generated images.

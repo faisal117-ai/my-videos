@@ -1,0 +1,99 @@
+<template>
+  <style>
+    #c08 { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    .c08-st { position: absolute; border-radius: 50%; background: #eef4ff; box-shadow: 0 0 6px rgba(220,235,255,0.9); }
+    .c08-mote { position: absolute; border-radius: 50%; }
+    .c08-full { position: absolute; inset: 0; }
+    .c08-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+    .c08-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    .c08-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 300px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.75), rgba(0,0,0,0)); }
+    .c08-cap { position: absolute; left: 210px; right: 210px; bottom: 64px; text-align: center;
+      font-family: "Cormorant Garamond"; font-weight: 600; font-size: 54px; line-height: 1.12; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c08-cardwrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 80%); }
+    .c08-card { max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+    .c08-ar { font-family: "Amiri Quran"; font-size: 70px; line-height: 1.8; color: #fff6e6; text-shadow: 0 0 30px rgba(215,236,255,0.4); }
+    .c08-en { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 50px; line-height: 1.18; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c08-ctext { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 76px; line-height: 1.1; color: #f5ead6;
+      text-shadow: 0 3px 22px rgba(0,0,0,0.9); }
+    .c08-hi { color: var(--accent); }
+    .c08-ref { font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 10px 24px; background: rgba(0,0,0,0.4); }
+    .c08-title { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 118px; line-height: 1.02; color: #f5ead6;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.8); }
+    .c08-tsub { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: var(--accent); }
+    .c08-mark { font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 0.32em; color: #f5ead6; }
+    .c08-mark span { color: var(--accent); }
+    .c08-endt { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: #f5ead6; }
+    .c08-btn { font-family: Inter, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; color: #120b08;
+      background: var(--accent); border-radius: 999px; padding: 18px 48px; }
+    .c08-label { position: absolute; left: 90px; top: 70px; }
+    .c08-label b { display: block; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.3em; color: var(--accent); }
+    .c08-label i { display: block; font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-size: 60px; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c08-brand { position: absolute; right: 80px; top: 70px; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px;
+      letter-spacing: 0.32em; color: rgba(245,234,214,0.7); }
+    .c08-brand span { color: var(--accent); }
+    .c08-fade { position: absolute; inset: 0; background: #000; }
+
+    .c08-ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
+    .c08-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .c08-cap { font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 44px; line-height: 1.9; direction: rtl; bottom: 40px; }
+    .c08-urtr { font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400; font-size: 44px; line-height: 1.9; }
+    .c08-ctext { font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 60px; line-height: 1.9; direction: rtl; }
+    .c08-label i, .c08-title, .c08-tsub, .c08-endt { font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400; direction: rtl; line-height: 1.8; }
+    .c08-title { font-size: 92px; } .c08-tsub { font-size: 46px; } .c08-label i { font-size: 48px; } .c08-endt { font-size: 44px; }
+    .c08-label b { letter-spacing: 0; font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 30px; }
+
+  </style>
+  <div id="c08" data-composition-id="c08" data-width="1920" data-height="1080">
+    <div id="c08-scene" class="clip" data-start="0" data-duration="45.30" style="position:absolute;inset:0" data-layout-allow-overflow>
+      <div id="c08-cam" class="c08-cam"><div id="c08-ph0" class="c08-ph"><img src="assets/gen/c08a.jpg" alt=""></div><div id="c08-ph1" class="c08-ph"><img src="assets/gen/c08b.jpg" alt=""></div><div id="c08-ph2" class="c08-ph"><img src="assets/gen/c08c.jpg" alt=""></div><div id="c08-ph3" class="c08-ph"><img src="assets/gen/c08d.jpg" alt=""></div><div id="c08-ph4" class="c08-ph"><img src="assets/gen/c08e.jpg" alt=""></div>
+      </div>
+    </div>
+    <div id="c08-scr" class="c08-scrim clip" data-start="0" data-duration="45.30"></div>
+    <div id="c08-lab" class="c08-label clip" data-start="0.3" data-duration="4.6"><b>باب 8</b><i>وہ واپس آئیں گے</i></div>
+    <div id="c08-cp0" class="c08-cap clip" data-start="0.22" data-duration="3.88">نبی کریم صلی اللہ علیہ وسلم نے ایک وعدہ فرمایا۔</div>
+    <div id="c08-cp1" class="c08-cap clip" data-start="11.94" data-duration="4.04">اور مال اتنا ہوگا کہ کوئی اسے قبول نہ کرے گا۔</div>
+    <div id="c08-cp2" class="c08-cap clip" data-start="15.98" data-duration="3.16">اور اللہ کے لیے ایک سجدہ دنیا</div>
+    <div id="c08-cp3" class="c08-cap clip" data-start="19.14" data-duration="5.52">اور اس کی ہر چیز سے بہتر ہوگا۔ اور قیامت کے دن اللہ ان سے پوچھے گا:</div>
+    <div id="c08-cp4" class="c08-cap clip" data-start="24.66" data-duration="2.58">کیا تم نے لوگوں سے کہا تھا کہ اللہ</div>
+    <div id="c08-cp5" class="c08-cap clip" data-start="27.24" data-duration="5.59">کے سوا مجھے اور میری ماں کو خدا بنا لو؟ وہ عرض کریں گے: سبحان اللہ!</div>
+    <div id="c08-cp6" class="c08-cap clip" data-start="32.83" data-duration="2.77">مجھے یہ کہنے کا کوئی حق نہ تھا۔</div>
+    <div id="c08-cp7" class="c08-cap clip" data-start="35.61" data-duration="3.85">میں نے ان سے صرف وہی کہا جس کا آپ نے حکم دیا…</div>
+    <div id="c08-cp8" class="c08-cap clip" data-start="39.46" data-duration="5.24">…کہ اللہ کی بندگی کرو، جو میرا رب بھی ہے اور تمہارا رب بھی۔</div>
+    <div id="c08-k0w" class="c08-cardwrap clip" data-start="4.15" data-duration="6.99"><div id="c08-k0" class="c08-card"><div class="c08-ctext">ابن مریم تم میں <span class="c08-hi">عادل حاکم</span> بن کر اتریں گے</div><div class="c08-ref">صحیح بخاری 3448 (مفہوم)</div></div></div>
+    <div id="c08-fadeIn" class="c08-fade clip" data-start="0" data-duration="0.55" style="opacity:1"></div>
+    <div id="c08-fadeOut" class="c08-fade clip" data-start="44.80" data-duration="0.50" style="opacity:0"></div>
+    <div id="c08-br" class="c08-brand clip" data-start="0" data-duration="45.30">HAQ <span>·</span> STORIES</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#c08-ph0", {opacity: 1}, 0);
+    tl.fromTo("#c08-ph0", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 10.36, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#c08-ph0", {opacity: 0, duration: 0.3}, 10.41);
+    tl.fromTo("#c08-ph1", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 9.36);
+    tl.fromTo("#c08-ph1", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 7.10, ease: "none", immediateRender: false}, 9.36);
+    tl.to("#c08-ph1", {opacity: 0, duration: 0.3}, 16.51);
+    tl.fromTo("#c08-ph2", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 15.46);
+    tl.fromTo("#c08-ph2", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.78, ease: "none", immediateRender: false}, 15.46);
+    tl.to("#c08-ph2", {opacity: 0, duration: 0.3}, 22.29);
+    tl.fromTo("#c08-ph3", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 21.24);
+    tl.fromTo("#c08-ph3", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 9.66, ease: "none", immediateRender: false}, 21.24);
+    tl.to("#c08-ph3", {opacity: 0, duration: 0.3}, 30.95);
+    tl.fromTo("#c08-ph4", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 29.90);
+    tl.fromTo("#c08-ph4", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 15.40, ease: "none", immediateRender: false}, 29.90);
+    tl.fromTo("#c08-k0w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 4.15);
+    tl.fromTo("#c08-k0", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 4.15);
+    tl.fromTo("#c08-lab", {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.60, ease: "power2.out", immediateRender: false}, 0.30);
+    tl.fromTo("#c08-lab", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 4.40);
+    tl.fromTo("#c08-scene", {scale: 1.0, x: 0}, {scale: 1.06, x: 30, duration: 45.30, ease: "none", immediateRender: false}, 0.00);
+    tl.fromTo("#c08-fadeIn", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 0.00);
+    tl.fromTo("#c08-fadeOut", {opacity: 0}, {opacity: 1, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 44.80);
+    window.__timelines["c08"] = tl;
+  </script>
+</template>
