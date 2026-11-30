@@ -1,0 +1,124 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "text": "“O Allah, if this band is destroyed, You will not be *worshipped* on the earth.”",
+     "ref": "Sahih Muslim 1763 (meaning)"
+    },
+    {
+     "line": 15,
+     "title": "Badr",
+     "sub": "313 against 1,000 · Stories of Islam"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.jpg",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/a13.jpg",
+    "assets/gen/a14.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 8,
+     "at": 0.2,
+     "dur": 2.5,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "The Caravan",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "q": "8:7",
+     "w": [
+      1,
+      14
+     ],
+     "en": "when Allah promised you one of the two groups - that it would be yours - and you wished that the unarmed one would be yours"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/b10.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -15,
+   "prompt": "desert wind at night, distant murmur of a large army, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "desert morning, wind, distant camel bells, no music",
+   "until_end": true
+  }
+ ]
+}
