@@ -40,7 +40,7 @@ Allah had also shown His Prophet the enemy in a dream, as few. And when the armi
 [CLIFF] In the morning the valley fell silent. Then three men stepped out from the army of Quraysh and called for a duel.
 
 ## 3:55 Chapter 4: The duel
-Their names were Utbah, Shaybah and al-Walid, three of the most powerful men of Quraysh.
+Their names were Utbah, Shaybah and al-Walid.
 From the Muslim ranks, three men stepped forward to meet them: Hamzah, Ali and Ubaydah, Razi Allah hu Anhum.
 Allah revealed about them: "These are two adversaries who disputed concerning their Lord." [card 22:19 · Bukhari 3965]
 The duel ended, and the two armies began to move toward each other.
