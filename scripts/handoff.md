@@ -482,3 +482,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user: 'Related video, pin comment, 2-step verification and end screen I will do. Add them in reminder.' Daily reminder + 5 Dec + 12 Dec reminders now send him that checklist (and still do playlists themselves); one-time reminder 1 Dec 12:00 PKT (trig_01R6H7FGe11iJEH77BzaZ7BP) for 2-step + end screens on the 9 films. CLAUDE.md rule 26.
 - 1 Dec: user: 'tell me whenever you need me, even for a minor task you can't do yourself' → CLAUDE.md rule 26.
 - 1 Dec: user asked about upcoming films in the channel description: description now lists only published films + a '⏳ Coming soon' line (Isa 5/6 Dec, Badr 12/13 Dec); the daily reminder moves each film into the published list the evening it goes live and keeps Coming soon current.
+- 1 Dec: user: DON'T retitle the November Shorts (keep their titles). Only films were retitled search-first.
