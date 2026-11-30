@@ -19,7 +19,7 @@ Owner mandate: "complete audit and do whatever appropriate, as owner". Builds on
 - The 14 remaining old videos: description, tags, clean titles, category Education, language set.
 - 38 old Shorts added to the playlists (Prophets +8, Quran & Hadith +16, Comfort +14).
 - 9 films: category Education (Yusuf EN was 'People & Blogs') and English/Urdu language set.
-- The daily "Related video" reminder is turned OFF, and the reminders no longer ask for pinning. YouTube has no API for either, and Related video brings fewer than 1 % of viewers (playbook). Playlists, clip Shorts and film links in descriptions and first comments do the job.
+- The daily reminder now files each day's Shorts into playlists itself and never asks for Related video or pinning. YouTube has no API for either, and Related video brings fewer than 1 % of viewers (playbook). Playlists, clip Shorts and film links in descriptions and first comments do the job.
 - Upload defaults are not needed: every upload goes through Metricool, which sets the category and the AI label per post.
 
 ## Only YouTube Studio can do (no API exists)
