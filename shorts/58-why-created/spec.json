@@ -1,173 +1,174 @@
 {
-  "accent": "#f2b04a",
-  "embers": false,
-  "motes": 0.35,
-  "mote": "#f6dcae",
-  "flash": 0.0,
-  "bed_volume": 1.0,
-  "hold_end": 0.3,
-  "text_top": 300,
-  "text_bottom": 780,
-  "tr_size": 56,
-  "scene": "photos",
-  "photos": [
-    "assets/gen/s1.jpg",
-    "assets/gen/s2.jpg",
-    "assets/gen/s3.jpg",
-    "assets/gen/s4.jpg",
-    "assets/gen/s5.jpg"
-  ],
-  "push": 0.12,
-  "shot2": 4.5,
-  "transform": 2,
-  "bright": true,
-  "shakes": [
-    {
-      "beat": 0,
-      "at": 0.3,
-      "amp": 8,
-      "dur": 1.0
-    },
-    {
-      "beat": 2,
-      "at": 0.0,
-      "amp": 10,
-      "dur": 1.4
-    }
-  ],
-  "glows": [
-    {
-      "beat": 2,
-      "at": 0.1,
-      "dur": 3.0,
-      "peak": 0.25
-    },
-    {
-      "beat": 2,
-      "at": 0.2,
-      "dur": 3.5,
-      "peak": 0.25
-    }
-  ],
-  "sound": [
-    {
-      "prompt": "lib",
-      "src": "../../long/01-yusuf/assets/sfx/992f69b875be.mp3",
-      "beat": 0,
-      "offset": 0,
-      "dur": 100,
-      "gain": -17,
-      "fade_in": 0.5,
-      "fade_out": 1.5
-    },
-    {
-      "prompt": "lib",
-      "src": "../03-cave/assets/sfx/03b5f68efefc.mp3",
-      "beat": 0,
-      "offset": 0.2,
-      "dur": 3,
-      "gain": -13,
-      "fade_in": 0.02,
-      "fade_out": 1
-    },
-    {
-      "prompt": "lib",
-      "src": "../../long/04-sulaiman/assets/sfx/93fa1b20e45f.mp3",
-      "beat": 1,
-      "offset": 0,
-      "dur": 8,
-      "gain": -13,
-      "fade_in": 0.5,
-      "fade_out": 1.5
-    },
-    {
-      "prompt": "lib",
-      "src": "../../long/04-sulaiman/assets/sfx/72cc4baec592.mp3",
-      "beat": 2,
-      "offset": -3.6,
-      "dur": 3.8,
-      "gain": -8,
-      "fade_in": 0.4,
-      "fade_out": 0.3
-    },
-    {
-      "prompt": "lib",
-      "src": "../../long/04-sulaiman/assets/sfx/f0b78dedaad6.mp3",
-      "beat": 2,
-      "offset": 0,
-      "dur": 4,
-      "gain": -7,
-      "fade_in": 0.02,
-      "fade_out": 1.5
-    },
-    {
-      "prompt": "lib",
-      "src": "../06-ant/assets/sfx/cabf6e6577de.mp3",
-      "beat": 2,
-      "offset": 0,
-      "dur": 30,
-      "gain": -13,
-      "fade_in": 1.0,
-      "fade_out": 1.5
-    }
-  ],
-  "beats": [
-    {
-      "text": "Why did Allah create you? Most never ask.",
-      "ur": "اللہ نے آپ کو کیوں پیدا کیا؟ اکثر لوگ پوچھتے ہی نہیں",
-      "mood": {
-        "warm": 0.12,
-        "cool": 0
-      },
-      "hook": true,
-      "reveal": false
-    },
-    {
-      "text": "Not money. Not fame.",
-      "ur": "نہ دولت، نہ شہرت",
-      "mood": {
-        "warm": 0.12,
-        "cool": 0
-      }
-    },
-    {
-      "q": "51:56",
-      "ar_words": [
-        1,
-        6
-      ],
-      "en": "And I did not create the jinn and mankind except to worship Me",
-      "ur_a": [
-        "میں نے جن",
-        "میری بندگی کریں"
-      ],
-      "ref": "Adh-Dhariyat 51:56",
-      "mood": {
-        "warm": 0.12,
-        "cool": 0
-      },
-      "arabic": "وَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ",
-      "translation": "“And I did not create the jinn and mankind except to worship Me”",
-      "ur": "میں نے جن اور انسانوں کو اِس کے سوا کسی کام کے لیے پیدا نہیں کیا ہے کہ وہ میری بندگی کریں"
-    },
-    {
-      "text": "To worship Him. That's why you're here.",
-      "ur": "اسی کی بندگی۔ آپ اسی لیے یہاں ہیں",
-      "size": 100,
-      "mood": {
-        "warm": 0.12,
-        "cool": 0
-      }
-    },
-    {
-      "text": "Every prayer is your purpose.",
-      "ur": "ہر نماز آپ کا مقصد ہے",
-      "follow": "Send this to someone who needs it",
-      "mood": {
-        "warm": 0.12,
-        "cool": 0
-      },
-      "stay": true
-    }
-  ]
+ "accent": "#f2b04a",
+ "embers": false,
+ "motes": 0.35,
+ "mote": "#f6dcae",
+ "flash": 0.0,
+ "bed_volume": 1.0,
+ "hold_end": 0.3,
+ "text_top": 300,
+ "text_bottom": 780,
+ "tr_size": 56,
+ "scene": "photos",
+ "photos": [
+  "assets/gen/s1.jpg",
+  "assets/gen/s2.jpg",
+  "assets/gen/s3.jpg",
+  "assets/gen/s4.jpg",
+  "assets/gen/s5.jpg"
+ ],
+ "push": 0.12,
+ "shot2": 4.5,
+ "transform": 2,
+ "bright": true,
+ "shakes": [
+  {
+   "beat": 0,
+   "at": 0.3,
+   "amp": 8,
+   "dur": 1.0
+  },
+  {
+   "beat": 2,
+   "at": 0.0,
+   "amp": 10,
+   "dur": 1.4
+  }
+ ],
+ "glows": [
+  {
+   "beat": 2,
+   "at": 0.1,
+   "dur": 3.0,
+   "peak": 0.25
+  },
+  {
+   "beat": 2,
+   "at": 0.2,
+   "dur": 3.5,
+   "peak": 0.25
+  }
+ ],
+ "sound": [
+  {
+   "prompt": "lib",
+   "src": "../../long/01-yusuf/assets/sfx/992f69b875be.mp3",
+   "beat": 0,
+   "offset": 0,
+   "dur": 100,
+   "gain": -17,
+   "fade_in": 0.5,
+   "fade_out": 1.5
+  },
+  {
+   "prompt": "lib",
+   "src": "../03-cave/assets/sfx/03b5f68efefc.mp3",
+   "beat": 0,
+   "offset": 0.2,
+   "dur": 3,
+   "gain": -13,
+   "fade_in": 0.02,
+   "fade_out": 1
+  },
+  {
+   "prompt": "lib",
+   "src": "../../long/04-sulaiman/assets/sfx/93fa1b20e45f.mp3",
+   "beat": 1,
+   "offset": 0,
+   "dur": 8,
+   "gain": -13,
+   "fade_in": 0.5,
+   "fade_out": 1.5
+  },
+  {
+   "prompt": "lib",
+   "src": "../../long/04-sulaiman/assets/sfx/72cc4baec592.mp3",
+   "beat": 2,
+   "offset": -3.6,
+   "dur": 3.8,
+   "gain": -8,
+   "fade_in": 0.4,
+   "fade_out": 0.3
+  },
+  {
+   "prompt": "lib",
+   "src": "../../long/04-sulaiman/assets/sfx/f0b78dedaad6.mp3",
+   "beat": 2,
+   "offset": 0,
+   "dur": 4,
+   "gain": -7,
+   "fade_in": 0.02,
+   "fade_out": 1.5
+  },
+  {
+   "prompt": "lib",
+   "src": "../06-ant/assets/sfx/cabf6e6577de.mp3",
+   "beat": 2,
+   "offset": 0,
+   "dur": 30,
+   "gain": -13,
+   "fade_in": 1.0,
+   "fade_out": 1.5
+  }
+ ],
+ "beats": [
+  {
+   "text": "Why did Allah create you? Most never ask.",
+   "ur": "اللہ نے آپ کو کیوں پیدا کیا؟ اکثر لوگ پوچھتے ہی نہیں",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "Not money. Not fame.",
+   "ur": "نہ دولت، نہ شہرت",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "51:56",
+   "ar_words": [
+    1,
+    6
+   ],
+   "en": "And I did not create the jinn and mankind except to worship Me",
+   "ur_a": [
+    "میں نے جن",
+    "میری بندگی کریں"
+   ],
+   "ref": "Adh-Dhariyat 51:56",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "arabic": "وَمَا خَلَقۡتُ ٱلۡجِنَّ وَٱلۡإِنسَ إِلَّا لِيَعۡبُدُونِ",
+   "translation": "“And I did not create the jinn and mankind except to worship Me”",
+   "ur": "میں نے جن اور انسانوں کو اِس کے سوا کسی کام کے لیے پیدا نہیں کیا ہے کہ وہ میری بندگی کریں"
+  },
+  {
+   "text": "To worship Him. That's why you're here.",
+   "ur": "اسی کی بندگی۔ آپ اسی لیے یہاں ہیں",
+   "size": 100,
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Every prayer is your purpose.",
+   "ur": "ہر نماز آپ کا مقصد ہے",
+   "follow": "Send this to someone who needs it",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "word_captions": true
 }

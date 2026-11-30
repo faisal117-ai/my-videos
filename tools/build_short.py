@@ -1794,6 +1794,38 @@ SCENES["photos"] = photos_scene
 SCENES.update({"ruins": ruins_scene, "sea": sea_scene, "river": river_scene, "birds": birds_scene, "ayyub": ayyub_scene, "drown": drown_scene})
 
 
+def word_captions(spec: dict, beats: list) -> tuple[str, str]:
+    """One spoken word at a time, big and centred (caption test, user 30 Nov). Skips the hook beat and verse beats."""
+    import re as _re
+    d = Path(spec["_dir"])
+    tim = json.loads((d / "assets/timings.json").read_text(encoding="utf-8"))
+    take = json.loads((d / "assets/take.json").read_text(encoding="utf-8"))
+    cs = take.get("character_start_times_seconds")
+    if not cs:
+        return "", ""
+    lines = [t["text"] for t in tim]
+    out, pos = [], 0
+    for i, line in enumerate(lines):
+        b = beats[i]
+        off = tim[i]["start"] - cs[min(pos, len(cs) - 1)]
+        skip = i == 0 or b.get("q") or b.get("arabic")
+        for m in _re.finditer(r"\S+", line):
+            if not skip and pos + m.start() < len(cs):
+                out.append([cs[pos + m.start()] + off, m.group(0)])
+        pos += len(line) + 1
+    divs = []
+    for k, (t0, w) in enumerate(out):
+        t1 = out[k + 1][0] if k + 1 < len(out) and out[k + 1][0] - t0 < 1.2 else t0 + 0.6
+        divs.append(f'<div id="wc{k}" class="wc clip" data-start="{max(t0 - 0.02, 0):.2f}" data-duration="{max(t1 - t0, 0.12):.2f}" '
+                    f'data-track-index="9">{esc(w)}</div>')
+    css = """
+      .wc { position: absolute; left: 60px; right: 60px; top: 1180px; text-align: center; font-family: Inter; font-weight: 900;
+        font-size: 120px; line-height: 1.05; color: #fff; -webkit-text-stroke: 3px #000; z-index: 50;
+        text-shadow: 0 6px 30px rgba(0,0,0,0.9), 0 0 4px rgba(0,0,0,1); }
+      .txt:not(.hook):not(.cta), .txt:not(.hook) ~ .ur, .txt:not(.hook) ~ .sub { display: none !important; }"""
+    return "\n".join("      " + x for x in divs), css
+
+
 def vo_len(spec: dict) -> float:
     with wave.open(str(Path(spec["_dir"], "assets/narration.wav"))) as w:
         return w.getnframes() / w.getframerate() - 0.005
@@ -1837,6 +1869,7 @@ def index_html(spec: dict, beats: list, total: float) -> str:
         hosts.append(f'''      <div id="{bid}" data-composition-id="{bid}" data-composition-src="compositions/{bid}.html"
         data-start="{b["start"]:.2f}" data-duration="{b["dur"]:.2f}" data-track-index="2" data-track-kind="graphics"
         data-width="{W}" data-height="{H}" style="z-index:2"></div>''')
+    _wc_html, _wc_css = word_captions(spec, beats) if spec.get("word_captions") else ("", "")
     audio = ""
     if Path(spec["_dir"], "assets/ambience.wav").exists():
         audio = (f'\n      <audio id="amb" class="clip" src="assets/ambience.wav" data-start="0" '
@@ -1891,7 +1924,7 @@ def index_html(spec: dict, beats: list, total: float) -> str:
       .btn {{ align-self: center; font-family: Inter; font-weight: 700; font-size: 40px; letter-spacing: 0.08em;
         color: #120b08; background: var(--accent); border-radius: 999px; padding: 22px 48px; }}
       .follow {{ align-self: center; margin-top: 18px; font-family: Inter; font-weight: 800; font-size: 34px; letter-spacing: 0.06em;
-        color: var(--accent); border: 3px solid var(--accent); background: rgba(0,0,0,0.45); border-radius: 999px; padding: 14px 34px; }}{COMPACT_CSS if spec.get("scene") == "photos" else ""}{(CALM_HOOK_CSS if spec.get("calm_hook") else HOOK_CSS) if spec.get("bright") else ""}
+        color: var(--accent); border: 3px solid var(--accent); background: rgba(0,0,0,0.45); border-radius: 999px; padding: 14px 34px; }}{COMPACT_CSS if spec.get("scene") == "photos" else ""}{(CALM_HOOK_CSS if spec.get("calm_hook") else HOOK_CSS) if spec.get("bright") else ""}{_wc_css}
     </style>
   </head>
   <body>
@@ -1901,6 +1934,7 @@ def index_html(spec: dict, beats: list, total: float) -> str:
         data-start="0" data-duration="{total:.2f}" data-track-index="1" data-track-kind="graphics"
         data-width="{W}" data-height="{H}" style="z-index:1"></div>
 {chr(10).join(hosts)}
+{_wc_html}
       <audio id="vo" class="clip" src="assets/narration.wav" data-start="0" data-duration="{vo_len(spec):.2f}"
         data-track-index="10" data-volume="1"></audio>{audio}
     </div>
