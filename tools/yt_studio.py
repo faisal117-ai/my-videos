@@ -111,3 +111,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def raw(method, path, body=None):
+    """For one-off calls from other scripts: api() with JSON body."""
+    return api(method, path, body)

@@ -56,6 +56,10 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    silence, the turn), varied sentence length, pauses, every emotion sourced (e.g. 8:6, 8:47), never a list of events.
 24. END CARD fits the film (user, 30 Nov, Badr UR): non-prophet films/short movies set the end card "sub" in spec.json
    (EN "True stories from the Quran and Sunnah", UR "قرآن اور سنت کی سچی کہانیاں"); the default "Stories of the prophets" is for prophet films only.
+25. FILM TITLES ARE SEARCH-FIRST (audit 1 Dec, user: 'do it yourself as owner'): "Prophet X (AS) Full Movie: <hook>" /
+   "Hazrat X AS Ka Waqia Full Movie: <hook>", 45–60 chars, first description line = the search sentence. Every new film and
+   Short goes into its playlist after it goes live (scripts/playlists.json; tools/yt_studio.py, owner sign-in via google.com/device,
+   writes via youtube.googleapis.com). Edit published videos only for changes the user approved or asked for.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
@@ -88,8 +92,8 @@ Skills that have nothing to do with videos (keyboard shortcuts, config, code rev
 - Shorts 30–45 s, aim 30–35 (never over 45 s; user 25 Nov, FORMAT v2 in shorts-plan.md). Hook in 5 s, a question held open, suspense, the core message (dua / mercy / gratitude), a real closing lesson,
   and the ending "Watch the full movie(s) of <named film(s)>, link(s) below" (story Shorts) or "Send this to someone who needs it" (comfort Shorts, film link in description/Related video).
 - House style = shorts/24-cave (20 Nov; see shorts-plan.md). Gemini scenes for every Short and film; captions in the top band. No instrumental music (voice-only humming is fine).
-- Arabic phrases in Arabic script in the TTS text, checked with speech-to-text. Callum narrates.
-- After render: `tools/mix.py`. AI-content box ticked. Shorts 11:00 / 17:00, films 18:30 PKT.
+- Arabic phrases in Arabic script in the TTS text, checked with speech-to-text. Callum narrates Shorts and Urdu films; Adam Dark narrates English films (rule 22; Urdu test 30 Nov: Callum 9.5 vs Adam 4–6).
+- After render: `tools/mix.py`. AI-content box ticked. Shorts 10:00 / 16:00, films 19:00 PKT (rule 6).
 - **Every Short and film is scored before it reaches the user (user's rule, 23 Nov 2026; details in checklist.md):**
   Short scorecard /100 (Hook 40 · Payoff/lesson 25 · Retention/pacing 20 · Packaging 5 · Accuracy 10), with the hook rule:
   hook text on screen from frame 0 over one strong image (works on mute), ≤ 10 words, "you" + stakes OR a surprising claim/contradiction in the first 2 s, spoken hook ≤ 3.5 s,
