@@ -1,0 +1,10 @@
+{"lead":0.3,"eleven":{"voice_id":"N2lVS1w4EtoT3dr4eOWO"},
+ "voices":{"lender":{"voice_id":"IRHApOXLvnW57QJPQH2P","settings":{"stability":0.45,"style":0.45}},
+           "borrower":{"voice_id":"nmmIJ8k3ukOa1CSFlor3","settings":{"stability":0.45,"style":0.5}}},
+ "lines":["The Prophet Muhammad, peace be upon him, told of a man of Bani Israil who asked another for a thousand dinars.",
+  {"text":"Bring me witnesses.","voice":"lender"},
+  {"text":"Allah is enough as a witness.","voice":"borrower"},
+  {"text":"Then bring me a guarantor.","voice":"lender"},
+  {"text":"Allah is enough as a guarantor.","voice":"borrower"},
+  {"text":"You are right.","voice":"lender"},
+  "And he gave him the thousand dinars."]}
