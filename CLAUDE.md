@@ -63,6 +63,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 26. THE USER DOES (user, 1 Dec): Related video on Shorts, pinning the first comment, film end screens and 2-step verification
    (no API for these). Reminders always send him a short checklist for them; everything else (playlists, titles,
    descriptions, categories) I do myself with tools/yt_studio.py. Never make his email public.
+   ASK HIM ANY TIME (user, 1 Dec): whenever a task, however small, needs something I can't do myself, tell him
+   straight away with exact iPhone steps instead of skipping it or working around it.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
