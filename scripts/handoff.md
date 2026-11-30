@@ -452,3 +452,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: competitor voice (user clip): Gemini says deep resonant AI 'Adam'-like, ~2.5 w/s, low drone bed. Head-to-head vs clip: closest = D (Adam premade v3, 9/10), best overall = G (Adam Dark on v2, stab 0.45 style 0.35: expr 9, story 9, fit 9). Note Gemini ratings vary between runs. Sent D + G to user.
 - 30 Nov: Callum vs competitor (2 Gemini runs, consistent): best Callum = H (v2 steady, stab 0.45 style 0.35) closeness 5-6, fit 6; Adam Dark G beats every Callum (closeness 7, fit 7) both runs.
 - 30 Nov: Shorts voice test (12:87 script) tests/shorts-voice/: Gemini 2 runs: B Adam Dark v2 42.5/41 of 50 > A Callum v2 39.5/32 > C Callum v3 27/25. Adam Dark also faster (26.1 s vs 27.9 s). Awaiting user decision (rule 22 currently: Shorts = Callum).
+- 30 Nov: user: 'Keep Callum' for Shorts (no Adam test). Rule 22 unchanged.
