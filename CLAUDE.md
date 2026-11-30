@@ -15,7 +15,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    daylight line to every prompt; mark the hardship key in "dark_keys" and the turn key in "dawn_keys". Bright first frame
    with the key object (fire keeps its flames, in daylight); ~70 % of runtime bright; neutral grade.
 5. FORMAT v2 for every Short (shorts-plan.md); films follow scripts/film-guidelines.md (not the Shorts rules).
-6. Slots: 10:00 story → film, 16:00 comfort (≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 17:00. No Hindustani twins.
+6. Slots: 10:00 story → film, 16:00 comfort (≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 19:00 PKT from the Badr
+   film (12–13 Dec) on (user, 30 Nov: worldwide English audience: South Asia prime time, UK afternoon, US morning). No Hindustani twins.
 7. Every change: commit and push to the branch AND main; log it in scripts/handoff.md.
 8. Never publish or swap a video into Metricool without the user's approval of the finished video.
 9. Pictures change about every 4 s (new picture or new framing) — a GUIDE, not a rule (user 25 Nov): hold longer when
