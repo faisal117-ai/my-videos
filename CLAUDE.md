@@ -47,6 +47,11 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    emotional FACES of ordinary non-holy people on the first frame (never a prophet, Companion, righteous man/woman, angel);
    (d) tests: one-word centre captions, longer story descriptions with search keywords + 10–15 hashtags, a long video at 20:00 PKT.
    Never: invented 'true' modern stories, fake news-style titles, unsourced details.
+22. VOICES (user, 30 Nov): FILMS and short movies are narrated by ADAM DARK ("Adam - American, Dark and Tough",
+   IRHApOXLvnW57QJPQH2P, eleven_multilingual_v2, stability 0.45, style 0.35); SHORTS stay CALLUM. Chosen after a head-to-head
+   with @miracleofislamm's narrator. Second voices must contrast with Adam (e.g. Bill for older men).
+23. FILM SCRIPTS TELL A STORY (user, 30 Nov: Badr 'not built up like a story'): scenes with tension and feeling (fear, hope,
+   silence, the turn), varied sentence length, pauses, every emotion sourced (e.g. 8:6, 8:47), never a list of events.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 

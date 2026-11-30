@@ -58,3 +58,5 @@ Hasbunallahu wa ni'mal wakeel passes (EN and UR). Check every Arabic phrase with
 - 30 Nov LESSON (user: "You didn't use multiple voices?"): Adam, Peter and Declan all measured 80–115 Hz, so they sounded alike.
   Second voices must CONTRAST with the narrator: measure the median pitch of each line and pick a different age/register
   (e.g. Bill = older lender ~125–175 Hz, Mark = younger borrower ~110 Hz against Adam ~85 Hz). Check before rendering.
+
+- 30 Nov (user): FILMS = Adam Dark (IRHApOXLvnW57QJPQH2P, v2, stab 0.45, style 0.35); SHORTS = Callum. Test files tests/badr-voice/.
