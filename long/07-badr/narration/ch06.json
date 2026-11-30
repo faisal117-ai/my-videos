@@ -1,7 +1,14 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
  },
  "voices": {
   "abujahl": {
@@ -14,12 +21,12 @@
  },
  "lines": [
   "Abd al-Rahman ibn Awf, Razi Allah hu Anhu, stood in the ranks between two young men of the Ansar.",
-  "One whispered: Uncle, do you know Abu Jahl?",
+  "One leaned close and whispered: Uncle… do you know Abu Jahl?",
   "I have heard he insults the Messenger of Allah. If I see him, I will not leave him.",
-  "The other whispered the same words.",
-  "He pointed him out… and they rushed at him with their swords.",
-  "They struck him down, and came to the Prophet, peace be upon him.",
-  "Each said: I killed him. He looked at their swords and said: both of you killed him.",
+  "Then the other whispered… the very same words.",
+  "He pointed him out. And they rushed at him with their swords.",
+  "They struck him down… and ran to the Prophet, peace be upon him.",
+  "Each said: I killed him. He looked at their swords… and said: both of you killed him.",
   "At the end of the day, Ibn Mas'ud, Razi Allah hu Anhu, found him. He said:",
   {
    "text": "Is there anyone greater than a man killed by his own people?",

@@ -1,24 +1,40 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "abujahl": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.6
+   }
+  }
  },
  "lines": [
-  "Two armies faced each other, at a place called Badr.",
-  "On one side, about a thousand men.",
-  "On the other… a little over three hundred.",
-  "In a small tent, the Prophet Muhammad, peace be upon him, faced the qiblah and raised his hands.",
-  "He said: O Allah, fulfil what You promised me.",
-  "O Allah, if this small band is destroyed… You will not be worshipped on the earth.",
-  "He kept calling on his Lord… until his cloak fell from his shoulders.",
-  "Abu Bakr, Razi Allah hu Anhu, put it back on him and said:",
-  "That is enough. He will fulfil what He promised you.",
-  "That promise would be kept… in ways no one expected.",
-  "Sleep, falling on frightened men… like a gift of peace.",
-  "Rain from the sky… making their footsteps firm.",
-  "Two young men… asking one question: which one is Abu Jahl?",
-  "And words spoken… at a well full of the fallen.",
-  "But how could a little over three hundred… stand against a thousand?",
-  "By the end of this film, you will know what Allah says truly won that day."
+  "The morning of Badr.",
+  "Across the valley… a thousand men of Quraysh. They had marched out boasting, to be seen by people.",
+  "Facing them… a little over three hundred. Most of them had never expected a battle.",
+  "Some of them felt as if they were being driven to death… while they looked on.",
+  "And in a small tent… the Prophet Muhammad, peace be upon him, turned to the qiblah, and raised his hands.",
+  "O Allah… fulfil what You promised me.",
+  "O Allah! If this small band is destroyed… You will not be worshipped on the earth!",
+  "He called, and called… until his cloak slipped from his shoulders.",
+  "Abu Bakr, Razi Allah hu Anhu, lifted it back, and said softly: Enough. He will fulfil His promise to you.",
+  "And Allah did. But not the way anyone imagined.",
+  "Sleep… falling over frightened men.",
+  "Rain… in the middle of the desert.",
+  "Two young men… searching the battlefield for one name.",
+  "And a voice… speaking to the fallen, at a well.",
+  "But how? How could three hundred… stand against a thousand?",
+  "By the end of this film… you will see what Allah says truly won that day."
  ]
 }

@@ -1,7 +1,14 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
  },
  "voices": {
   "abujahl": {
@@ -13,15 +20,15 @@
   }
  },
  "lines": [
-  "The night before the battle, the Prophet, peace be upon him, walked the ground of Badr.",
-  "He pointed to places on the sand and said: here this man will fall… and here that one.",
-  "Allah says: when He covered you with sleep, as security from Him…",
+  "The night before the battle… the Prophet, peace be upon him, walked across the ground of Badr.",
+  "He stopped, and pointed at the sand. Here, this man will fall… and here, that one.",
+  "Then Allah sent them something they never expected. Allah says: when He covered you with sleep, as security from Him…",
   "…and sent down rain from the sky upon you, to purify you…",
-  "…and to strengthen your hearts, and make your feet firm.",
-  "In a dream, Allah showed His Prophet the enemy as few.",
-  "And when the armies met, each side saw the other as few.",
+  "…to strengthen your hearts, and make your feet firm.",
+  "In a dream, Allah had shown His Prophet the enemy… as few.",
+  "And when the armies met, each side saw the other… as few.",
   "So that Allah might bring about a matter already decreed.",
-  "Morning came. The two armies stood face to face.",
+  "Morning came. Two armies, face to face. Silence.",
   "And then… three men stepped out from the army of Quraysh."
  ]
 }

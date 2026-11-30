@@ -1,19 +1,35 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "abujahl": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.6
+   }
+  }
  },
  "lines": [
-  "It was Ramadan, in the second year after the Hijrah.",
-  "The Prophet, peace be upon him, went out from Madinah with his Companions…",
-  "…for a caravan of Quraysh. Not for a war.",
-  "They had not come prepared for a battle.",
+  "Days earlier. Ramadan, in the second year after the Hijrah.",
+  "News reached Madinah of a caravan of Quraysh.",
+  "The Prophet, peace be upon him, went out with his Companions… for the caravan. Not for a war.",
+  "They had not come ready for a battle.",
   "But Allah had another plan.",
   "Allah says: Remember when Allah promised you that one of the two groups would be yours…",
   "…and you wished that the unarmed one would be yours.",
   "But Allah intended to establish the truth by His words.",
-  "Instead of the caravan… they would meet an army.",
-  "About a thousand men of Quraysh, marching toward them.",
+  "Then the news changed. Not a caravan… an army.",
+  "A thousand men of Quraysh, marching toward them.",
   "Would they turn back… or stand?"
  ]
 }

@@ -1,7 +1,14 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
  },
  "voices": {
   "abujahl": {
@@ -13,13 +20,13 @@
   }
  },
  "lines": [
-  "When the battle ended, seventy of Quraysh were killed… and seventy were captured.",
+  "When the dust settled… seventy of Quraysh were killed, and seventy were captured.",
   "Twenty-four of their leaders were thrown into a well of Badr.",
-  "The Prophet, peace be upon him, stood at its edge and called them by their names:",
+  "The Prophet, peace be upon him, stood at its edge… and called them by their names.",
   "Would it not have pleased you to have obeyed Allah and His Messenger?",
   "We have found what our Lord promised us to be true.",
   "Have you found what your Lord promised you to be true?",
-  "Umar, Razi Allah hu Anhu, said: O Messenger of Allah, you speak to bodies with no souls?",
+  "Umar, Razi Allah hu Anhu, said: O Messenger of Allah… you speak to bodies with no souls?",
   "He said: You do not hear what I say better than they do.",
   "The promise of that night… had been kept."
  ]

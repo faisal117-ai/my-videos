@@ -1,7 +1,14 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
  },
  "voices": {
   "abujahl": {
@@ -13,14 +20,14 @@
   }
  },
  "lines": [
-  "The Prophet, peace be upon him, asked his Companions for their advice.",
-  "Al-Miqdad, Razi Allah hu Anhu, stood and said:",
+  "The Prophet, peace be upon him, gathered his Companions. What would they do?",
+  "Then Al-Miqdad, Razi Allah hu Anhu, stood up.",
   "We will not say as the people of Musa, alayhis salaam, said: go, you and your Lord, and fight.",
-  "We will fight on your right and on your left, in front of you and behind you.",
-  "And the face of the Prophet, peace be upon him, shone with joy.",
-  "Then Sa'd ibn Ubadah, Razi Allah hu Anhu, said:",
-  "If you ordered us to plunge our horses into the sea, we would do it.",
-  "So they marched on… to the wells of Badr.",
+  "We will fight on your right, and on your left, in front of you, and behind you!",
+  "And the face of the Prophet, peace be upon him, lit up with joy.",
+  "Then Sa'd ibn Ubadah, Razi Allah hu Anhu, spoke for the Ansar.",
+  "If you ordered us to plunge our horses into the sea… we would do it.",
+  "So they marched on… toward the wells of Badr.",
   "A little over three hundred… as many as the men of Talut who crossed the river.",
   "And that night… he would show them something no one could have known."
  ]

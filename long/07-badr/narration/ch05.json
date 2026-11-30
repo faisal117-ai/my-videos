@@ -1,7 +1,14 @@
 {
  "lead": 0.3,
  "eleven": {
-  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
  },
  "voices": {
   "abujahl": {
@@ -13,14 +20,14 @@
   }
  },
  "lines": [
-  "Allah says: Remember when you asked help of your Lord, and He answered you:",
-  "Indeed, I will reinforce you with a thousand of the angels, following one another.",
+  "The armies clashed. And the believers cried out to their Lord.",
+  "And Allah answered: Indeed, I will reinforce you with a thousand of the angels, following one another.",
   "And Allah made it only good tidings… so your hearts would be at rest.",
-  "A Companion named Umayr, Razi Allah hu Anhu, held a few dates in his hand.",
-  "He heard of a garden as wide as the heavens and the earth.",
-  "He threw the dates away and said: if I live to eat these, that is a long life.",
+  "In the ranks stood a man named Umayr, Razi Allah hu Anhu… holding a few dates.",
+  "He heard of a garden… as wide as the heavens and the earth.",
+  "He threw the dates away. If I live long enough to eat these… that is too long a life.",
   "Allah says: And you threw not when you threw… but it was Allah who threw.",
   "And you did not kill them… but it was Allah who killed them.",
-  "And among the leaders of Quraysh… two young men were searching for one."
+  "And somewhere in the dust… two young men were searching for one man."
  ]
 }
