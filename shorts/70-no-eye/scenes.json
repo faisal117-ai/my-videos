@@ -1,0 +1,20 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s3"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of a tired young man with tear-filled eyes slowly looking up toward a bright window light, hope starting on his face, morning daylight.",
+  "s2": "Endless green gardens with clear winding rivers and white marble pavilions under a soft bright sky, flowers everywhere, peaceful.",
+  "s3": "A rainy city window at night with a single small light, lonely.",
+  "s4": "A brilliant sunrise over endless gardens and rivers.",
+  "s5": "A path through a bright garden leading toward a glowing open gate, no people."
+ },
+ "aspect": "9:16"
+}

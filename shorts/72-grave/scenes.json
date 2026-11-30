@@ -1,0 +1,20 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s3"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of a man in his thirties standing at a graveside in bright daylight, eyes wide, thinking deeply, simple clothes.",
+  "s2": "A quiet Muslim graveyard with simple stone markers under a clear blue sky, palm trees.",
+  "s3": "A single fresh simple Muslim grave: a low earth mound with a plain upright unmarked stone at the head, under a dark night sky with stars. No cross, no symbols, no writing.",
+  "s4": "Soft light pouring into a peaceful green garden through an opening in the earth, calm.",
+  "s5": "A brilliant sunrise over the graveyard and green trees."
+ },
+ "aspect": "9:16"
+}

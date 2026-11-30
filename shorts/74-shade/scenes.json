@@ -1,0 +1,20 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s4"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of a young man squinting up into a blazing white sun, sweat on his face, then a cool shadow falling across his eyes, bright day.",
+  "s2": "A peaceful mosque courtyard with arches and a fountain in bright morning sun, empty.",
+  "s3": "Two cups of tea on a sunlit wooden table by a window, a friendly empty scene.",
+  "s4": "A single coin dropping into a wooden charity box at night by lamp light, nobody visible.",
+  "s5": "A brilliant sunrise with a great cool shade spreading over a vast plain."
+ },
+ "aspect": "9:16"
+}

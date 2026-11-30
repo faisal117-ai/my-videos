@@ -1,0 +1,73 @@
+{
+ "id": "74-shade",
+ "lines": [
+  "When the sun is a mile away, you could be shaded.",
+  "A just leader. A young person raised in the worship of Allah. Someone whose heart is attached to the mosques.",
+  "Two who love each other for Allah's sake. One who is invited to sin and says: I fear Allah.",
+  "One who gives charity so secretly his left hand doesn't know. And one who remembers Allah alone, and his eyes overflow.",
+  "Seven people in His shade. Which one will you be? Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "When the sun is a mile away, you could be shaded.",
+   "ur": "جب سورج ایک میل پر ہو گا، آپ سائے میں ہو سکتے ہیں",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "A just leader. A young worshipper. A heart in the mosque.",
+   "ur": "عادل حاکم۔ عبادت میں پلا نوجوان۔ مسجد سے جڑا دل",
+   "ref": "Sahih al-Bukhari 660"
+  },
+  {
+   "text": "Love for Allah. “I fear Allah.”",
+   "ur": "اللہ کے لیے محبت۔ میں اللہ سے ڈرتا ہوں"
+  },
+  {
+   "text": "Secret charity. Tears alone.",
+   "ur": "چھپا صدقہ۔ تنہائی کے آنسو",
+   "ref": "Sahih al-Bukhari 660 (meaning)"
+  },
+  {
+   "text": "Which one will you be?",
+   "ur": "آپ کون سے ہوں گے؟",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of a young man squinting up into a blazing white sun, sweat on his face, then a cool shadow falling across his eyes, bright day.",
+   "s2": "A peaceful mosque courtyard with arches and a fountain in bright morning sun, empty.",
+   "s3": "Two cups of tea on a sunlit wooden table by a window, a friendly empty scene.",
+   "s4": "A single coin dropping into a wooden charity box at night by lamp light, nobody visible.",
+   "s5": "A brilliant sunrise with a great cool shade spreading over a vast plain."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

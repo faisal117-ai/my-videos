@@ -1,0 +1,18 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s4"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A single bright golden-yellow cow standing in a green field under a clear blue sky, beautiful and calm.",
+  "s2": "An ancient village of mud-brick houses with an empty dusty square, a dropped walking stick on the ground, bright day.",
+  "s3": "A herd of many different cows of different colours in a wide pasture, bright daylight.",
+  "s4": "A rope tied to a wooden post in an empty yard at dusk, heavy and quiet.",
+  "s5": "A brilliant sunrise over green fields with the golden cow far away."
+ },
+ "aspect": "9:16"
+}

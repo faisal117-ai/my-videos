@@ -1,0 +1,72 @@
+{
+ "id": "71-last-man",
+ "lines": [
+  "Even the last one into Jannah gets ten worlds. You?",
+  "The last man comes out of the Fire, crawling, after everyone else is gone. Allah tells him: Go, enter Jannah.",
+  "He goes, comes back, and says: My Lord, I found it full.",
+  "And Allah says: You will have the like of the world, and ten times more.",
+  "If that is the reward of the very last one, imagine the first. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Even the last one into Jannah gets ten worlds. You?",
+   "ur": "جنت میں جانے والا آخری شخص بھی دس دنیائیں پائے گا",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "“Go, enter Jannah.”",
+   "ur": "جاؤ، جنت میں داخل ہو جاؤ",
+   "ref": "Sahih al-Bukhari 6571"
+  },
+  {
+   "text": "“My Lord, I found it full.”",
+   "ur": "اے میرے رب! وہ تو بھری ہوئی ہے"
+  },
+  {
+   "text": "The world, and ten times more.",
+   "ur": "دنیا جتنا، اور اس کا دس گنا",
+   "size": 100,
+   "ref": "Sahih al-Bukhari 6571 (meaning)"
+  },
+  {
+   "text": "If that's the last, imagine the first.",
+   "ur": "اگر یہ آخری ہے، تو پہلا سوچیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [],
+  "scenes": {
+   "s1": "A vast glowing gate of light in a dark sky, seen from far below, nothing inside it.",
+   "s2": "A dark rocky ground with a faint path leading out of red-orange glow toward cool light.",
+   "s3": "Endless gardens with countless white palaces stretching to the horizon, rivers and fruit trees, bright daylight, completely empty, no people at all.",
+   "s4": "Ten globes of the earth floating in a row in a bright blue sky over golden gardens.",
+   "s5": "A brilliant sunrise over endless gardens of Jannah-like paradise, rivers shining."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

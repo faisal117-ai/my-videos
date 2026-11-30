@@ -1,0 +1,80 @@
+{
+ "id": "67-thamud",
+ "lines": [
+  "You want a sign? They got one and killed it.",
+  "The people of Thamud carved their homes from mountains. Prophet Salih, alayhis salaam, brought them a she-camel, a sign from Allah.",
+  "She had her day to drink, and they had theirs. And he warned them: do not harm her.",
+  "But they denied him and hamstrung her. So their Lord brought down destruction upon them.",
+  "A sign is a mercy, not a game. Watch the full movie of Prophet Ibrahim, alayhis salaam, link below."
+ ],
+ "beats": [
+  {
+   "text": "You want a sign? They got one and killed it.",
+   "ur": "نشانی چاہیے؟ انہیں ملی، اور انہوں نے اسے مار ڈالا",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "The she-camel of Allah.",
+   "ur": "اللہ کی اونٹنی",
+   "ref": "Hud 11:64"
+  },
+  {
+   "text": "“Do not harm her.”",
+   "ur": "اسے نقصان نہ پہنچانا",
+   "ref": "Ash-Shu'ara 26:155–156"
+  },
+  {
+   "q": "91:14",
+   "ar_words": [
+    1,
+    7
+   ],
+   "en": "But they denied him and hamstrung her. So their Lord brought down upon them destruction for their sin",
+   "ur_a": [
+    "مگر انہوں نے",
+    "پیوند خاک کر دیا"
+   ],
+   "ref": "Ash-Shams 91:14"
+  },
+  {
+   "text": "A sign is a mercy, not a game.",
+   "ur": "نشانی رحمت ہے، کھیل نہیں",
+   "follow": "Full movie: Prophet Ibrahim (AS) ↓",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [],
+  "scenes": {
+   "s1": "A majestic pale she-camel standing alone in front of huge rock-carved tomb facades in a desert valley, bright daylight, blue sky.",
+   "s2": "Grand houses carved into red sandstone mountains, doorways and columns cut into the rock, clear morning sky, the valley completely empty, no people at all.",
+   "s3": "A desert well with a stone trough full of clear water in bright sun, camel footprints in the sand.",
+   "s4": "The rock-carved houses empty and silent under a dark stormy sky, dust blowing.",
+   "s5": "A brilliant sunrise over the empty sandstone valley."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

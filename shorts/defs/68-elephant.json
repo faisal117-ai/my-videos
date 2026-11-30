@@ -1,0 +1,81 @@
+{
+ "id": "68-elephant",
+ "lines": [
+  "You think armies win? Birds beat elephants.",
+  "An army came with elephants, marching against the House of Allah in Makkah. No one could stop it.",
+  "And He sent against them birds in flocks, striking them with stones of hard clay.",
+  "And He made them like eaten straw.",
+  "The House belongs to Allah, and He protected it. Watch the full movie of Prophet Ibrahim, alayhis salaam, who built it, link below."
+ ],
+ "beats": [
+  {
+   "text": "You think armies win? Birds beat elephants.",
+   "ur": "سمجھتے ہو لشکر جیتتے ہیں؟ پرندے ہاتھیوں پر غالب آ گئے",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "The companions of the elephant.",
+   "ur": "ہاتھی والے",
+   "ref": "Al-Fil 105:1"
+  },
+  {
+   "q": "105:3",
+   "ar_words": [
+    1,
+    4
+   ],
+   "en": "And He sent against them birds in flocks",
+   "ur_a": [
+    "اور اُن پر",
+    "بھیج دیے"
+   ],
+   "ref": "Al-Fil 105:3"
+  },
+  {
+   "text": "“Like eaten straw.”",
+   "ur": "جیسے کھایا ہوا بھوسا",
+   "size": 100,
+   "ref": "Al-Fil 105:5"
+  },
+  {
+   "text": "The House belongs to Allah.",
+   "ur": "گھر اللہ کا ہے",
+   "follow": "Full movie: Prophet Ibrahim (AS) ↓",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. People only as tiny distant figures with no faces, never a single figure standing out; no prophet, no righteous person.",
+  "dark_keys": [
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [],
+  "scenes": {
+   "s1": "A huge armoured war elephant with a decorated headdress towering over the desert, low angle, bright daylight, blue sky.",
+   "s2": "A long distant column of war elephants and tiny soldiers with banners marching across desert mountains toward a valley, no faces.",
+   "s3": "Huge flocks of small black birds filling a bright blue sky over desert mountains, each carrying a small pebble.",
+   "s4": "Scattered broken armour, spears and chewed straw on the dusty ground of a dark valley, no bodies.",
+   "s5": "A brilliant sunrise over the mountains around a quiet ancient valley town, the town seen from far away, no people anywhere."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

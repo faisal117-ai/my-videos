@@ -1,0 +1,82 @@
+{
+ "id": "70-no-eye",
+ "lines": [
+  "Lost something? No eye has seen what replaces it.",
+  "The Prophet, peace be upon him, told us that Allah said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and no heart has imagined.",
+  "And no soul knows what has been hidden for them of comfort for eyes.",
+  "Whatever you are losing here, whatever hurts today, what is waiting for you is more.",
+  "Keep going. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Lost something? No eye has seen what replaces it.",
+   "ur": "کچھ کھو دیا؟ جو ملے گا وہ کسی آنکھ نے نہیں دیکھا",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "No eye has seen. No ear has heard.",
+   "ur": "نہ کسی آنکھ نے دیکھا، نہ کسی کان نے سنا",
+   "ref": "Sahih al-Bukhari 3244"
+  },
+  {
+   "q": "32:17",
+   "ar_words": [
+    1,
+    9
+   ],
+   "en": "And no soul knows what has been hidden for them of comfort for eyes",
+   "ur_a": [
+    "پھر جیسا کچھ",
+    "خبر نہیں ہے"
+   ],
+   "ref": "As-Sajdah 32:17"
+  },
+  {
+   "text": "What is waiting is more.",
+   "ur": "جو انتظار میں ہے وہ اس سے زیادہ ہے",
+   "size": 100
+  },
+  {
+   "text": "Keep going.",
+   "ur": "چلتے رہیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s3"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of a tired young man with tear-filled eyes slowly looking up toward a bright window light, hope starting on his face, morning daylight.",
+   "s2": "Endless green gardens with clear winding rivers and white marble pavilions under a soft bright sky, flowers everywhere, peaceful.",
+   "s3": "A rainy city window at night with a single small light, lonely.",
+   "s4": "A brilliant sunrise over endless gardens and rivers.",
+   "s5": "A path through a bright garden leading toward a glowing open gate, no people."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

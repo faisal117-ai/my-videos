@@ -1,0 +1,74 @@
+{
+ "id": "75-first-judged",
+ "lines": [
+  "Your prayer is judged before anything else you did.",
+  "The Prophet, peace be upon him, said: the first deed a servant will be judged for on the Day of Resurrection is the prayer.",
+  "If it is sound, he has succeeded. If it is lacking, he has lost.",
+  "And if something is missing, Allah will say: see if My servant has any voluntary prayers, to complete it.",
+  "Pray the next one on time. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Your prayer is judged before anything else you did.",
+   "ur": "آپ کی نماز کا حساب سب سے پہلے ہو گا",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "The first deed judged: the prayer.",
+   "ur": "سب سے پہلا حساب: نماز",
+   "ref": "Jami' at-Tirmidhi 413 (sahih)"
+  },
+  {
+   "text": "Sound: success. Lacking: loss.",
+   "ur": "درست ہو تو کامیابی، کمی ہو تو نقصان",
+   "ref": "Jami' at-Tirmidhi 413 (meaning)"
+  },
+  {
+   "text": "“See if My servant has voluntary prayers.”",
+   "ur": "دیکھو میرے بندے کی کچھ نفل نمازیں ہیں؟",
+   "size": 96
+  },
+  {
+   "text": "Pray the next one on time.",
+   "ur": "اگلی نماز وقت پر پڑھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of a man in his twenties looking up from his phone, startled, realising something, bright morning daylight from a window.",
+   "s2": "A single prayer mat laid on a sunlit floor facing an open window, a wall clock showing prayer time.",
+   "s3": "An old brass balance scale on a stone table in bright light, one pan lower.",
+   "s4": "Several prayer mats in a row in a dark quiet room at night, one lamp.",
+   "s5": "A brilliant sunrise seen through a mosque window, a prayer mat in the light."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

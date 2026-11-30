@@ -1,0 +1,82 @@
+{
+ "id": "65-sabbath",
+ "lines": [
+  "Cheat a test from Allah, and you still fail it.",
+  "A town of Bani Israil by the sea was forbidden to fish on the Sabbath.",
+  "And their fish came to them openly on their Sabbath, and on the other days, they did not come.",
+  "They found a trick around the law. And Allah said to them: Be apes, despised.",
+  "A test you can cheat is still a test. Watch the full movie of Prophet Musa, alayhis salaam, link below."
+ ],
+ "beats": [
+  {
+   "text": "Cheat a test from Allah, and you still fail it.",
+   "ur": "اللہ کے امتحان میں دھوکا؟ پھر بھی ناکامی",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "No fishing on the Sabbath.",
+   "ur": "سبت کے دن مچھلی پکڑنا منع تھا"
+  },
+  {
+   "q": "7:163",
+   "ar_words": [
+    12,
+    22
+   ],
+   "en": "when their fish came to them openly on their sabbath day, and the day they had no sabbath they did not come to them",
+   "ur_a": [
+    "مچھلیاں سبت",
+    "نہیں آتی تھیں"
+   ],
+   "ref": "Al-A'raf 7:163"
+  },
+  {
+   "text": "“Be apes, despised.”",
+   "ur": "ذلیل بندر بن جاؤ",
+   "size": 100,
+   "ref": "Al-A'raf 7:166"
+  },
+  {
+   "text": "A test is still a test.",
+   "ur": "امتحان، امتحان ہی ہے",
+   "follow": "Full movie: Prophet Musa (AS) ↓",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of a weathered fisherman of an ancient seaside town, staring wide-eyed and greedy at something off-frame in the sea, bright daylight, blue sea behind him.",
+   "s2": "An ancient seaside town with stone houses and moored wooden boats under a clear blue sky.",
+   "s3": "Clear turquoise shallow water near the shore crowded with big silver fish right at the surface, sunlight on the water.",
+   "s4": "Empty fishing nets and abandoned boats on a dark stormy shore, a ruined quiet town.",
+   "s5": "A brilliant sunrise over a calm empty sea."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

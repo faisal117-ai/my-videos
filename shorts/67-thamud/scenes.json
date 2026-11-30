@@ -1,0 +1,18 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s4"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A majestic pale she-camel standing alone in front of huge rock-carved tomb facades in a desert valley, bright daylight, blue sky.",
+  "s2": "Grand houses carved into red sandstone mountains, doorways and columns cut into the rock, clear morning sky, the valley completely empty, no people at all.",
+  "s3": "A desert well with a stone trough full of clear water in bright sun, camel footprints in the sand.",
+  "s4": "The rock-carved houses empty and silent under a dark stormy sky, dust blowing.",
+  "s5": "A brilliant sunrise over the empty sandstone valley."
+ },
+ "aspect": "9:16"
+}

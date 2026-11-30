@@ -46,8 +46,18 @@ def trim_flat(im):
     return im
 
 
+# Rule 20c (user 30 Nov): "face_keys" = a close-up emotional FACE of an ordinary, non-holy person on the first frame.
+FACE_RULES = ("One ordinary present-day or historical commoner only: never a prophet, a Companion, a saint, a righteous or "
+              "holy figure, an angel; no halo, no glow around the head. Expressive, natural, respectful. No text, no letters. ")
+FACE_STYLE = ("High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), "
+              "cinematic close-up portrait, shallow depth of field. Vertical 9:16, the face in the lower two thirds, "
+              "the top third simple (text sits there). ")
+
+
 def gen(d, cfg, k):
-    body = {"contents": [{"parts": [{"text": cfg["style"] + " " + RULES + light(cfg, k) + cfg["scenes"][k]}]}],
+    face = k in cfg.get("face_keys", [])
+    txt = (FACE_STYLE + FACE_RULES if face else cfg["style"] + " " + RULES) + light(cfg, k) + cfg["scenes"][k]
+    body = {"contents": [{"parts": [{"text": txt}]}],
             "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": cfg.get("aspect", "9:16")}}}
     out = subprocess.run(["curl", "-sS", "-H", "x-goog-api-key: proxy-injected", "-H", "Content-Type: application/json",
                           "-d", json.dumps(body), f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"],

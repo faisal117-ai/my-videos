@@ -1,0 +1,80 @@
+{
+ "id": "66-cow",
+ "lines": [
+  "You make Allah's easy commands hard when you argue.",
+  "A man of Bani Israil was killed, and they disputed over it. Prophet Musa, alayhis salaam, said: Allah commands you to slaughter a cow.",
+  "Instead of obeying, they asked: What is it? What colour? Which one? And with every question, it got harder.",
+  "So they slaughtered her, but they could hardly do it.",
+  "When Allah asks, obey. Watch the full movie of Prophet Musa, alayhis salaam, link below."
+ ],
+ "beats": [
+  {
+   "text": "You make Allah's easy commands hard when you argue.",
+   "ur": "بحث کرو تو اللہ کا آسان حکم بھی مشکل ہو جاتا ہے",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "“Slaughter a cow.”",
+   "ur": "ایک گائے ذبح کرو",
+   "ref": "Al-Baqarah 2:67"
+  },
+  {
+   "text": "What is it? What colour? Which one?",
+   "ur": "کیسی ہو؟ کس رنگ کی؟ کون سی؟",
+   "ref": "Al-Baqarah 2:68–70"
+  },
+  {
+   "q": "2:71",
+   "ar_words": [
+    21,
+    24
+   ],
+   "en": "So they slaughtered her, but they could hardly do it",
+   "ur_a": [
+    "پھر انہوں نے",
+    "معلوم نہ ہوتے تھے"
+   ],
+   "ref": "Al-Baqarah 2:71"
+  },
+  {
+   "text": "When Allah asks, obey.",
+   "ur": "اللہ حکم دے تو مان لو",
+   "follow": "Full movie: Prophet Musa (AS) ↓",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [],
+  "scenes": {
+   "s1": "A single bright golden-yellow cow standing in a green field under a clear blue sky, beautiful and calm.",
+   "s2": "An ancient village of mud-brick houses with an empty dusty square, a dropped walking stick on the ground, bright day.",
+   "s3": "A herd of many different cows of different colours in a wide pasture, bright daylight.",
+   "s4": "A rope tied to a wooden post in an empty yard at dusk, heavy and quiet.",
+   "s5": "A brilliant sunrise over green fields with the golden cow far away."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

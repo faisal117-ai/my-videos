@@ -1,0 +1,19 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s3"
+ ],
+ "dawn_keys": [
+  "s4",
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A long trench dug in a desert plain with fire burning inside it, seen in bright daylight, smoke rising into a blue sky, nobody near it.",
+  "s2": "Empty carved stone thrones of a tyrant's court on a ridge above the burning trench, banners in the wind.",
+  "s3": "Glowing embers and ash in the dark trench at night.",
+  "s4": "Light breaking through clouds over a green garden with rivers, peaceful and bright.",
+  "s5": "A brilliant sunrise over the desert, the trench now cold and empty."
+ },
+ "aspect": "9:16"
+}

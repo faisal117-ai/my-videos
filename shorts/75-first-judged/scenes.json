@@ -1,0 +1,20 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s4"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of a man in his twenties looking up from his phone, startled, realising something, bright morning daylight from a window.",
+  "s2": "A single prayer mat laid on a sunlit floor facing an open window, a wall clock showing prayer time.",
+  "s3": "An old brass balance scale on a stone table in bright light, one pan lower.",
+  "s4": "Several prayer mats in a row in a dark quiet room at night, one lamp.",
+  "s5": "A brilliant sunrise seen through a mosque window, a prayer mat in the light."
+ },
+ "aspect": "9:16"
+}

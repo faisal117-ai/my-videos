@@ -1,0 +1,18 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s3"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A stone hermitage cell on a green hillside in bright morning sun, its wooden door shut, a clay lamp in the small window.",
+  "s2": "An empty old woman's walking staff leaning against the hermitage wall in sunlight, no person.",
+  "s3": "The stone hermitage half torn down, stones scattered on the ground, dust in the air.",
+  "s4": "An empty wooden baby cradle with a soft blanket in a sunlit village courtyard, warm hopeful light.",
+  "s5": "A brilliant sunrise over green hills and a rebuilt mud-brick hermitage."
+ },
+ "aspect": "9:16"
+}

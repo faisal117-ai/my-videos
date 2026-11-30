@@ -1,0 +1,16 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A wide open-air market street in a paradise garden with silk canopies, flowers and golden light, completely empty, bright.",
+  "s2": "A grand white mosque with minarets on a bright Friday morning, blue sky, an empty clean courtyard, no people at all.",
+  "s3": "A gentle wind blowing flower petals and musk-like golden dust through a bright garden.",
+  "s4": "A beautiful house with an open door in a garden, warm light inside, nobody visible.",
+  "s5": "A brilliant sunrise over paradise gardens and rivers."
+ },
+ "aspect": "9:16"
+}

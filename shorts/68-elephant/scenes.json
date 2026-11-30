@@ -1,0 +1,18 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. People only as tiny distant figures with no faces, never a single figure standing out; no prophet, no righteous person.",
+ "dark_keys": [
+  "s4"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A huge armoured war elephant with a decorated headdress towering over the desert, low angle, bright daylight, blue sky.",
+  "s2": "A long distant column of war elephants and tiny soldiers with banners marching across desert mountains toward a valley, no faces.",
+  "s3": "Huge flocks of small black birds filling a bright blue sky over desert mountains, each carrying a small pebble.",
+  "s4": "Scattered broken armour, spears and chewed straw on the dusty ground of a dark valley, no bodies.",
+  "s5": "A brilliant sunrise over the mountains around a quiet ancient valley town, the town seen from far away, no people anywhere."
+ },
+ "aspect": "9:16"
+}

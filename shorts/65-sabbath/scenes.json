@@ -1,0 +1,20 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s4"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of a weathered fisherman of an ancient seaside town, staring wide-eyed and greedy at something off-frame in the sea, bright daylight, blue sea behind him.",
+  "s2": "An ancient seaside town with stone houses and moored wooden boats under a clear blue sky.",
+  "s3": "Clear turquoise shallow water near the shore crowded with big silver fish right at the surface, sunlight on the water.",
+  "s4": "Empty fishing nets and abandoned boats on a dark stormy shore, a ruined quiet town.",
+  "s5": "A brilliant sunrise over a calm empty sea."
+ },
+ "aspect": "9:16"
+}

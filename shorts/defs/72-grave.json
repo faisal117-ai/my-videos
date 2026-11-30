@@ -1,0 +1,82 @@
+{
+ "id": "72-grave",
+ "lines": [
+  "Would you pass the 3 questions in your grave?",
+  "In the grave, every person is asked: Who is your Lord? What is your religion? Who is this man who was sent among you?",
+  "Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter.",
+  "The believer answers: My Lord is Allah. My religion is Islam. He is the Messenger of Allah, peace be upon him.",
+  "Live the answers today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Would you pass the 3 questions in your grave?",
+   "ur": "کیا آپ قبر کے تین سوال پاس کر لیں گے؟",
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "Who is your Lord? Your religion? This man?",
+   "ur": "تمہارا رب کون؟ دین کیا؟ یہ آدمی کون؟",
+   "ref": "Sunan Abi Dawud 4753 (sahih, meaning)"
+  },
+  {
+   "q": "14:27",
+   "ar_words": [
+    1,
+    11
+   ],
+   "en": "Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter",
+   "ur_a": [
+    "ایمان لانے والوں",
+    "ثبات عطا کرتا ہے"
+   ],
+   "ref": "Ibrahim 14:27"
+  },
+  {
+   "text": "Allah. Islam. The Messenger ﷺ.",
+   "ur": "اللہ۔ اسلام۔ رسول اللہ ﷺ",
+   "size": 100
+  },
+  {
+   "text": "Live the answers today.",
+   "ur": "جواب آج سے جیئیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s3"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of a man in his thirties standing at a graveside in bright daylight, eyes wide, thinking deeply, simple clothes.",
+   "s2": "A quiet Muslim graveyard with simple stone markers under a clear blue sky, palm trees.",
+   "s3": "A single fresh simple Muslim grave: a low earth mound with a plain upright unmarked stone at the head, under a dark night sky with stars. No cross, no symbols, no writing.",
+   "s4": "Soft light pouring into a peaceful green garden through an opening in the earth, calm.",
+   "s5": "A brilliant sunrise over the graveyard and green trees."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

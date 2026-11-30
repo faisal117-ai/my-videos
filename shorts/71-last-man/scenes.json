@@ -1,0 +1,18 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "face_keys": [],
+ "scenes": {
+  "s1": "A vast glowing gate of light in a dark sky, seen from far below, nothing inside it.",
+  "s2": "A dark rocky ground with a faint path leading out of red-orange glow toward cool light.",
+  "s3": "Endless gardens with countless white palaces stretching to the horizon, rivers and fruit trees, bright daylight, completely empty, no people at all.",
+  "s4": "Ten globes of the earth floating in a row in a bright blue sky over golden gardens.",
+  "s5": "A brilliant sunrise over endless gardens of Jannah-like paradise, rivers shining."
+ },
+ "aspect": "9:16"
+}
