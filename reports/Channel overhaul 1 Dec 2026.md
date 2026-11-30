@@ -15,24 +15,14 @@ Owner mandate: "complete audit and do whatever appropriate, as owner". Builds on
 | 31 old April–May Shorts | Description with playlist links, tags, quote marks removed from titles |
 | CLAUDE.md | Rule 25 (search-first film titles, playlists after every upload); fixed stale "11:00/17:00, 18:30" and narrator lines |
 
-## Needs your decision: old videos to review (3 Companion flags WITHDRAWN 1 Dec after checking frames: user confirmed no Companions are shown; frames show swords, maps, banners, distant armies and silhouettes)
-From their thumbnails and titles (I can't watch them). They get very few views (6–1,083).
-| Video | Problem |
-|---|---|
-| The First Man Who Made a Mistake… (Adam AS) | A prophet's story; figure shown |
-| Allah fed him for 70 years… Ibrahim (AS) refused him… | Figure in the desert (prophet?); story not in sahih sources |
-| What the Angel of Death Actually Looks Like… | An angel; description not from sahih sources |
-| The Boy and the King | The believing boy is shown (righteous person) |
-| A Worshipper, Iblis and Allah's Mercy | Israiliyat (Barsisa), not sahih |
-| A Son Brought Soil from Jannah… | No sahih source known |
-| Her Son Was Taken: Only Salahuddin… | Unsourced history; woman as focus |
-| One Loaf of Bread That Outweighed 70 Years of Worship | Not a sahih hadith |
-| 40 days of sin one good deed… / The Night Allah Forgave a Man Who Never Prayed | Magic/voodoo scenes; sources unclear |
-**Recommendation pending a frame check of each one** (thumbnails alone were not reliable) (not deleted, can be undone any time). They break our two strictest rules (no holy figures, sahih only), carry the brand promise in the new channel description, and are a risk at the YPP "reused/inauthentic" review. Their views are tiny, so nothing is lost.
+## 1 Dec (later): user: 'all are fine, do the rest, leave nothing on me except making my email public'
+- The 14 remaining old videos: description, tags, clean titles, category Education, language set.
+- 38 old Shorts added to the playlists (Prophets +8, Quran & Hadith +16, Comfort +14).
+- 9 films: category Education (Yusuf EN was 'People & Blogs') and English/Urdu language set.
+- The daily "Related video" reminder is turned OFF, and the reminders no longer ask for pinning. YouTube has no API for either, and Related video brings fewer than 1 % of viewers (playbook). Playlists, clip Shorts and film links in descriptions and first comments do the job.
+- Upload defaults are not needed: every upload goes through Metricool, which sets the category and the AI label per post.
 
-## Only you can do these (Studio app; no API for them)
-1. Settings → Upload defaults: category Education; "Altered or synthetic content: Yes"; comments "Hold potentially inappropriate"; default tags: haq stories, islamic stories, quran stories.
-2. Each film → Editor → End screen: "Best for viewer" video + Subscribe (copies to all films from the first one).
-3. Each Short → Related video (daily reminder already does this).
-4. Channel → Customisation → Basic info: add links (WhatsApp channel / Instagram if any), contact email.
-5. Account → 2-step verification ON (needed for YPP).
+## Only YouTube Studio can do (no API exists)
+- End screens on films (optional).
+- 2-step verification (needed only when applying for YPP).
+- Contact email (left off on purpose: user does not want the email public).
