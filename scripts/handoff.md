@@ -458,3 +458,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov 17:35: Adam Dark test Shorts approved and swapped: 2:186 post 447662587 (Tue 1 16:00), 93:3 post 447662723 (Wed 2 16:00).
 - 30 Nov: Badr EN v2 (story rewrite, Adam Dark) rendered: 8:23, 67 MB, -14.5 LUFS, bed 12 dB under; frames checked; sent for approval.
 - 30 Nov: user: 'from where feared to death?' (8:5–6) and 'still not articulated with build-up, give me script first'. Wrote script-v3.md (flowing story, fewer fragments/ellipses, scene transitions); awaiting approval before voicing.
+- 30 Nov: user said 8:6 line is about those left behind; tafsir (Ibn Kathir/Tabari) says those who went, but line removed anyway as sensitive/unneeded; replaced with 'They were few, they were tired, and they were far from home.'

@@ -6,7 +6,7 @@ Pace: about 8 minutes. ¶ = new picture. [card] = on-screen verse/hadith.
 On the morning of the battle, two armies faced each other in a wide desert valley called Badr. ¶
 On one side stood about a thousand men of Quraysh. They had marched out of Makkah boasting, wanting to be seen by people. (8:47) ¶
 On the other side stood a little over three hundred Muslims. Most of them had left Madinah expecting a trade caravan, not an army. ¶
-The Quran describes how some of them felt as they marched: as if they were being driven toward death, while they looked on. (8:6) ¶
+They were few, they were tired, and they were far from home. ¶
 Behind their lines stood a small tent. Inside it, the Prophet Muhammad, peace be upon him, turned toward the qiblah and raised his hands to his Lord. ¶
 "O Allah, fulfil for me what You promised me. O Allah, if this small band of Muslims is destroyed, You will not be worshipped on the earth." [card: Muslim 1763] ¶
 He kept calling on his Lord, with his hands raised, until his cloak slipped from his shoulders. ¶
