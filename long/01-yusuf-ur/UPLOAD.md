@@ -1,3 +1,5 @@
+> LIVE TITLE (retitled search-first 1 Dec 2026 via tools/yt_studio.py): Hazrat Yusuf AS Ka Waqia Full Movie: Kunwen Se Takht Tak
+
 # Long video 1 (Urdu): Hazrat Yusuf (AS): Upload details
 
 **Files**

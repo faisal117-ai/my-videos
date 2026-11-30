@@ -18,7 +18,7 @@ from pathlib import Path
 
 TOK = Path.home() / ".config/haq/yt_token.json"
 SCOPE = "https://www.googleapis.com/auth/youtube"
-API = "https://www.googleapis.com/youtube/v3/"
+API = "https://youtube.googleapis.com/youtube/v3/"  # no API-key injection on this host (writes reject keys)
 
 
 def post(url, data):
@@ -69,7 +69,7 @@ def access():
 
 def api(method, path, body=None):
     args = ["curl", "-s", "-X", method, API + path, "-H", f"Authorization: Bearer {access()}",
-            "-H", "x-goog-api-key: proxy-injected", "-H", "Content-Type: application/json"]
+            "-H", "Content-Type: application/json"]
     if body is not None:
         args += ["-d", json.dumps(body, ensure_ascii=False)]
     r = json.loads(subprocess.run(args, capture_output=True, text=True).stdout or "{}")

@@ -1,3 +1,5 @@
+> LIVE TITLE (retitled search-first 1 Dec 2026 via tools/yt_studio.py): Prophet Yusuf (AS) Full Movie: From a Well to a Palace
+
 # Long video 1: Yusuf (AS): Upload details
 
 **Files**

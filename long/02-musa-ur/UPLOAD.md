@@ -1,3 +1,5 @@
+> LIVE TITLE (retitled search-first 1 Dec 2026 via tools/yt_studio.py): Hazrat Musa AS Ka Waqia Full Movie: Firaun Aur Darya
+
 # Long video 2 (Urdu): Hazrat Musa (AS): Upload details
 
 **Files**

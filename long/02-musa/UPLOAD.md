@@ -1,3 +1,5 @@
+> LIVE TITLE (retitled search-first 1 Dec 2026 via tools/yt_studio.py): Prophet Musa (AS) Full Movie: The Sea Split, Pharaoh Drowned
+
 # Long video 2: Musa (AS): Upload details
 
 **Files**

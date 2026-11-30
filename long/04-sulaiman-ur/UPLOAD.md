@@ -1,3 +1,5 @@
+> LIVE TITLE (retitled search-first 1 Dec 2026 via tools/yt_studio.py): Hazrat Sulaiman AS Ka Waqia Full Movie: Malika Saba
+
 # Long video EP 3 (Urdu): Sulaiman (AS): Upload details
 
 **Files:** `04-sulaiman-ur.mp4` (1920×1080) · thumbnail `../04-sulaiman/thumbnail/thumbnail-ur.jpg`

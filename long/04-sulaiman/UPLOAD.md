@@ -1,3 +1,5 @@
+> LIVE TITLE (retitled search-first 1 Dec 2026 via tools/yt_studio.py): Prophet Sulaiman (AS) Full Movie: The Ant and the Queen
+
 # Long video EP 3 (English): Sulaiman (AS): Upload details
 
 **Files:** `04-sulaiman.mp4` (1920×1080) · thumbnail `../04-sulaiman/thumbnail/thumbnail-en.jpg`
