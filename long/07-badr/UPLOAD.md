@@ -5,7 +5,7 @@ Battle of Badr: 300 Against 1,000 — The Promise Allah Kept
 ## Thumbnail
 thumbnail/thumbnail-en.jpg ("OUTNUMBERED", approved 30 Nov; few hundred vs huge army)
 ## Description
-🎥 Watch the full movies: Prophet Isa (AS) 👉 (link after 5 Dec) · Prophet Ibrahim (AS) 👉 https://youtu.be/4FWmNlF2mn0 · Prophet Musa (AS) 👉 https://youtu.be/I9d00aHMQrQ
+🎥 Watch the full movies: Prophet Ibrahim (AS) 👉 https://youtu.be/4FWmNlF2mn0 · Prophet Sulaiman (AS) 👉 https://youtu.be/rdLEJPHlQi8 · Prophet Musa (AS) 👉 https://youtu.be/I9d00aHMQrQ
 The Battle of Badr from the Quran and Sahih hadith: a little over 300 Muslims against about 1,000 of Quraysh, in Ramadan, 2 AH. A dua in a small tent, sleep and rain from Allah, the duel, Abu Jahl, the well, and Allah's answer: "And victory is not but from Allah." (Al-Anfal 8:10)
 
 "And already had Allah given you victory at Badr while you were few in number." (Ali 'Imran 3:123)
