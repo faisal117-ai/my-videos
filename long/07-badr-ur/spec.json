@@ -1,0 +1,559 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 11,
+     "text": "اے اللہ! اگر یہ جماعت ہلاک ہو گئی تو زمین پر تیری *عبادت* نہ کی جائے گی",
+     "ref": "صحیح مسلم 1763 (مفہوم)"
+    },
+    {
+     "line": 19,
+     "title": "غزوۂ بدر",
+     "sub": "یومُ الفرقان · حق کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/a13.jpg",
+    "assets/gen/a0.jpg",
+    "assets/gen/a1.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/b10.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/i3.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/e0.jpg",
+    "assets/gen/a14.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 10,
+     "at": 0.2,
+     "dur": 2.5,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "جنگ نہیں تھی",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "q": "8:7",
+     "w": [
+      1,
+      14
+     ],
+     "en": "when Allah promised you one of the two groups - that it would be yours - and you wished that the unarmed one would be yours",
+     "ur": "یاد کرو وہ موقع جب کہ اللہ تم سے وعدہ کر رہا تھا کہ دونوں گروہوں میں سے ایک تمہیں مِل جائے گا تم چاہتے تھے کہ کمزور گروہ تمہیں ملے"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/b10.jpg",
+    "assets/gen/c9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "صحابہ کا جواب",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "ہم آپ کے *دائیں* اور *بائیں*، آگے اور پیچھے لڑیں گے",
+     "ref": "صحیح بخاری 3952 (مفہوم)"
+    },
+    {
+     "line": 7,
+     "text": "اگر آپ ہمیں گھوڑے *سمندر* میں ڈالنے کا حکم دیں تو ہم ڈال دیں گے",
+     "ref": "صحیح مسلم 1779 (مفہوم)"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/d0.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "جنگ سے پہلے کی رات",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 6,
+     "q": "8:11",
+     "w": [
+      1,
+      5
+     ],
+     "en": "when He overwhelmed you with drowsiness [giving] security from Him",
+     "ur": "اور وہ وقت جبکہ اللہ اپنی طرف سے غنودگی کی شکل میں تم پر اطمینان و بے خوفی کی کیفیت طاری کر رہا تھا"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/d3.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d8.jpg",
+    "assets/gen/d9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "مقابلہ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "22:19",
+     "w": [
+      1,
+      5
+     ],
+     "en": "These are two adversaries who have disputed over their Lord",
+     "ur": "یہ دو فریق ہیں جن کے درمیان اپنے رب کے معاملے کا جھگڑا ہے"
+    },
+    {
+     "line": 5,
+     "q": "54:45",
+     "w": [
+      1,
+      4
+     ],
+     "en": "[Their] assembly will be defeated, and they will turn their backs [in retreat]",
+     "ur": "عنقریب یہ جتھا شکست کھا جائے گا اور یہ سب پیٹھ پھیر کر بھاگتے نظر آئیں گے"
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg",
+    "assets/gen/e6.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "shakes": [
+    {
+     "line": 3,
+     "at": 0.2,
+     "amp": 8,
+     "dur": 1
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "معرکہ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "8:9",
+     "w": [
+      1,
+      11
+     ],
+     "en": "when you asked help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another",
+     "ur": "اور وہ موقع یاد کرو جبکہ تم اپنے رب سے فریاد کر رہے تھے جواب میں اس نے فرمایا کہ میں تمہاری مدد کے لیے پے در پے ایک ہزار فرشتے بھیج رہا ہوں"
+    },
+    {
+     "line": 6,
+     "text": "تم اس کے *اہل* میں سے ہو",
+     "ref": "صحیح مسلم 1901 (مفہوم)"
+    },
+    {
+     "line": 11,
+     "q": "8:17",
+     "w": [
+      1,
+      12
+     ],
+     "en": "And you did not kill them, but it was Allah who killed them. And you threw not, [O Muhammad], when you threw, but it was Allah who threw",
+     "ur": "پس حقیقت یہ ہے کہ تم نے انہیں قتل نہیں کیا بلکہ اللہ نے ان کو قتل کیا اور تو نے نہیں پھینکا بلکہ اللہ نے پھینکا"
+    }
+   ],
+   "photos": [
+    "assets/gen/e3.jpg",
+    "assets/gen/f0.jpg",
+    "assets/gen/f2.jpg",
+    "assets/gen/f1.jpg",
+    "assets/gen/f4.jpg",
+    "assets/gen/i2.jpg",
+    "assets/gen/f3.jpg",
+    "assets/gen/f5.jpg",
+    "assets/gen/f8.jpg",
+    "assets/gen/f6.jpg",
+    "assets/gen/f7.jpg",
+    "assets/gen/g0.jpg",
+    "assets/gen/g0.jpg",
+    "assets/gen/g0.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [
+    {
+     "line": 0,
+     "at": 0.2,
+     "amp": 10,
+     "dur": 1.2
+    }
+   ],
+   "glows": [
+    {
+     "line": 1,
+     "at": 0.2,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "دو نوجوان",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 10,
+     "text": "تم *دونوں* نے اسے قتل کیا",
+     "ref": "صحیح بخاری 3141 (مفہوم)"
+    }
+   ],
+   "photos": [
+    "assets/gen/g0.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/g1.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g3.jpg",
+    "assets/gen/f8.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g4.jpg",
+    "assets/gen/g5.jpg",
+    "assets/gen/i1.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g7.jpg",
+    "assets/gen/g8.jpg",
+    "assets/gen/h0.jpg",
+    "assets/gen/g9.jpg",
+    "assets/gen/g9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "کنویں پر الفاظ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 6,
+     "text": "کیا تم نے اپنے رب کا وعدہ *سچا* پایا؟",
+     "ref": "صحیح بخاری 3976 (مفہوم)"
+    }
+   ],
+   "photos": [
+    "assets/gen/h0.jpg",
+    "assets/gen/f7.jpg",
+    "assets/gen/h1.jpg",
+    "assets/gen/h2.jpg",
+    "assets/gen/h3.jpg",
+    "assets/gen/h4.jpg",
+    "assets/gen/h5.jpg",
+    "assets/gen/h6.jpg",
+    "assets/gen/h7.jpg",
+    "assets/gen/h8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "بدر اصل میں کس نے جیتا؟",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:123",
+     "w": [
+      1,
+      6
+     ],
+     "en": "And already had Allah given you victory at [the battle of] Badr while you were few in number",
+     "ur": "آخر اس سے پہلے جنگ بدر میں اللہ تمہاری مدد کر چکا تھا حالانکہ اس وقت تم بہت کمزور تھے"
+    },
+    {
+     "line": 2,
+     "q": "8:10",
+     "w": [
+      9,
+      14
+     ],
+     "en": "And victory is not but from Allah",
+     "ur": "مدد تو جب بھی ہوتی ہے اللہ ہی کی طرف سے ہوتی ہے"
+    },
+    {
+     "line": 13,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/i0.jpg",
+    "assets/gen/i1.jpg",
+    "assets/gen/i2.jpg",
+    "assets/gen/i3.jpg",
+    "assets/gen/i4.jpg",
+    "assets/gen/i5.jpg",
+    "assets/gen/d7.jpg",
+    "assets/gen/i6.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/i7.jpg",
+    "assets/gen/h8.jpg",
+    "assets/gen/a14.jpg",
+    "assets/gen/i8.jpg",
+    "assets/gen/i8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 2,
+     "at": 0.2,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -15,
+   "prompt": "desert wind at night, distant murmur of a large army, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "desert morning, wind, distant camel bells, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -16,
+   "prompt": "desert evening, soft wind, distant camels, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -16,
+   "prompt": "night desert, soft rain beginning, then rain on sand, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "tense silence of two armies, wind, distant murmur, then a rising rumble, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "distant battle din far away, wind and dust, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -16,
+   "prompt": "wind and distant shouting far away, dust, no music",
+   "until_end": true
+  },
+  {
+   "ch": 7,
+   "gain": -16,
+   "prompt": "night wind over an empty valley, very quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 8,
+   "gain": -16,
+   "prompt": "soft dawn breeze over the desert, calm, no music",
+   "until_end": true
+  }
+ ],
+ "lang": "ur"
+}

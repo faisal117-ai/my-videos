@@ -1,0 +1,147 @@
+<template>
+  <style>
+    #c06 { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    .c06-st { position: absolute; border-radius: 50%; background: #eef4ff; box-shadow: 0 0 6px rgba(220,235,255,0.9); }
+    .c06-mote { position: absolute; border-radius: 50%; }
+    .c06-full { position: absolute; inset: 0; }
+    .c06-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+    .c06-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    .c06-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 300px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.75), rgba(0,0,0,0)); }
+    .c06-cap { position: absolute; left: 210px; right: 210px; bottom: 64px; text-align: center;
+      font-family: "Cormorant Garamond"; font-weight: 600; font-size: 54px; line-height: 1.12; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c06-cardwrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 80%); }
+    .c06-card { max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+    .c06-ar { font-family: "Amiri Quran"; font-size: 70px; line-height: 1.8; color: #fff6e6; text-shadow: 0 0 30px rgba(215,236,255,0.4); }
+    .c06-en { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 50px; line-height: 1.18; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c06-ctext { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 76px; line-height: 1.1; color: #f5ead6;
+      text-shadow: 0 3px 22px rgba(0,0,0,0.9); }
+    .c06-hi { color: var(--accent); }
+    .c06-ref { font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 10px 24px; background: rgba(0,0,0,0.4); }
+    .c06-title { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 118px; line-height: 1.02; color: #f5ead6;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.8); }
+    .c06-tsub { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: var(--accent); }
+    .c06-mark { font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 0.32em; color: #f5ead6; }
+    .c06-mark span { color: var(--accent); }
+    .c06-endt { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: #f5ead6; }
+    .c06-btn { font-family: Inter, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; color: #120b08;
+      background: var(--accent); border-radius: 999px; padding: 18px 48px; }
+    .c06-label { position: absolute; left: 90px; top: 70px; }
+    .c06-label b { display: block; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.3em; color: var(--accent); }
+    .c06-label i { display: block; font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-size: 60px; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c06-brand { position: absolute; right: 80px; top: 70px; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px;
+      letter-spacing: 0.32em; color: rgba(245,234,214,0.7); }
+    .c06-brand span { color: var(--accent); }
+    .c06-fade { position: absolute; inset: 0; background: #000; }
+
+    .c06-ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
+    .c06-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .c06-cap { font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 44px; line-height: 1.9; direction: rtl; bottom: 40px; }
+    .c06-urtr { font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400; font-size: 44px; line-height: 1.9; }
+    .c06-ctext { font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 60px; line-height: 1.9; direction: rtl; }
+    .c06-label i, .c06-title, .c06-tsub, .c06-endt { font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400; direction: rtl; line-height: 1.8; }
+    .c06-title { font-size: 92px; } .c06-tsub { font-size: 46px; } .c06-label i { font-size: 48px; } .c06-endt { font-size: 44px; }
+    .c06-label b { letter-spacing: 0; font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 30px; }
+
+  </style>
+  <div id="c06" data-composition-id="c06" data-width="1920" data-height="1080">
+    <div id="c06-scene" class="clip" data-start="0" data-duration="99.09" style="position:absolute;inset:0" data-layout-allow-overflow>
+      <div id="c06-cam" class="c06-cam"><div id="c06-ph0" class="c06-ph"><img src="assets/gen/g0.jpg" alt=""></div><div id="c06-ph1" class="c06-ph"><img src="assets/gen/c3.jpg" alt=""></div><div id="c06-ph2" class="c06-ph"><img src="assets/gen/g1.jpg" alt=""></div><div id="c06-ph3" class="c06-ph"><img src="assets/gen/g2.jpg" alt=""></div><div id="c06-ph4" class="c06-ph"><img src="assets/gen/g3.jpg" alt=""></div><div id="c06-ph5" class="c06-ph"><img src="assets/gen/f8.jpg" alt=""></div><div id="c06-ph6" class="c06-ph"><img src="assets/gen/g2.jpg" alt=""></div><div id="c06-ph7" class="c06-ph"><img src="assets/gen/g4.jpg" alt=""></div><div id="c06-ph8" class="c06-ph"><img src="assets/gen/g5.jpg" alt=""></div><div id="c06-ph9" class="c06-ph"><img src="assets/gen/i1.jpg" alt=""></div><div id="c06-ph10" class="c06-ph"><img src="assets/gen/g6.jpg" alt=""></div><div id="c06-ph11" class="c06-ph"><img src="assets/gen/g6.jpg" alt=""></div><div id="c06-ph12" class="c06-ph"><img src="assets/gen/g7.jpg" alt=""></div><div id="c06-ph13" class="c06-ph"><img src="assets/gen/g8.jpg" alt=""></div><div id="c06-ph14" class="c06-ph"><img src="assets/gen/h0.jpg" alt=""></div><div id="c06-ph15" class="c06-ph"><img src="assets/gen/g9.jpg" alt=""></div><div id="c06-ph16" class="c06-ph"><img src="assets/gen/g9.jpg" alt=""></div>
+      </div>
+    </div>
+    <div id="c06-scr" class="c06-scrim clip" data-start="0" data-duration="99.09"></div>
+    <div id="c06-lab" class="c06-label clip" data-start="0.3" data-duration="4.6"><b>باب 6</b><i>دو نوجوان</i></div>
+    <div id="c06-cp0" class="c06-cap clip" data-start="0.22" data-duration="3.23">حضرت عبدالرحمٰن بن عوف رضی اللہ عنہ</div>
+    <div id="c06-cp1" class="c06-cap clip" data-start="3.45" data-duration="3.60">انصار کے دو نوجوانوں کے درمیان کھڑے تھے۔</div>
+    <div id="c06-cp2" class="c06-cap clip" data-start="7.05" data-duration="5.15">ان کی خواہش تھی کہ کاش وہ زیادہ طاقتور آدمیوں کے درمیان ہوتے۔</div>
+    <div id="c06-cp3" class="c06-cap clip" data-start="12.20" data-duration="3.50">پھر ان میں سے ایک نے قریب ہو کر سرگوشی کی:</div>
+    <div id="c06-cp4" class="c06-cap clip" data-start="15.70" data-duration="3.29">چچا، کیا آپ ابو جہل کو پہچانتے ہیں؟</div>
+    <div id="c06-cp5" class="c06-cap clip" data-start="18.99" data-duration="5.38">میں نے سنا ہے کہ وہ رسول اللہ صلی اللہ علیہ وسلم کو برا بھلا کہتا ہے۔</div>
+    <div id="c06-cp6" class="c06-cap clip" data-start="24.37" data-duration="2.63">اگر میں نے اسے دیکھ لیا، تو اسے نہیں چھوڑوں</div>
+    <div id="c06-cp7" class="c06-cap clip" data-start="27.00" data-duration="3.90">گا جب تک ہم میں سے ایک مر نہ جائے۔</div>
+    <div id="c06-cp8" class="c06-cap clip" data-start="30.90" data-duration="4.92">ذرا دیر بعد، دوسرے نوجوان نے بھی بالکل یہی سرگوشی کی۔</div>
+    <div id="c06-cp9" class="c06-cap clip" data-start="35.82" data-duration="3.04">حضرت عبدالرحمٰن رضی اللہ عنہ نے میدان میں</div>
+    <div id="c06-cp10" class="c06-cap clip" data-start="38.86" data-duration="5.25">نظر دوڑائی، اور ابو جہل کو دیکھ لیا۔ انہوں نے اشارہ کیا۔</div>
+    <div id="c06-cp11" class="c06-cap clip" data-start="44.11" data-duration="5.24">دونوں نوجوان تلواریں لے کر اس پر جھپٹے، اور اسے گرا دیا۔</div>
+    <div id="c06-cp12" class="c06-cap clip" data-start="49.35" data-duration="7.09">ان کے نام تھے معاذ بن عمرو بن جموح، اور معاذ بن عفراء، رضی اللہ عنہما۔</div>
+    <div id="c06-cp13" class="c06-cap clip" data-start="56.44" data-duration="4.16">وہ نبی کریم صلی اللہ علیہ وسلم کے پاس دوڑے آئے۔</div>
+    <div id="c06-cp14" class="c06-cap clip" data-start="60.60" data-duration="2.87">ہر ایک نے کہا: میں نے اسے قتل کیا۔</div>
+    <div id="c06-cp15" class="c06-cap clip" data-start="74.04" data-duration="5.00">دن کے آخر میں، حضرت ابن مسعود رضی اللہ عنہ نے اسے پا لیا۔</div>
+    <div id="c06-cp16" class="c06-cap clip" data-start="79.04" data-duration="4.95">اس حال میں بھی اس کا غرور بول رہا تھا: کیا اس آدمی سے بڑا بھی کوئی ہے،</div>
+    <div id="c06-cp17" class="c06-cap clip" data-start="83.99" data-duration="2.39">جسے اس کی اپنی قوم نے قتل کیا ہو؟</div>
+    <div id="c06-cp18" class="c06-cap clip" data-start="86.38" data-duration="3.48">وہ آدمی جو نبی کریم صلی اللہ علیہ وسلم کے</div>
+    <div id="c06-cp19" class="c06-cap clip" data-start="89.86" data-duration="3.72">خلاف لشکر لے کر آیا تھا، ختم ہو چکا تھا۔</div>
+    <div id="c06-cp20" class="c06-cap clip" data-start="93.58" data-duration="4.56">لیکن بدر کا سب سے حیران کن لمحہ ابھی باقی تھا۔</div>
+    <div id="c06-k0w" class="c06-cardwrap clip" data-start="63.52" data-duration="7.08"><div id="c06-k0" class="c06-card"><div class="c06-ctext">تم <span class="c06-hi">دونوں</span> نے اسے قتل کیا</div><div class="c06-ref">صحیح بخاری 3141 (مفہوم)</div></div></div>
+    <div id="c06-fadeIn" class="c06-fade clip" data-start="0" data-duration="0.55" style="opacity:1"></div>
+    <div id="c06-fadeOut" class="c06-fade clip" data-start="98.59" data-duration="0.50" style="opacity:0"></div>
+    <div id="c06-br" class="c06-brand clip" data-start="0" data-duration="99.09">HAQ <span>·</span> STORIES</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#c06-ph0", {opacity: 1}, 0);
+    tl.fromTo("#c06-ph0", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 7.53, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#c06-ph0", {opacity: 0, duration: 0.3}, 7.58);
+    tl.fromTo("#c06-ph1", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 6.53);
+    tl.fromTo("#c06-ph1", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.15, ease: "none", immediateRender: false}, 6.53);
+    tl.to("#c06-ph1", {opacity: 0, duration: 0.3}, 12.73);
+    tl.fromTo("#c06-ph2", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 11.68);
+    tl.fromTo("#c06-ph2", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 7.79, ease: "none", immediateRender: false}, 11.68);
+    tl.to("#c06-ph2", {opacity: 0, duration: 0.3}, 19.52);
+    tl.fromTo("#c06-ph3", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 18.47);
+    tl.fromTo("#c06-ph3", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.38, ease: "none", immediateRender: false}, 18.47);
+    tl.to("#c06-ph3", {opacity: 0, duration: 0.3}, 24.90);
+    tl.fromTo("#c06-ph4", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 23.85);
+    tl.fromTo("#c06-ph4", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 7.53, ease: "none", immediateRender: false}, 23.85);
+    tl.to("#c06-ph4", {opacity: 0, duration: 0.3}, 31.43);
+    tl.fromTo("#c06-ph5", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 30.38);
+    tl.fromTo("#c06-ph5", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 5.92, ease: "none", immediateRender: false}, 30.38);
+    tl.to("#c06-ph5", {opacity: 0, duration: 0.3}, 36.35);
+    tl.fromTo("#c06-ph6", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 35.30);
+    tl.fromTo("#c06-ph6", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 9.29, ease: "none", immediateRender: false}, 35.30);
+    tl.to("#c06-ph6", {opacity: 0, duration: 0.3}, 44.64);
+    tl.fromTo("#c06-ph7", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 43.59);
+    tl.fromTo("#c06-ph7", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.24, ease: "none", immediateRender: false}, 43.59);
+    tl.to("#c06-ph7", {opacity: 0, duration: 0.3}, 49.88);
+    tl.fromTo("#c06-ph8", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 48.83);
+    tl.fromTo("#c06-ph8", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 8.09, ease: "none", immediateRender: false}, 48.83);
+    tl.to("#c06-ph8", {opacity: 0, duration: 0.3}, 56.97);
+    tl.fromTo("#c06-ph9", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 55.92);
+    tl.fromTo("#c06-ph9", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 8.15, ease: "none", immediateRender: false}, 55.92);
+    tl.to("#c06-ph9", {opacity: 0, duration: 0.3}, 64.12);
+    tl.fromTo("#c06-ph10", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 63.07);
+    tl.fromTo("#c06-ph10", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.85, ease: "none", immediateRender: false}, 63.07);
+    tl.to("#c06-ph10", {opacity: 0, duration: 0.3}, 69.97);
+    tl.fromTo("#c06-ph11", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 68.92);
+    tl.fromTo("#c06-ph11", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 5.60, ease: "none", immediateRender: false}, 68.92);
+    tl.to("#c06-ph11", {opacity: 0, duration: 0.3}, 74.57);
+    tl.fromTo("#c06-ph12", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 73.52);
+    tl.fromTo("#c06-ph12", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.00, ease: "none", immediateRender: false}, 73.52);
+    tl.to("#c06-ph12", {opacity: 0, duration: 0.3}, 79.57);
+    tl.fromTo("#c06-ph13", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 78.52);
+    tl.fromTo("#c06-ph13", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 3.83, ease: "none", immediateRender: false}, 78.52);
+    tl.to("#c06-ph13", {opacity: 0, duration: 0.3}, 82.40);
+    tl.fromTo("#c06-ph14", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 81.35);
+    tl.fromTo("#c06-ph14", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 5.51, ease: "none", immediateRender: false}, 81.35);
+    tl.to("#c06-ph14", {opacity: 0, duration: 0.3}, 86.91);
+    tl.fromTo("#c06-ph15", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 85.86);
+    tl.fromTo("#c06-ph15", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 8.20, ease: "none", immediateRender: false}, 85.86);
+    tl.to("#c06-ph15", {opacity: 0, duration: 0.3}, 94.11);
+    tl.fromTo("#c06-ph16", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 93.06);
+    tl.fromTo("#c06-ph16", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.03, ease: "none", immediateRender: false}, 93.06);
+    tl.fromTo("#c06-k0w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 63.52);
+    tl.fromTo("#c06-k0", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 63.52);
+    tl.fromTo("#c06-lab", {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.60, ease: "power2.out", immediateRender: false}, 0.30);
+    tl.fromTo("#c06-lab", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 4.40);
+    tl.fromTo("#c06-scene", {scale: 1.0, x: 0}, {scale: 1.06, x: 30, duration: 99.09, ease: "none", immediateRender: false}, 0.00);
+    tl.fromTo("#c06-fadeIn", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 0.00);
+    tl.fromTo("#c06-fadeOut", {opacity: 0}, {opacity: 1, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 98.59);
+    window.__timelines["c06"] = tl;
+  </script>
+</template>
