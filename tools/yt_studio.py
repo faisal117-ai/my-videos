@@ -17,7 +17,7 @@ import time
 from pathlib import Path
 
 TOK = Path.home() / ".config/haq/yt_token.json"
-SCOPE = "https://www.googleapis.com/auth/youtube.force-ssl"
+SCOPE = "https://www.googleapis.com/auth/youtube"
 API = "https://www.googleapis.com/youtube/v3/"
 
 
