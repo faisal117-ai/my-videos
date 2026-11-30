@@ -46,6 +46,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    emotional FACES of ordinary non-holy people on the first frame (never a prophet, Companion, righteous man/woman, angel);
    (d) tests: one-word centre captions, longer story descriptions with search keywords + 10–15 hashtags, a long video at 20:00 PKT.
    Never: invented 'true' modern stories, fake news-style titles, unsourced details.
+21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
+   /shorts and /videos) and drop any story or theme already covered.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.
