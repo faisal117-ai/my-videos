@@ -431,3 +431,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov 10:38 PKT: user approved Dinar movie: 'Upload at 11 today. Don't change any schedule.' Scheduled post 447210688 (uuid 173494553299405492) Mon 30 Nov 11:00, title '1,000 Dinars in a Piece of Wood… Who Delivered It?', thumb ONLY ALLAH SAW. No other post touched.
 - 30 Nov 10:45: user asked why no multiple voices: Adam/Peter/Declan all 80-115 Hz (alike). Re-voiced lender=Bill, borrower=Mark (distinct); user chose to post the 11:00 version as is. Fixed render kept in repo for later use. Rule 19 added.
 - 30 Nov 11:00: Dinar movie LIVE https://youtu.be/fwaGfRxg-AQ
+- 30 Nov 11:19: user set fwaGfRxg-AQ (old voices) to Private; amended Dinar movie (Adam/Bill/Mark, chapters 0:40/1:09/2:03/2:49) scheduled post 447237227 (uuid 1062240679069175028) for 11:25 today.
