@@ -1,0 +1,262 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 9,
+     "title": "1,000 Dinars",
+     "sub": "A true story from Sahih al-Bukhari"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.jpg",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 4,
+     "at": 0.1,
+     "dur": 2.5,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "The Loan",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "text": "“Allah is enough as a *witness*.”",
+     "ref": "Sahih al-Bukhari 2291 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/b9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "No Ship",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 8,
+     "text": "“I could not find a ship. So I *entrust it to You*.”",
+     "ref": "Sahih al-Bukhari 2291 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/c10.jpg",
+    "assets/gen/c11.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Other Shore",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 8,
+     "text": "“Allah has delivered for you what you sent in the *wood*.”",
+     "ref": "Sahih al-Bukhari 2291 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/d3.jpg",
+    "assets/gen/d4.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d7.jpg",
+    "assets/gen/d8.jpg",
+    "assets/gen/d9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 3,
+     "at": 0.1,
+     "dur": 2.5,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Kept by Allah",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "65:3",
+     "w": [
+      6,
+      11
+     ],
+     "en": "And whoever relies upon Allah - then He is sufficient for him"
+    },
+    {
+     "line": 5,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 2,
+     "at": 0.1,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -14,
+   "prompt": "gentle waves on a sandy shore, seagulls far away, no music",
+   "until_end": true
+  },
+  {
+   "ch": 0,
+   "gain": -10,
+   "prompt": "a saw cutting into wood, then silence, no music",
+   "line": 3,
+   "dur": 2.5
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "ancient busy market ambience, distant voices and coins, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -15,
+   "prompt": "night sea waves on the shore, wind, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -15,
+   "prompt": "morning harbour, waves, creaking wooden ship, gulls, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -10,
+   "prompt": "a saw cutting wood, then coins spilling onto a wooden floor, no music",
+   "line": 3,
+   "dur": 3
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "calm sea breeze and soft waves, no music",
+   "until_end": true
+  }
+ ]
+}
