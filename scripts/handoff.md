@@ -427,3 +427,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: user asked for a short movie of the 1000-dinar hadith (Bukhari 2291) with multiple voices. Voice test sent: lender = Adam dark (IRHApOXLvnW57QJPQH2P), borrower = Declan (nmmIJ8k3ukOa1CSFlor3), Callum narrates: tests/dinar-voices/dinar-voices-en.mp3.
 - 30 Nov: Dinar short movie long/06-dinar (Bukhari 2291, ~3:15, film rules: cold open at the shore, questions, sequential build). User: narrator = Adam dark (not Callum); lender = Peter, borrower = Declan. Voiced; pictures next.
 - 30 Nov: Dinar movie built (3:21, 5 chapters, 48 scenes), rendering.
+- 30 Nov: Dinar movie rendered long/06-dinar/06-dinar.mp4 (3:21, 36 MB, -14.7 LUFS, bed 12 dB under). Title pick '1,000 Dinars in a Piece of Wood… Who Delivered It?' + thumb 'ONLY ALLAH SAW' (title.py 100). Sent for approval; slot/thumbnail to decide.
