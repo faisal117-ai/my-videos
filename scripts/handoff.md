@@ -422,3 +422,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: Isa UR film rendered: long/05-isa-ur/05-isa-ur.mp4 (9:56, 73 MB, -14.4 LUFS, bed 12 dB under). Thumb thumbnail-ur.jpg 'صلیب پر؟ / SALEEB PAR?', title '1 Bacha Gehware Se Bola: Hazrat Isa AS | EP 5' (title.py 100). Sent for approval. EN re-render (honorific fix) running.
 - 30 Nov: Isa EN re-rendered with honorific fixes (9:10). Awaiting user OK to swap into post 446798878.
 - 30 Nov 08:44 PKT: user: 'Swap and Urdu film approve'. EN Isa swapped (honorific fix, chapters 5:45/6:35/7:37/8:20): post 447140011 (uuid 5913805191044482489), Sat 5 Dec 17:00, media c47f6c9. UR Isa scheduled: post 447140151 (uuid 8717732051712035059), Sun 6 Dec 17:00, media + thumb 6b8b37f. Isa film DONE.
+- 30 Nov: 8 Shorts Fri 4–Mon 7 Dec rendered (56–63), frames checked, 61 hook '1'→'One' (font). Sent for approval; not in Metricool yet. Titles in shorts/week-4-7dec.md.
