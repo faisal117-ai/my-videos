@@ -53,3 +53,5 @@ Hasbunallahu wa ni'mal wakeel passes (EN and UR). Check every Arabic phrase with
 - 29 Nov: tools/tts_eleven.py supports second voices per line ("voices" map + {"text","voice"} lines). Crowd test for the
   Isa film: EN Adam "Dark and Tough" (IRHApOXLvnW57QJPQH2P), UR Kamran M (GnmcdQ5D9NktfEwK2h3j, eleven_v3);
   tests/crowd-voice/crowd-en.mp3 / crowd-ur.mp3. Awaiting the user's OK.
+- 30 Nov (user): the 1000-dinar short movie is NARRATED BY ADAM ("Adam - American, Dark and Tough", IRHApOXLvnW57QJPQH2P), not Callum.
+  Second voices there: lender = Peter (ZthjuvLPty3kTMaNKVKb), borrower = Declan (nmmIJ8k3ukOa1CSFlor3). Ask before switching other films.

@@ -1,0 +1,40 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "lender": {
+   "voice_id": "ZthjuvLPty3kTMaNKVKb",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.45
+   }
+  },
+  "borrower": {
+   "voice_id": "nmmIJ8k3ukOa1CSFlor3",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "A man walked down to the shore, hoping a ship had brought his money.",
+  "No ship came. Only a piece of wood… rocking in the waves.",
+  "He took it home… for firewood.",
+  "And when he cut it open…",
+  "What he found began with one promise.",
+  "A loan… with no witness but Allah.",
+  "A sea… with no ship to cross it.",
+  "And a piece of wood… thrown into the waves.",
+  "But how could a piece of wood find the right man… across the sea?",
+  "The Prophet Muhammad, peace be upon him, told this story."
+ ]
+}

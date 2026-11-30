@@ -1,0 +1,55 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "lender": {
+   "voice_id": "ZthjuvLPty3kTMaNKVKb",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.45
+   }
+  },
+  "borrower": {
+   "voice_id": "nmmIJ8k3ukOa1CSFlor3",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "A man of Bani Israil asked another for a thousand dinars.",
+  {
+   "text": "Bring me witnesses.",
+   "voice": "lender"
+  },
+  {
+   "text": "Allah is enough as a witness.",
+   "voice": "borrower"
+  },
+  {
+   "text": "Then bring me a guarantor.",
+   "voice": "lender"
+  },
+  {
+   "text": "Allah is enough as a guarantor.",
+   "voice": "borrower"
+  },
+  {
+   "text": "You are right.",
+   "voice": "lender"
+  },
+  "He gave him the thousand dinars… until a fixed day.",
+  "The borrower crossed the sea, and did his business.",
+  "Then the day came near… and he needed a ship to go back.",
+  "But would he find one in time?"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "lender": {
+   "voice_id": "ZthjuvLPty3kTMaNKVKb",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.45
+   }
+  },
+  "borrower": {
+   "voice_id": "nmmIJ8k3ukOa1CSFlor3",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "On the other side, the lender went out to the shore.",
+  "Maybe a ship had come… with his money.",
+  "No ship. Only the wood. He took it home, as firewood for his family.",
+  "And when he cut it… he found the dinars. And the letter.",
+  "Later, the borrower arrived on a ship… with another thousand dinars.",
+  {
+   "text": "By Allah, I kept looking for a ship to bring you your money. I found none before this one.",
+   "voice": "borrower"
+  },
+  {
+   "text": "Did you send me anything?",
+   "voice": "lender"
+  },
+  {
+   "text": "I told you, I could not find a ship before this one.",
+   "voice": "borrower"
+  },
+  {
+   "text": "Allah has delivered for you what you sent in the wood.",
+   "voice": "lender"
+  },
+  {
+   "text": "So keep your thousand dinars… and go, rightly guided.",
+   "voice": "lender"
+  }
+ ]
+}

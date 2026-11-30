@@ -36,6 +36,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 17. FILM cold opens end with a suspense TEASER (user, 29 Nov): 3–4 later moments, one short line + one picture each, no answers,
    then the big question. Every teaser is paid off later in the film. LINK it (user, 29 Nov): a bridge line out of the scene
    into the teaser and a turn word ("But…") into the question, never a bare list.
+18. SHORT MOVIES (2–4 min mini-films, e.g. the 1000-dinar hadith) follow the SAME film rules (user, 30 Nov): cold open inside the
+   climax, questions at the start, then a sequential build-up chapter by chapter; second voices only for non-holy speakers.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.

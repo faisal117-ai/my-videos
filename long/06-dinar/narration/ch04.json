@@ -1,0 +1,36 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "lender": {
+   "voice_id": "ZthjuvLPty3kTMaNKVKb",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.45
+   }
+  },
+  "borrower": {
+   "voice_id": "nmmIJ8k3ukOa1CSFlor3",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "He made a promise, with Allah as his witness.",
+  "When he could not keep it with his hands… he kept it with his trust.",
+  "And Allah carried it across the sea.",
+  "Allah says: And whoever relies upon Allah, then He is sufficient for him.",
+  "Can't keep a promise with your own hands? Keep it with Allah.",
+  "And watch the full movies of the prophets, on this channel."
+ ]
+}

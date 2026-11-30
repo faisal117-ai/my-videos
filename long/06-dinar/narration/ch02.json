@@ -1,0 +1,51 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "settings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "use_speaker_boost": true
+  }
+ },
+ "voices": {
+  "lender": {
+   "voice_id": "ZthjuvLPty3kTMaNKVKb",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.45
+   }
+  },
+  "borrower": {
+   "voice_id": "nmmIJ8k3ukOa1CSFlor3",
+   "settings": {
+    "stability": 0.45,
+    "style": 0.5
+   }
+  }
+ },
+ "lines": [
+  "He looked for a ship to take him back. He found none.",
+  "The day was near. And his word was given… with Allah as witness.",
+  "So he took a piece of wood… and hollowed it out.",
+  "He placed a thousand dinars inside… and a letter to his friend.",
+  "He sealed it… and carried it to the sea.",
+  "And he said:",
+  {
+   "text": "O Allah, You know I borrowed a thousand dinars. He asked for a guarantor, and I said: Allah is enough.",
+   "voice": "borrower"
+  },
+  {
+   "text": "He asked for a witness, and I said: Allah is enough. And he was pleased with You.",
+   "voice": "borrower"
+  },
+  {
+   "text": "I tried to find a ship, and I could not. So I entrust it to You.",
+   "voice": "borrower"
+  },
+  "He threw it into the sea… until it was far away.",
+  "Then he went back… still looking for a ship.",
+  "Would a piece of wood ever reach the other shore?"
+ ]
+}
