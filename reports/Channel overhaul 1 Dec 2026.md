@@ -15,13 +15,10 @@ Owner mandate: "complete audit and do whatever appropriate, as owner". Builds on
 | 31 old April–May Shorts | Description with playlist links, tags, quote marks removed from titles |
 | CLAUDE.md | Rule 25 (search-first film titles, playlists after every upload); fixed stale "11:00/17:00, 18:30" and narrator lines |
 
-## Needs your decision: 13 old videos that break our rules
+## Needs your decision: old videos to review (3 Companion flags WITHDRAWN 1 Dec after checking frames: user confirmed no Companions are shown; frames show swords, maps, banners, distant armies and silhouettes)
 From their thumbnails and titles (I can't watch them). They get very few views (6–1,083).
 | Video | Problem |
 |---|---|
-| Three Lions of Islam: Warriors of Faith & Fight | Companions shown (glowing leader at a gate) |
-| What Hazrat Ali ibn Abi Talib (RA) Said About… | Companion; likely depicted |
-| The Five Battles that Changed the Muslim World | Close-up soldiers in Companions' battles |
 | The First Man Who Made a Mistake… (Adam AS) | A prophet's story; figure shown |
 | Allah fed him for 70 years… Ibrahim (AS) refused him… | Figure in the desert (prophet?); story not in sahih sources |
 | What the Angel of Death Actually Looks Like… | An angel; description not from sahih sources |
@@ -31,7 +28,7 @@ From their thumbnails and titles (I can't watch them). They get very few views (
 | Her Son Was Taken: Only Salahuddin… | Unsourced history; woman as focus |
 | One Loaf of Bread That Outweighed 70 Years of Worship | Not a sahih hadith |
 | 40 days of sin one good deed… / The Night Allah Forgave a Man Who Never Prayed | Magic/voodoo scenes; sources unclear |
-**My recommendation as owner: set these 13 to Private** (not deleted, can be undone any time). They break our two strictest rules (no holy figures, sahih only), carry the brand promise in the new channel description, and are a risk at the YPP "reused/inauthentic" review. Their views are tiny, so nothing is lost.
+**Recommendation pending a frame check of each one** (thumbnails alone were not reliable) (not deleted, can be undone any time). They break our two strictest rules (no holy figures, sahih only), carry the brand promise in the new channel description, and are a risk at the YPP "reused/inauthentic" review. Their views are tiny, so nothing is lost.
 
 ## Only you can do these (Studio app; no API for them)
 1. Settings → Upload defaults: category Education; "Altered or synthetic content: Yes"; comments "Hold potentially inappropriate"; default tags: haq stories, islamic stories, quran stories.
