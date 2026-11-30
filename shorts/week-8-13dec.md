@@ -1,4 +1,4 @@
-# Shorts Tue 8 – Sun 13 Dec (Callum; awaiting approval)
+# Shorts Tue 8 – Sun 13 Dec (Callum; APPROVED + scheduled 1 Dec)
 | Day | Slot | Short | Title |
 |---|---|---|---|
 | Thu 10 Dec | 10:00 | 66-cow | The Cow of Bani Israil: 3 Questions Too Many 🐄 |
