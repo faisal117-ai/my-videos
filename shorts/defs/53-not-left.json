@@ -93,5 +93,15 @@
  },
  "turn": 2,
  "hum": 2,
- "v2": true
+ "v2": true,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ }
 }
