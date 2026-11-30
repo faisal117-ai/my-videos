@@ -837,6 +837,7 @@ def card_html(cid: str, card: dict, quran: dict) -> str:
     ur = LANG["code"] == "ur"
     if card.get("end"):
         sub, btn = (UR_LABEL["end_sub"], UR_LABEL["subscribe"]) if ur else ("Stories of the prophets, from the Quran", "Subscribe")
+        sub = card.get("sub", sub)  # non-prophet films (Badr, hadith movies) set their own line
         return (f'<div id="{cid}" class="§card §end"><div class="§mark">HAQ <span>·</span> STORIES</div>'
                 f'<div class="§endt">{sub}</div><div class="§btn">{btn}</div></div>')
     if card.get("title"):

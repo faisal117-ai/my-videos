@@ -54,6 +54,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    Wed 2 Dec 16:00 (93:3, 53-not-left); all others Callum. Compare stayed-to-watch / avg % viewed at the Friday review.
 23. FILM SCRIPTS TELL A STORY (user, 30 Nov: Badr 'not built up like a story'): scenes with tension and feeling (fear, hope,
    silence, the turn), varied sentence length, pauses, every emotion sourced (e.g. 8:6, 8:47), never a list of events.
+24. END CARD fits the film (user, 30 Nov, Badr UR): non-prophet films/short movies set the end card "sub" in spec.json
+   (EN "True stories from the Quran and Sunnah", UR "قرآن اور سنت کی سچی کہانیاں"); the default "Stories of the prophets" is for prophet films only.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
