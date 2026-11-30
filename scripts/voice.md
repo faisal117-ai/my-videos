@@ -55,3 +55,6 @@ Hasbunallahu wa ni'mal wakeel passes (EN and UR). Check every Arabic phrase with
   tests/crowd-voice/crowd-en.mp3 / crowd-ur.mp3. Awaiting the user's OK.
 - 30 Nov (user): the 1000-dinar short movie is NARRATED BY ADAM ("Adam - American, Dark and Tough", IRHApOXLvnW57QJPQH2P), not Callum.
   Second voices there: lender = Peter (ZthjuvLPty3kTMaNKVKb), borrower = Declan (nmmIJ8k3ukOa1CSFlor3). Ask before switching other films.
+- 30 Nov LESSON (user: "You didn't use multiple voices?"): Adam, Peter and Declan all measured 80–115 Hz, so they sounded alike.
+  Second voices must CONTRAST with the narrator: measure the median pitch of each line and pick a different age/register
+  (e.g. Bill = older lender ~125–175 Hz, Mark = younger borrower ~110 Hz against Adam ~85 Hz). Check before rendering.

@@ -11,17 +11,17 @@
  },
  "voices": {
   "lender": {
-   "voice_id": "ZthjuvLPty3kTMaNKVKb",
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
    "settings": {
     "stability": 0.45,
     "style": 0.45
    }
   },
   "borrower": {
-   "voice_id": "nmmIJ8k3ukOa1CSFlor3",
+   "voice_id": "UgBBYS2sOqTuMpoF3BR0",
    "settings": {
-    "stability": 0.45,
-    "style": 0.5
+    "stability": 0.4,
+    "style": 0.55
    }
   }
  },

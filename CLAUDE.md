@@ -38,6 +38,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    into the teaser and a turn word ("But…") into the question, never a bare list.
 18. SHORT MOVIES (2–4 min mini-films, e.g. the 1000-dinar hadith) follow the SAME film rules (user, 30 Nov): cold open inside the
    climax, questions at the start, then a sequential build-up chapter by chapter; second voices only for non-holy speakers.
+19. Second voices must clearly CONTRAST (user, 30 Nov: Dinar movie voices sounded the same): different age/register, measure each
+   line's pitch vs the narrator before rendering, and send a dialogue sample first.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.
