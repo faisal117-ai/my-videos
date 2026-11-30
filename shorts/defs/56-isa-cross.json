@@ -1,0 +1,99 @@
+{
+ "id": "56-isa-cross",
+ "lines": [
+  "Told he died on a cross? Read 4:157.",
+  "Some claimed they killed the Messiah, Isa, alayhis salaam. Allah answered:",
+  "They did not kill him, nor did they crucify him; but it was made to appear so to them.",
+  "Rather, Allah raised him up to Himself.",
+  "Not killed. Raised. The full movie of Prophet Isa, alayhis salaam, comes tomorrow."
+ ],
+ "beats": [
+  {
+   "text": "Told he died on a cross? Read 4:157.",
+   "ur": "کہا گیا وہ صلیب پر فوت ہوئے؟ 4:157 پڑھیں",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "They claimed: “We killed the Messiah.”",
+   "ur": "انہوں نے دعویٰ کیا: ہم نے مسیح کو قتل کر دیا",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "4:157",
+   "ar_words": [
+    10,
+    16
+   ],
+   "en": "And they did not kill him, nor did they crucify him; but [another] was made to resemble him to them",
+   "ur_a": [
+    "انہوں نے نہ",
+    "مشتبہ کر دیا گیا"
+   ],
+   "ref": "An-Nisa 4:157",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Allah raised him to Himself.",
+   "ur": "اللہ نے انہیں اپنی طرف اٹھا لیا",
+   "size": 100,
+   "ref": "An-Nisa 4:158",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Not killed. Raised.",
+   "ur": "قتل نہیں ہوئے، اٹھا لیے گئے",
+   "follow": "Full movie: Sat ↓",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A lone rocky hill under a bright blue sky with white clouds in clear daylight, dry grass, wind; the hill is completely empty, nothing on it.",
+   "s2": "A crowd's many torches seen far away at dusk in front of an ancient stone town, tiny flames only, no figures visible.",
+   "s3": "Clear morning light breaking through clouds over the empty hill, sunbeams.",
+   "s4": "A brilliant shaft of white light rising from the earth into a deep blue sky full of stars, nothing inside the light.",
+   "s5": "A bright open sky with soft white clouds and sun rays reaching upward over olive hills."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

@@ -1,0 +1,99 @@
+{
+ "id": "61-burden-2286",
+ "lines": [
+  "Think you can't carry this? 1 verse says you can.",
+  "When life feels heavier than you can bear, Allah made you this promise:",
+  "Allah does not charge a soul except with that within its capacity.",
+  "If He placed it on you, you can carry it.",
+  "And ask Him: Our Lord, burden us not with what we cannot bear. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Think you can't carry this? 1 verse says you can.",
+   "ur": "لگتا ہے یہ بوجھ نہیں اٹھا سکتے؟ ایک آیت کہتی ہے: اٹھا سکتے ہیں",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "Heavier than you can bear?",
+   "ur": "برداشت سے زیادہ بھاری؟",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "2:286",
+   "ar_words": [
+    1,
+    6
+   ],
+   "en": "Allah does not charge a soul except [with that within] its capacity",
+   "ur_a": [
+    "اللہ کسی متنفس",
+    "بوجھ نہیں ڈالتا"
+   ],
+   "ref": "Al-Baqarah 2:286",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "If He placed it on you, you can carry it.",
+   "ur": "اگر اس نے رکھا ہے، تو آپ اٹھا سکتے ہیں",
+   "size": 100,
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Our Lord, burden us not beyond our strength.",
+   "ur": "اے ہمارے رب! ہم پر طاقت سے زیادہ بوجھ نہ ڈال",
+   "follow": "Send this to someone who needs it",
+   "ref": "Al-Baqarah 2:286",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A heavy cloth sack resting on a sunlit stone path that climbs up a green hill in clear daylight, no people.",
+   "s2": "A steep rocky mountain path under dark storm clouds, rain, a heavy sack left on a rock.",
+   "s3": "A narrow mountain path opening onto a wide bright valley, sunlight breaking through.",
+   "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky seen from a mountain top, clouds below.",
+   "s5": "A green meadow in bright morning light with a small stream and wildflowers."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

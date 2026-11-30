@@ -1,0 +1,99 @@
+{
+ "id": "57-hope-yaqub",
+ "lines": [
+  "Lost hope? He lost 2 sons and still said this.",
+  "Prophet Yaqub, alayhis salaam, lost Yusuf, alayhis salaam, for years, then another son. He told his sons:",
+  "Despair not of relief from Allah. No one despairs of it except the disbelieving people.",
+  "And Allah gave both sons back to him.",
+  "Your relief is coming too. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Lost hope? He lost 2 sons and still said this.",
+   "ur": "امید ٹوٹ گئی؟ دو بیٹے کھو کر بھی انہوں نے یہ کہا",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "A father lost two sons… and still hoped.",
+   "ur": "ایک باپ نے دو بیٹے کھوئے… پھر بھی امید رکھی",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "12:87",
+   "ar_words": [
+    7,
+    11
+   ],
+   "en": "despair not of relief from Allah",
+   "ur_a": [
+    "اللہ کی رحمت",
+    "مایوس نہ ہو"
+   ],
+   "ref": "Yusuf 12:87",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Allah gave both sons back.",
+   "ur": "اللہ نے دونوں بیٹے لوٹا دیے",
+   "size": 100,
+   "ref": "Yusuf 12:93–100",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Your relief is coming too.",
+   "ur": "آپ کی آسانی بھی آ رہی ہے",
+   "follow": "Send this to someone who needs it",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "An old wooden door of a stone house standing open onto a bright sunlit desert road, a clay water jar beside it, clear daylight.",
+   "s2": "An empty stone room at night with one oil lamp burning low, a folded shirt on a wooden bench.",
+   "s3": "A long desert road leading toward a distant city on the horizon under a clear blue sky.",
+   "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky over the desert road and a green oasis.",
+   "s5": "A bright courtyard garden with a fountain, flowers and sunlight, two empty cushions side by side."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

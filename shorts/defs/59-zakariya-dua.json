@@ -1,0 +1,100 @@
+{
+ "id": "59-zakariya-dua",
+ "lines": [
+  "Too late for your dua? Read 19:4.",
+  "Prophet Zakariya, alayhis salaam, was old, and his wife could not have children. He called his Lord in secret:",
+  "My bones have weakened, my head is white, and never have I been unhappy in my dua to You, my Lord.",
+  "Allah answered: a son named Yahya, alayhis salaam.",
+  "It is never too late for Allah. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Too late for your dua? Read 19:4.",
+   "ur": "دعا کے لیے دیر ہو گئی؟ 19:4 پڑھیں",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "Old. No child. One secret dua.",
+   "ur": "بڑھاپا، اولاد نہیں، ایک خاموش دعا",
+   "ref": "Maryam 19:3–5",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "19:4",
+   "ar_words": [
+    10,
+    14
+   ],
+   "en": "and never have I been in my supplication to You, my Lord, unhappy",
+   "ur_a": [
+    "میں کبھی",
+    "نامراد نہیں رہا"
+   ],
+   "ref": "Maryam 19:4",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Allah answered: a son, Yahya (AS).",
+   "ur": "اللہ نے جواب دیا: بیٹا، یحییٰؑ",
+   "size": 100,
+   "ref": "Maryam 19:7",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Never too late for Allah.",
+   "ur": "اللہ کے لیے کبھی دیر نہیں ہوتی",
+   "follow": "Send this to someone who needs it",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A quiet stone prayer niche (mihrab) in an ancient temple lit by bright morning sunlight through a high window, empty.",
+   "s2": "The same prayer niche at night, one small oil lamp glowing, deep shadows, silence.",
+   "s3": "An old wooden walking staff leaning against a sunlit stone wall, a few grey olive leaves on the floor.",
+   "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky over the temple roofs and olive hills.",
+   "s5": "A young green olive sapling growing beside an old olive tree in bright daylight, blue sky."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

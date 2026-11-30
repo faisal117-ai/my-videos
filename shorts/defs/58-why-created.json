@@ -1,0 +1,98 @@
+{
+ "id": "58-why-created",
+ "lines": [
+  "Why did Allah create you? Most never ask.",
+  "Not to chase money. Not to be famous. Allah gives the reason in one verse:",
+  "And I did not create the jinn and mankind except to worship Me.",
+  "To worship Him. That is why you are here.",
+  "Every prayer, every good deed for His sake, is your purpose. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Why did Allah create you? Most never ask.",
+   "ur": "اللہ نے آپ کو کیوں پیدا کیا؟ اکثر لوگ پوچھتے ہی نہیں",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "Not money. Not fame.",
+   "ur": "نہ دولت، نہ شہرت",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "51:56",
+   "ar_words": [
+    1,
+    6
+   ],
+   "en": "And I did not create the jinn and mankind except to worship Me",
+   "ur_a": [
+    "میں نے جن",
+    "میری بندگی کریں"
+   ],
+   "ref": "Adh-Dhariyat 51:56",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "To worship Him. That's why you're here.",
+   "ur": "اسی کی بندگی۔ آپ اسی لیے یہاں ہیں",
+   "size": 100,
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Every prayer is your purpose.",
+   "ur": "ہر نماز آپ کا مقصد ہے",
+   "follow": "Send this to someone who needs it",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A bright city street at noon seen from above, rows of shops and glowing billboards, no people, sharp clear daylight.",
+   "s2": "A pile of gold coins and a shiny wristwatch on a dark table, cold and empty mood.",
+   "s3": "A vast starry night sky over desert dunes, the Milky Way bright, silent.",
+   "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky behind a simple mosque dome on a hill.",
+   "s5": "A bright morning room with sunlight falling on a folded prayer rug and an open window with green trees."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}

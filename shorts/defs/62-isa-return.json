@@ -1,0 +1,100 @@
+{
+ "id": "62-isa-return",
+ "lines": [
+  "Isa, alayhis salaam, is coming back. Here's what he'll do.",
+  "Allah says: Rather, Allah raised him up to Himself.",
+  "The Prophet Muhammad, peace be upon him, said: the son of Maryam will come down among you as a just ruler.",
+  "And one prostration to Allah will be better than the whole world.",
+  "Watch the full movie of Prophet Isa, alayhis salaam, link below."
+ ],
+ "beats": [
+  {
+   "text": "Isa (AS) is coming back. Here's what he'll do.",
+   "ur": "عیسیٰؑ واپس آ رہے ہیں۔ دیکھیں وہ کیا کریں گے",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "q": "4:158",
+   "ar_words": [
+    1,
+    4
+   ],
+   "en": "Rather, Allah raised him to Himself",
+   "ur_a": [
+    "بلکہ اللہ نے",
+    "اٹھا لیا"
+   ],
+   "ref": "An-Nisa 4:158",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "“The son of Maryam will come down among you as a just ruler.”",
+   "ur": "ابن مریم تم میں عادل حاکم بن کر اتریں گے",
+   "ref": "Sahih al-Bukhari 3448 (meaning)",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "One prostration > the whole world.",
+   "ur": "ایک سجدہ پوری دنیا سے بہتر",
+   "size": 100,
+   "ref": "Sahih al-Bukhari 3448",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "He is coming back.",
+   "ur": "وہ واپس آئیں گے",
+   "follow": "Full movie: Prophet Isa (AS) ↓",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "A great ancient walled city seen from far away in bright morning light, white domes, clear blue sky, no people.",
+   "s2": "A vast starry night sky with a single bright shaft of light reaching up into it, nothing inside the light.",
+   "s3": "Gold coins spilling from a tipped clay jar onto a sunlit stone floor, untouched.",
+   "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky over the walled city.",
+   "s5": "An empty prayer rug on a sunlit stone floor facing an open arched window with a bright sky."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 1,
+ "hum": 2,
+ "v2": true
+}

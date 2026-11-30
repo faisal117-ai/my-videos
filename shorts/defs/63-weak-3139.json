@@ -1,0 +1,98 @@
+{
+ "id": "63-weak-3139",
+ "lines": [
+  "Feeling weak and sad today? Allah says don't.",
+  "After the painful day of Uhud, when the believers were hurt and grieving, Allah sent this:",
+  "So do not weaken and do not grieve, and you will be superior if you are true believers.",
+  "Do not weaken. Do not grieve.",
+  "Hold on to your faith. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Feeling weak and sad today? Allah says don't.",
+   "ur": "آج کمزور اور اداس ہیں؟ اللہ فرماتا ہے: نہیں",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "hook": true,
+   "reveal": false
+  },
+  {
+   "text": "After Uhud: hurt and grieving.",
+   "ur": "اُحد کے بعد: زخمی اور غمگین",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "q": "3:139",
+   "ar_words": [
+    1,
+    9
+   ],
+   "en": "So do not weaken and do not grieve, and you will be superior if you are [true] believers",
+   "ur_a": [
+    "دل شکستہ",
+    "اگر تم مومن ہو"
+   ],
+   "ref": "Ali 'Imran 3:139",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Do not weaken. Do not grieve.",
+   "ur": "کمزور نہ پڑو، غم نہ کرو",
+   "size": 110,
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   }
+  },
+  {
+   "text": "Hold on to your faith.",
+   "ur": "اپنے ایمان کو تھامے رکھیں",
+   "follow": "Send this to someone who needs it",
+   "mood": {
+    "warm": 0.12,
+    "cool": 0
+   },
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "scenes": {
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "Mount Uhud, a large reddish rocky mountain near Madinah, in bright clear daylight under a blue sky, empty desert plain in front.",
+   "s2": "The same mountain at dusk under heavy grey clouds, dust in the air, a sad quiet mood.",
+   "s3": "Palm trees of Madinah swaying in a soft breeze in bright daylight.",
+   "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky behind the mountain.",
+   "s5": "A bright green palm grove with a small stream in morning sunlight."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.5,
+  "3": 0.5,
+  "4": 0.4
+ },
+ "turn": 2,
+ "hum": 2,
+ "v2": true
+}
