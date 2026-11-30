@@ -471,3 +471,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user installed skill 'youtube' (agricidaniel/claude-youtube) into .claude/skills/youtube; reviewed (docs + yt-dlp/YouTube-API scripts, no API key set); added to CLAUDE.md skills table.
 - 1 Dec: YouTube Data API v3 key added by user as a network secret (www.googleapis.com, /youtube/v3/, header x-goog-api-key). Tested: Haq Stories 213 subs, 56,981 views, 100 videos. Use curl with any dummy x-goog-api-key (proxy injects the real one); for the youtube skill's scripts set YOUTUBE_API_KEY=dummy.
 - 1 Dec: channel audit with youtube skill + Data API: reports/Channel audit 1 Dec 2026.md (overall C-; films 56–94 organic views = main bottleneck; fix = search-first film titles + playlists + clip Shorts; YPP 'templated content' risk noted).
+- 1 Dec: film retitles (search-first) written: reports/Film retitles 1 Dec 2026.md; user applies in Studio (published videos).
