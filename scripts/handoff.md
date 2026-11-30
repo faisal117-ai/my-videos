@@ -466,3 +466,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: Badr UR rendered 10:59, 66 MB, bed 12 dB under voice, -14.4 LUFS; frames checked. Sent for approval.
 - 30 Nov: Badr UR APPROVED ('publish as it is but look it next time'): Metricool id 448010422 (uuid 392984453345922988) Sun 13 Dec 19:00 PKT. End card fix for next time: build_long end card takes "sub"; Badr EN/UR specs now set it (CLAUDE.md rule 24). Reminder 6 Dec 19:20 adds the Isa UR link to the Badr UR post.
 - 30 Nov: 8–13 Dec Shorts 64–75 built (Callum; hooks hookscore 36–54; titles title.py 94–100; face first frames on 65/70/72/74/75 via new gen_scenes face_keys; pictures checked: fixed people in 67/68/71/73 and a cross on the grave in 72). Descriptions: shorts/desc/week-8-13dec.json. Rendering; then send for approval.
+- 30 Nov: Shorts 64–75 rendered (30.8–39 s), frames checked; sent for approval. Plan: shorts/week-8-13dec.md.
