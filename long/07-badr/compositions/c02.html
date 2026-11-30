@@ -1,0 +1,108 @@
+<template>
+  <style>
+    #c02 { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    .c02-st { position: absolute; border-radius: 50%; background: #eef4ff; box-shadow: 0 0 6px rgba(220,235,255,0.9); }
+    .c02-mote { position: absolute; border-radius: 50%; }
+    .c02-full { position: absolute; inset: 0; }
+    .c02-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+    .c02-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    .c02-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 300px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.75), rgba(0,0,0,0)); }
+    .c02-cap { position: absolute; left: 210px; right: 210px; bottom: 64px; text-align: center;
+      font-family: "Cormorant Garamond"; font-weight: 600; font-size: 54px; line-height: 1.12; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c02-cardwrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 80%); }
+    .c02-card { max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+    .c02-ar { font-family: "Amiri Quran"; font-size: 70px; line-height: 1.8; color: #fff6e6; text-shadow: 0 0 30px rgba(215,236,255,0.4); }
+    .c02-en { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 50px; line-height: 1.18; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c02-ctext { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 76px; line-height: 1.1; color: #f5ead6;
+      text-shadow: 0 3px 22px rgba(0,0,0,0.9); }
+    .c02-hi { color: var(--accent); }
+    .c02-ref { font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 10px 24px; background: rgba(0,0,0,0.4); }
+    .c02-title { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 118px; line-height: 1.02; color: #f5ead6;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.8); }
+    .c02-tsub { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: var(--accent); }
+    .c02-mark { font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 0.32em; color: #f5ead6; }
+    .c02-mark span { color: var(--accent); }
+    .c02-endt { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: #f5ead6; }
+    .c02-btn { font-family: Inter, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; color: #120b08;
+      background: var(--accent); border-radius: 999px; padding: 18px 48px; }
+    .c02-label { position: absolute; left: 90px; top: 70px; }
+    .c02-label b { display: block; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.3em; color: var(--accent); }
+    .c02-label i { display: block; font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-size: 60px; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c02-brand { position: absolute; right: 80px; top: 70px; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px;
+      letter-spacing: 0.32em; color: rgba(245,234,214,0.7); }
+    .c02-brand span { color: var(--accent); }
+    .c02-fade { position: absolute; inset: 0; background: #000; }
+
+    .c02-ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
+    .c02-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  </style>
+  <div id="c02" data-composition-id="c02" data-width="1920" data-height="1080">
+    <div id="c02-scene" class="clip" data-start="0" data-duration="51.83" style="position:absolute;inset:0" data-layout-allow-overflow>
+      <div id="c02-cam" class="c02-cam"><div id="c02-ph0" class="c02-ph"><img src="assets/gen/c0.jpg" alt=""></div><div id="c02-ph1" class="c02-ph"><img src="assets/gen/c1.jpg" alt=""></div><div id="c02-ph2" class="c02-ph"><img src="assets/gen/c2.jpg" alt=""></div><div id="c02-ph3" class="c02-ph"><img src="assets/gen/c3.jpg" alt=""></div><div id="c02-ph4" class="c02-ph"><img src="assets/gen/c4.jpg" alt=""></div><div id="c02-ph5" class="c02-ph"><img src="assets/gen/c5.jpg" alt=""></div><div id="c02-ph6" class="c02-ph"><img src="assets/gen/c6.jpg" alt=""></div><div id="c02-ph7" class="c02-ph"><img src="assets/gen/c7.jpg" alt=""></div><div id="c02-ph8" class="c02-ph"><img src="assets/gen/c8.jpg" alt=""></div><div id="c02-ph9" class="c02-ph"><img src="assets/gen/c9.jpg" alt=""></div>
+      </div>
+    </div>
+    <div id="c02-scr" class="c02-scrim clip" data-start="0" data-duration="51.83"></div>
+    <div id="c02-lab" class="c02-label clip" data-start="0.3" data-duration="4.6"><b>CHAPTER 2</b><i>The Choice</i></div>
+    <div id="c02-cp0" class="c02-cap clip" data-start="0.22" data-duration="5.56">The Prophet, peace be upon him, asked his Companions for their advice.</div>
+    <div id="c02-cp1" class="c02-cap clip" data-start="5.78" data-duration="5.21">Al-Miqdad, Razi Allah hu Anhu, stood and said:</div>
+    <div id="c02-cp2" class="c02-cap clip" data-start="10.99" data-duration="4.84">We will not say as the people of Musa, alayhis salaam, said:</div>
+    <div id="c02-cp3" class="c02-cap clip" data-start="15.84" data-duration="2.32">go, you and your Lord, and fight.</div>
+    <div id="c02-cp4" class="c02-cap clip" data-start="27.95" data-duration="5.06">Then Sa&#x27;d ibn Ubadah, Razi Allah hu Anhu, said:</div>
+    <div id="c02-cp5" class="c02-cap clip" data-start="33.01" data-duration="5.25">If you ordered us to plunge our horses into the sea, we would do it.</div>
+    <div id="c02-cp6" class="c02-cap clip" data-start="38.25" data-duration="3.47">So they marched on… to the wells of Badr.</div>
+    <div id="c02-cp7" class="c02-cap clip" data-start="41.73" data-duration="2.01">A little over three hundred…</div>
+    <div id="c02-cp8" class="c02-cap clip" data-start="43.73" data-duration="4.28">as many as the men of Talut who crossed the river. And that night…</div>
+    <div id="c02-cp9" class="c02-cap clip" data-start="48.02" data-duration="3.21">he would show them something no one could have known.</div>
+    <div id="c02-k0w" class="c02-cardwrap clip" data-start="18.20" data-duration="6.03"><div id="c02-k0" class="c02-card"><div class="c02-ctext">“We will fight on your <span class="c02-hi">right</span> and on your <span class="c02-hi">left</span>, in front of you and behind you.”</div><div class="c02-ref">Sahih al-Bukhari 3952 (meaning)</div></div></div>
+    <div id="c02-fadeIn" class="c02-fade clip" data-start="0" data-duration="0.55" style="opacity:1"></div>
+    <div id="c02-fadeOut" class="c02-fade clip" data-start="51.33" data-duration="0.50" style="opacity:0"></div>
+    <div id="c02-br" class="c02-brand clip" data-start="0" data-duration="51.83">HAQ <span>·</span> STORIES</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#c02-ph0", {opacity: 1}, 0);
+    tl.fromTo("#c02-ph0", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.26, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#c02-ph0", {opacity: 0, duration: 0.3}, 6.31);
+    tl.fromTo("#c02-ph1", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 5.26);
+    tl.fromTo("#c02-ph1", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.21, ease: "none", immediateRender: false}, 5.26);
+    tl.to("#c02-ph1", {opacity: 0, duration: 0.3}, 11.52);
+    tl.fromTo("#c02-ph2", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 10.47);
+    tl.fromTo("#c02-ph2", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 8.28, ease: "none", immediateRender: false}, 10.47);
+    tl.to("#c02-ph2", {opacity: 0, duration: 0.3}, 18.80);
+    tl.fromTo("#c02-ph3", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 17.75);
+    tl.fromTo("#c02-ph3", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 5.99, ease: "none", immediateRender: false}, 17.75);
+    tl.to("#c02-ph3", {opacity: 0, duration: 0.3}, 23.80);
+    tl.fromTo("#c02-ph4", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 22.75);
+    tl.fromTo("#c02-ph4", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 5.68, ease: "none", immediateRender: false}, 22.75);
+    tl.to("#c02-ph4", {opacity: 0, duration: 0.3}, 28.47);
+    tl.fromTo("#c02-ph5", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 27.42);
+    tl.fromTo("#c02-ph5", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.06, ease: "none", immediateRender: false}, 27.42);
+    tl.to("#c02-ph5", {opacity: 0, duration: 0.3}, 33.54);
+    tl.fromTo("#c02-ph6", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 32.49);
+    tl.fromTo("#c02-ph6", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.25, ease: "none", immediateRender: false}, 32.49);
+    tl.to("#c02-ph6", {opacity: 0, duration: 0.3}, 38.78);
+    tl.fromTo("#c02-ph7", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 37.73);
+    tl.fromTo("#c02-ph7", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 4.47, ease: "none", immediateRender: false}, 37.73);
+    tl.to("#c02-ph7", {opacity: 0, duration: 0.3}, 42.26);
+    tl.fromTo("#c02-ph8", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 41.21);
+    tl.fromTo("#c02-ph8", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.47, ease: "none", immediateRender: false}, 41.21);
+    tl.to("#c02-ph8", {opacity: 0, duration: 0.3}, 47.72);
+    tl.fromTo("#c02-ph9", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 46.67);
+    tl.fromTo("#c02-ph9", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 5.16, ease: "none", immediateRender: false}, 46.67);
+    tl.fromTo("#c02-k0w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 18.20);
+    tl.fromTo("#c02-k0", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 18.20);
+    tl.fromTo("#c02-lab", {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.60, ease: "power2.out", immediateRender: false}, 0.30);
+    tl.fromTo("#c02-lab", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 4.40);
+    tl.fromTo("#c02-scene", {scale: 1.0, x: 0}, {scale: 1.06, x: 30, duration: 51.83, ease: "none", immediateRender: false}, 0.00);
+    tl.fromTo("#c02-fadeIn", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 0.00);
+    tl.fromTo("#c02-fadeOut", {opacity: 0}, {opacity: 1, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 51.33);
+    window.__timelines["c02"] = tl;
+  </script>
+</template>

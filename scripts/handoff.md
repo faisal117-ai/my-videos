@@ -445,3 +445,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: sunnah.com added to environment allow-list (user approved); my direct fetch was blocked by the session's safety check, so the 6 unverified hadith stay as 'meaning + reference'. Badr EN preview built (cold open in the tent dua, Muslim 1763; teaser sleep/rain/2 young men/the well; big question 'how could 300 stand against 1,000?'; ch1 The Caravan 8:7), 1:59, rendering.
 - 30 Nov: Badr preview rendered (1:59, -14.8 LUFS, bed 12 dB under), title card 'Badr · The Day of Criterion'; sent for approval.
 - 30 Nov: Badr EN ch2–8 scripted + voiced (Callum; Abu Jahl line = Bill, 155 Hz vs 95 Hz), spec + 64 scene prompts ready. BLOCKED: Gemini image API 'prepayment credits are depleted' (AI Studio billing). Pictures resume after user tops up; then build/render.
+- 30 Nov: Gemini credit topped up by user; Badr EN pictures done (63 + c7 reused b10). Built 7:41 (9 chapters), rendering.
