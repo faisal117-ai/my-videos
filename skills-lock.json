@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "youtube": {
+      "source": "agricidaniel/claude-youtube",
+      "commit": "84c3fa6805200632fadb4fe2795ef265511271c7",
+      "sourceType": "github",
+      "skillPath": "skills/claude-youtube/SKILL.md",
+      "computedHash": "93ac6b70ea3221e365f4206ee8581b83f8a902f398a0ea3bb141b34625639ffb"
+    }
+  }
+}

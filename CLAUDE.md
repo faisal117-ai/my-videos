@@ -79,6 +79,7 @@ For each video, run the skills below at their step and tell the user which ones 
 | Film chapters | `anthropic-skills:yt-chapters` |
 | After publishing | `anthropic-skills:yt-comment`, `anthropic-skills:yt-retention` (each chart the user sends), `anthropic-skills:yt-audit` (monthly) |
 | Reports | `dataviz`, `anthropic-skills:docs` |
+| Second opinion on audits, strategy, Shorts, metadata, competitors | `youtube` (agricidaniel/claude-youtube, installed 1 Dec in .claude/skills/youtube; our channel rules win where it differs) |
 Skills that have nothing to do with videos (keyboard shortcuts, config, code review…) are used only if a task needs them.
 
 ## Rules that never bend (details in checklist.md)
