@@ -456,3 +456,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: user OK'd small voice test: 2 of the 8–13 Dec Shorts in Adam Dark (People of the Sabbath 10:00, A Market in Jannah 16:00), others Callum; judge at 18 Dec Friday review.
 - 30 Nov: voice test moved to THIS week, evening slots (user): 50-near-comfort (Tue 1 16:00) and 53-not-left (Wed 2 16:00) re-voiced in Adam Dark, rendering; swap into posts after user approval. 52-king/57-hope reverted to Callum.
 - 30 Nov 17:35: Adam Dark test Shorts approved and swapped: 2:186 post 447662587 (Tue 1 16:00), 93:3 post 447662723 (Wed 2 16:00).
+- 30 Nov: Badr EN v2 (story rewrite, Adam Dark) rendered: 8:23, 67 MB, -14.5 LUFS, bed 12 dB under; frames checked; sent for approval.
