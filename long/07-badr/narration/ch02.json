@@ -1,0 +1,27 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "abujahl": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.6
+   }
+  }
+ },
+ "lines": [
+  "The Prophet, peace be upon him, asked his Companions for their advice.",
+  "Al-Miqdad, Razi Allah hu Anhu, stood and said:",
+  "We will not say as the people of Musa, alayhis salaam, said: go, you and your Lord, and fight.",
+  "We will fight on your right and on your left, in front of you and behind you.",
+  "And the face of the Prophet, peace be upon him, shone with joy.",
+  "Then Sa'd ibn Ubadah, Razi Allah hu Anhu, said:",
+  "If you ordered us to plunge our horses into the sea, we would do it.",
+  "So they marched on… to the wells of Badr.",
+  "A little over three hundred… as many as the men of Talut who crossed the river.",
+  "And that night… he would show them something no one could have known."
+ ]
+}

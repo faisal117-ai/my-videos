@@ -1,0 +1,27 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO"
+ },
+ "voices": {
+  "abujahl": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "settings": {
+    "stability": 0.4,
+    "style": 0.6
+   }
+  }
+ },
+ "lines": [
+  "The night before the battle, the Prophet, peace be upon him, walked the ground of Badr.",
+  "He pointed to places on the sand and said: here this man will fall… and here that one.",
+  "Allah says: when He covered you with sleep, as security from Him…",
+  "…and sent down rain from the sky upon you, to purify you…",
+  "…and to strengthen your hearts, and make your feet firm.",
+  "In a dream, Allah showed His Prophet the enemy as few.",
+  "And when the armies met, each side saw the other as few.",
+  "So that Allah might bring about a matter already decreed.",
+  "Morning came. The two armies stood face to face.",
+  "And then… three men stepped out from the army of Quraysh."
+ ]
+}

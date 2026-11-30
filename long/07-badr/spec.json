@@ -105,6 +105,335 @@
    ],
    "shakes": [],
    "glows": []
+  },
+  {
+   "title": "The Choice",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "“We will fight on your *right* and on your *left*, in front of you and behind you.”",
+     "ref": "Sahih al-Bukhari 3952 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg",
+    "assets/gen/c9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Night",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "8:11",
+     "w": [
+      1,
+      5
+     ],
+     "en": "when He overwhelmed you with drowsiness [giving] security from Him"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/d3.jpg",
+    "assets/gen/d4.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d7.jpg",
+    "assets/gen/d8.jpg",
+    "assets/gen/d9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Duel",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "22:19",
+     "w": [
+      1,
+      5
+     ],
+     "en": "These are two adversaries who have disputed over their Lord"
+    },
+    {
+     "line": 5,
+     "q": "54:45",
+     "w": [
+      1,
+      4
+     ],
+     "en": "[Their] assembly will be defeated, and they will turn their backs [in retreat]"
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg",
+    "assets/gen/e6.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "shakes": [
+    {
+     "line": 3,
+     "at": 0.2,
+     "amp": 8,
+     "dur": 1
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "The Battle",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "8:9",
+     "w": [
+      1,
+      11
+     ],
+     "en": "when you asked help of your Lord, and He answered you, \"Indeed, I will reinforce you with a thousand from the angels, following one another.\""
+    },
+    {
+     "line": 6,
+     "q": "8:17",
+     "w": [
+      6,
+      12
+     ],
+     "en": "And you threw not, [O Muhammad], when you threw, but it was Allah who threw"
+    }
+   ],
+   "photos": [
+    "assets/gen/f0.jpg",
+    "assets/gen/f1.jpg",
+    "assets/gen/f2.jpg",
+    "assets/gen/f3.jpg",
+    "assets/gen/f4.jpg",
+    "assets/gen/f5.jpg",
+    "assets/gen/f6.jpg",
+    "assets/gen/f7.jpg",
+    "assets/gen/f8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [
+    {
+     "line": 7,
+     "at": 0.1,
+     "amp": 10,
+     "dur": 1.2
+    }
+   ],
+   "glows": [
+    {
+     "line": 1,
+     "at": 0.2,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
+  },
+  {
+   "title": "Abu Jahl",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 6,
+     "text": "“Both of you *killed him*.”",
+     "ref": "Sahih al-Bukhari 3141 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/g0.jpg",
+    "assets/gen/g1.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g3.jpg",
+    "assets/gen/g4.jpg",
+    "assets/gen/g5.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g7.jpg",
+    "assets/gen/g8.jpg",
+    "assets/gen/g9.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "shakes": [
+    {
+     "line": 4,
+     "at": 0.2,
+     "amp": 8,
+     "dur": 1
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "The Well",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "text": "“Have you found what your Lord promised you to be *true*?”",
+     "ref": "Sahih al-Bukhari 3976 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/h0.jpg",
+    "assets/gen/h1.jpg",
+    "assets/gen/h2.jpg",
+    "assets/gen/h3.jpg",
+    "assets/gen/h4.jpg",
+    "assets/gen/h5.jpg",
+    "assets/gen/h6.jpg",
+    "assets/gen/h7.jpg",
+    "assets/gen/h8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Answer",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:123",
+     "w": [
+      1,
+      6
+     ],
+     "en": "And already had Allah given you victory at [the battle of] Badr while you were few in number"
+    },
+    {
+     "line": 2,
+     "q": "8:10",
+     "w": [
+      9,
+      14
+     ],
+     "en": "And victory is not but from Allah"
+    },
+    {
+     "line": 8,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/i0.jpg",
+    "assets/gen/i1.jpg",
+    "assets/gen/i2.jpg",
+    "assets/gen/i3.jpg",
+    "assets/gen/i4.jpg",
+    "assets/gen/i5.jpg",
+    "assets/gen/i6.jpg",
+    "assets/gen/i7.jpg",
+    "assets/gen/i8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 2,
+     "at": 0.2,
+     "dur": 3,
+     "peak": 0.5
+    }
+   ]
   }
  ],
  "sound": [
@@ -118,6 +447,48 @@
    "ch": 1,
    "gain": -16,
    "prompt": "desert morning, wind, distant camel bells, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -16,
+   "prompt": "desert evening, soft wind, distant camels, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -16,
+   "prompt": "night desert, soft rain beginning, then rain on sand, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "tense silence of two armies, wind, distant murmur, then a rising rumble, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "distant battle din far away, wind and dust, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -16,
+   "prompt": "wind and distant shouting far away, dust, no music",
+   "until_end": true
+  },
+  {
+   "ch": 7,
+   "gain": -16,
+   "prompt": "night wind over an empty valley, very quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 8,
+   "gain": -16,
+   "prompt": "soft dawn breeze over the desert, calm, no music",
    "until_end": true
   }
  ]
