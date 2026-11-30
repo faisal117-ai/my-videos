@@ -459,3 +459,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: Badr EN v2 (story rewrite, Adam Dark) rendered: 8:23, 67 MB, -14.5 LUFS, bed 12 dB under; frames checked; sent for approval.
 - 30 Nov: user: 'from where feared to death?' (8:5–6) and 'still not articulated with build-up, give me script first'. Wrote script-v3.md (flowing story, fewer fragments/ellipses, scene transitions); awaiting approval before voicing.
 - 30 Nov: user said 8:6 line is about those left behind; tafsir (Ibn Kathir/Tabari) says those who went, but line removed anyway as sensitive/unneeded; replaced with 'They were few, they were tired, and they were far from home.'
+- 30 Nov: Badr script v4 for retention (hook 'Three hundred men. One thousand enemies. And one prayer that decided everything.' hookscore 44; 4 open loops paid off; re-hooks; places-of-falling payoff at the well). Sent for approval.
