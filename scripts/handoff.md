@@ -453,3 +453,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: Callum vs competitor (2 Gemini runs, consistent): best Callum = H (v2 steady, stab 0.45 style 0.35) closeness 5-6, fit 6; Adam Dark G beats every Callum (closeness 7, fit 7) both runs.
 - 30 Nov: Shorts voice test (12:87 script) tests/shorts-voice/: Gemini 2 runs: B Adam Dark v2 42.5/41 of 50 > A Callum v2 39.5/32 > C Callum v3 27/25. Adam Dark also faster (26.1 s vs 27.9 s). Awaiting user decision (rule 22 currently: Shorts = Callum).
 - 30 Nov: user: 'Keep Callum' for Shorts (no Adam test). Rule 22 unchanged.
+- 30 Nov: user OK'd small voice test: 2 of the 8–13 Dec Shorts in Adam Dark (People of the Sabbath 10:00, A Market in Jannah 16:00), others Callum; judge at 18 Dec Friday review.
