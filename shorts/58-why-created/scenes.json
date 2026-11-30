@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A bright city street at noon seen from above, rows of shops and glowing billboards, no people, sharp clear daylight.",
+  "s2": "A pile of gold coins and a shiny wristwatch on a dark table, cold and empty mood.",
+  "s3": "A vast starry night sky over desert dunes, the Milky Way bright, silent.",
+  "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky behind a simple mosque dome on a hill.",
+  "s5": "A bright morning room with sunlight falling on a folded prayer rug and an open window with green trees."
+ },
+ "aspect": "9:16"
+}

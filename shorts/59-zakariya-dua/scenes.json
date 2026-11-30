@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A quiet stone prayer niche (mihrab) in an ancient temple lit by bright morning sunlight through a high window, empty.",
+  "s2": "The same prayer niche at night, one small oil lamp glowing, deep shadows, silence.",
+  "s3": "An old wooden walking staff leaning against a sunlit stone wall, a few grey olive leaves on the floor.",
+  "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky over the temple roofs and olive hills.",
+  "s5": "A young green olive sapling growing beside an old olive tree in bright daylight, blue sky."
+ },
+ "aspect": "9:16"
+}

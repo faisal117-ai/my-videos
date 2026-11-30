@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A heavy cloth sack resting on a sunlit stone path that climbs up a green hill in clear daylight, no people.",
+  "s2": "A steep rocky mountain path under dark storm clouds, rain, a heavy sack left on a rock.",
+  "s3": "A narrow mountain path opening onto a wide bright valley, sunlight breaking through.",
+  "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky seen from a mountain top, clouds below.",
+  "s5": "A green meadow in bright morning light with a small stream and wildflowers."
+ },
+ "aspect": "9:16"
+}

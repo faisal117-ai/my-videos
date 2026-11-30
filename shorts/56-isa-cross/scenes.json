@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A lone rocky hill under a bright blue sky with white clouds in clear daylight, dry grass, wind; the hill is completely empty, nothing on it.",
+  "s2": "A crowd's many torches seen far away at dusk in front of an ancient stone town, tiny flames only, no figures visible.",
+  "s3": "Clear morning light breaking through clouds over the empty hill, sunbeams.",
+  "s4": "A clean straight shaft of soft white light rising from a dark hilltop into a deep blue sky full of stars, smooth and simple, nothing inside the light, no shapes.",
+  "s5": "A bright open sky with soft white clouds and sun rays reaching upward over olive hills."
+ },
+ "aspect": "9:16"
+}

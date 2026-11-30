@@ -1,0 +1,17 @@
+{
+ "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. ABSOLUTELY NO PEOPLE, no baby, no woman, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "A small grey clay bird figure on a rough wooden table in bright daylight, a real white dove taking off beside it toward an open window, no people, no hands.",
+  "s2": "A lump of wet grey clay on a wooden table in a dim stone workshop, soft shadows.",
+  "s3": "A white dove flying out of a stone window into a bright blue sky, feathers spread.",
+  "s4": "A brilliant sunrise: a gold sun rising into a deep blue sky, a flock of white birds flying across it.",
+  "s5": "Bright olive hills under a clear blue sky with white doves flying over a small stone town."
+ },
+ "aspect": "9:16"
+}
