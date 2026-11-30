@@ -446,3 +446,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov: Badr preview rendered (1:59, -14.8 LUFS, bed 12 dB under), title card 'Badr · The Day of Criterion'; sent for approval.
 - 30 Nov: Badr EN ch2–8 scripted + voiced (Callum; Abu Jahl line = Bill, 155 Hz vs 95 Hz), spec + 64 scene prompts ready. BLOCKED: Gemini image API 'prepayment credits are depleted' (AI Studio billing). Pictures resume after user tops up; then build/render.
 - 30 Nov: Gemini credit topped up by user; Badr EN pictures done (63 + c7 reused b10). Built 7:41 (9 chapters), rendering.
+- 30 Nov: Badr EN film rendered long/07-badr/07-badr.mp4 (7:41, 63 MB, -14.9 LUFS, bed 12 dB under); frames checked; sent for approval. Schedule Sat 12 Dec 19:00 after approval.
