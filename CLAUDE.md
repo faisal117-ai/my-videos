@@ -40,6 +40,12 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    climax, questions at the start, then a sequential build-up chapter by chapter; second voices only for non-holy speakers.
 19. Second voices must clearly CONTRAST (user, 30 Nov: Dinar movie voices sounded the same): different age/register, measure each
    line's pitch vs the narrator before rendering, and send a dialogue sample first.
+20. LEARN FROM BIG CHANNELS, TAKE ONLY THE GOOD (user, 30 Nov, after the @miracleofislamm comparison): copy packaging and format,
+   never their fiction or clickbait. Adopted: (a) story Shorts titled with the famous story name, 1–4 words ("Ashab al-Kahf",
+   "The 3 Men in the Cave"); (b) the unseen (Jannah, grave, signs of the Last Day, Iblees) from sahih sources only; (c) close-up
+   emotional FACES of ordinary non-holy people on the first frame (never a prophet, Companion, righteous man/woman, angel);
+   (d) tests: one-word centre captions, longer story descriptions with search keywords + 10–15 hashtags, a long video at 20:00 PKT.
+   Never: invented 'true' modern stories, fake news-style titles, unsourced details.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.

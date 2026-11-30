@@ -433,3 +433,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Nov 11:00: Dinar movie LIVE https://youtu.be/fwaGfRxg-AQ
 - 30 Nov 11:19: user set fwaGfRxg-AQ (old voices) to Private; amended Dinar movie (Adam/Bill/Mark, chapters 0:40/1:09/2:03/2:49) scheduled post 447237227 (uuid 1062240679069175028) for 11:25 today.
 - 30 Nov: compared with @miracleofislamm (218k subs; Shorts median 26k views vs ours 344; long median 4.1k vs 64). Differences: close-up human faces + emotion, story Shorts (Iblees, Ashab al-Kahf, Musa's neighbour), centre karaoke captions, sensational/unsourced long videos. Proposed test: non-holy characters with faces + more sahih story Shorts (awaiting user).
+- 30 Nov: user: 'we should only get good things' → CLAUDE.md rule 20 (adopt competitor's packaging/format, never fiction). Next: plan 8–14 Dec Shorts around famous sahih stories, the unseen, faces of non-holy people.
