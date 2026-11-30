@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.6,
    "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 0.9
   }
  },
  "voices": {
@@ -20,14 +21,19 @@
   }
  },
  "lines": [
-  "So how did three hundred stand against a thousand?",
-  "Allah answers: And Allah had already given you victory at Badr… while you were few.",
+  "So, was Badr won by swords? Allah answers in His own words:",
+  "And Allah had already given you victory at Badr, while you were few.",
   "And victory is not but from Allah. Indeed, Allah is Exalted in Might, and Wise.",
-  "Not their numbers. Not their weapons. A promise from Allah… and a dua, in a small tent.",
-  "Jibril, alayhis salaam, asked the Prophet, peace be upon him: how do you count the people of Badr among you?",
-  "He said: among the best of the Muslims. And Jibril said: so it is with the angels who were at Badr.",
-  "When you feel few… and the odds feel like a thousand against three hundred…",
-  "Make your dua. And trust His promise.",
-  "Watch the full stories of the prophets… on this channel."
+  "Later, Jibril, alayhis salaam, asked the Prophet, peace be upon him: How do you regard the people of Badr among you?",
+  "He said: Among the best of the Muslims.",
+  "Jibril said: And so are the angels who took part in Badr.",
+  "And that is the lesson of Badr.",
+  "Sometimes, the numbers will be against you.",
+  "Sometimes, the world will tell you that you are too few, too weak, and too small to succeed.",
+  "But Badr reminds us that victory does not belong to numbers. It belongs to Allah.",
+  "The believers made their effort. They stood firm. They trusted their Lord.",
+  "And Allah gave them victory.",
+  "Remember Badr. Remember the promise of Allah.",
+  "This is Haq Stories. Subscribe for more stories that remind us of the power of faith."
  ]
 }

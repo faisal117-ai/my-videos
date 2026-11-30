@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.55,
    "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.92
   }
  },
  "voices": {
@@ -20,15 +21,17 @@
   }
  },
  "lines": [
-  "The night before the battle… the Prophet, peace be upon him, walked across the ground of Badr.",
-  "He stopped, and pointed at the sand. Here, this man will fall… and here, that one.",
-  "Then Allah sent them something they never expected. Allah says: when He covered you with sleep, as security from Him…",
-  "…and sent down rain from the sky upon you, to purify you…",
-  "…to strengthen your hearts, and make your feet firm.",
-  "In a dream, Allah had shown His Prophet the enemy… as few.",
-  "And when the armies met, each side saw the other… as few.",
-  "So that Allah might bring about a matter already decreed.",
-  "Morning came. Two armies, face to face. Silence.",
-  "And then… three men stepped out from the army of Quraysh."
+  "After dark, he walked across the valley with his Companions.",
+  "At one spot he stopped and said: This is where so-and-so will fall tomorrow, if Allah wills.",
+  "Then at another spot: And here, so-and-so.",
+  "Remember those places. We will come back to them.",
+  "That same night, something happened that none of them expected.",
+  "A deep, peaceful sleep came over the believers, on the night before a battle.",
+  "Allah says: When He covered you with drowsiness, giving security from Him,",
+  "and sent down rain upon you from the sky, to purify you, to strengthen your hearts, and to make your feet firm.",
+  "Allah had also shown His Prophet the enemy in a dream, as few.",
+  "And when the armies finally met, each side looked few in the other's eyes, so that Allah's decree would come to pass.",
+  "In the morning, the valley fell silent.",
+  "Then three men stepped out from the army of Quraysh, and called for a duel."
  ]
 }

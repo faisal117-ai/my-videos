@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.4,
    "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
+   "style": 0.5,
+   "use_speaker_boost": true,
+   "speed": 1.0
   }
  },
  "voices": {
@@ -20,12 +21,12 @@
   }
  },
  "lines": [
-  "Utbah. Shaybah. Al-Walid. They called out for a duel.",
-  "Three Muslims stepped forward to meet them: Hamzah, Ali and Ubaydah, Razi Allah hu Anhum.",
-  "About them, Allah revealed: These are two adversaries who disputed concerning their Lord.",
-  "Steel met steel… and the duel was over.",
+  "Their names were Utbah, Shaybah, and al-Walid.",
+  "From the Muslim ranks, three men stepped forward to meet them: Hamzah, Ali, and Ubaydah, Razi Allah hu Anhum.",
+  "Allah revealed about them: These are two adversaries who disputed concerning their Lord.",
+  "The duel ended, and the two armies began to move toward each other.",
   "Then the Prophet, peace be upon him, came out of his tent, reciting:",
-  "Their assembly will be defeated… and they will turn their backs in retreat.",
-  "But would the promise come true?"
+  "Their assembly will be defeated, and they will turn their backs in retreat.",
+  "Three hundred against a thousand, and he was already reciting the end of the battle."
  ]
 }

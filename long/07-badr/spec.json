@@ -7,32 +7,36 @@
    "scene": "photos",
    "cards": [
     {
-     "line": 6,
+     "line": 11,
      "text": "“O Allah, if this band is destroyed, You will not be *worshipped* on the earth.”",
      "ref": "Sahih Muslim 1763 (meaning)"
     },
     {
-     "line": 15,
+     "line": 19,
      "title": "Badr",
-     "sub": "The Day of Criterion · Stories of Islam"
+     "sub": "The Day of Criterion · Haq Stories"
     }
    ],
    "photos": [
+    "assets/gen/a13.jpg",
     "assets/gen/a0.jpg",
     "assets/gen/a1.jpg",
+    "assets/gen/b9.jpg",
     "assets/gen/a2.jpg",
-    "assets/gen/a13.jpg",
+    "assets/gen/b10.jpg",
     "assets/gen/a3.jpg",
-    "assets/gen/a4.jpg",
+    "assets/gen/i3.jpg",
     "assets/gen/a5.jpg",
     "assets/gen/a6.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
     "assets/gen/a7.jpg",
     "assets/gen/a8.jpg",
     "assets/gen/a9.jpg",
     "assets/gen/a10.jpg",
     "assets/gen/a11.jpg",
     "assets/gen/a12.jpg",
-    "assets/gen/d6.jpg",
+    "assets/gen/e0.jpg",
     "assets/gen/a14.jpg"
    ],
    "photo_at": [
@@ -51,12 +55,16 @@
     12,
     13,
     14,
-    15
+    15,
+    16,
+    17,
+    18,
+    19
    ],
    "shakes": [],
    "glows": [
     {
-     "line": 8,
+     "line": 10,
      "at": 0.2,
      "dur": 2.5,
      "peak": 0.5
@@ -64,7 +72,7 @@
    ]
   },
   {
-   "title": "The Caravan",
+   "title": "Not a War",
    "scene": "photos",
    "cards": [
     {
@@ -84,11 +92,11 @@
     "assets/gen/b3.jpg",
     "assets/gen/b4.jpg",
     "assets/gen/b5.jpg",
-    "assets/gen/b6.jpg",
     "assets/gen/b7.jpg",
-    "assets/gen/b8.jpg",
+    "assets/gen/b6.jpg",
     "assets/gen/b9.jpg",
-    "assets/gen/b10.jpg"
+    "assets/gen/b10.jpg",
+    "assets/gen/c9.jpg"
    ],
    "photo_at": [
     0,
@@ -107,26 +115,33 @@
    "glows": []
   },
   {
-   "title": "The Choice",
+   "title": "The Answer of the Companions",
    "scene": "photos",
    "cards": [
     {
      "line": 3,
      "text": "“We will fight on your *right* and on your *left*, in front of you and behind you.”",
      "ref": "Sahih al-Bukhari 3952 (meaning)"
+    },
+    {
+     "line": 7,
+     "text": "“If you ordered us to drive our horses into the *sea*, we would do it.”",
+     "ref": "Sahih Muslim 1779 (meaning)"
     }
    ],
    "photos": [
     "assets/gen/c0.jpg",
     "assets/gen/c1.jpg",
-    "assets/gen/c2.jpg",
     "assets/gen/c3.jpg",
     "assets/gen/c4.jpg",
+    "assets/gen/c2.jpg",
     "assets/gen/c5.jpg",
     "assets/gen/c6.jpg",
     "assets/gen/c7.jpg",
     "assets/gen/c8.jpg",
-    "assets/gen/c9.jpg"
+    "assets/gen/c9.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/d0.jpg"
    ],
    "photo_at": [
     0,
@@ -138,17 +153,19 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11
    ],
    "shakes": [],
    "glows": []
   },
   {
-   "title": "The Night",
+   "title": "The Night Before",
    "scene": "photos",
    "cards": [
     {
-     "line": 2,
+     "line": 6,
      "q": "8:11",
      "w": [
       1,
@@ -160,12 +177,14 @@
    "photos": [
     "assets/gen/d0.jpg",
     "assets/gen/d1.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/a4.jpg",
     "assets/gen/d2.jpg",
+    "assets/gen/a9.jpg",
     "assets/gen/d3.jpg",
-    "assets/gen/d4.jpg",
+    "assets/gen/a10.jpg",
     "assets/gen/d5.jpg",
     "assets/gen/d6.jpg",
-    "assets/gen/d7.jpg",
     "assets/gen/d8.jpg",
     "assets/gen/d9.jpg"
    ],
@@ -179,7 +198,9 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11
    ],
    "shakes": [],
    "glows": []
@@ -250,24 +271,34 @@
     },
     {
      "line": 6,
+     "text": "“You are among its *people*.”",
+     "ref": "Sahih Muslim 1901 (meaning)"
+    },
+    {
+     "line": 11,
      "q": "8:17",
      "w": [
-      6,
+      1,
       12
      ],
-     "en": "And you threw not, [O Muhammad], when you threw, but it was Allah who threw"
+     "en": "And you did not kill them, but it was Allah who killed them. And you threw not, [O Muhammad], when you threw, but it was Allah who threw"
     }
    ],
    "photos": [
+    "assets/gen/e3.jpg",
     "assets/gen/f0.jpg",
-    "assets/gen/f1.jpg",
     "assets/gen/f2.jpg",
-    "assets/gen/f3.jpg",
+    "assets/gen/f1.jpg",
     "assets/gen/f4.jpg",
+    "assets/gen/i2.jpg",
+    "assets/gen/f3.jpg",
     "assets/gen/f5.jpg",
+    "assets/gen/f8.jpg",
     "assets/gen/f6.jpg",
     "assets/gen/f7.jpg",
-    "assets/gen/f8.jpg"
+    "assets/gen/g0.jpg",
+    "assets/gen/g0.jpg",
+    "assets/gen/g0.jpg"
    ],
    "photo_at": [
     0,
@@ -278,12 +309,17 @@
     5,
     6,
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ],
    "shakes": [
     {
-     "line": 7,
-     "at": 0.1,
+     "line": 0,
+     "at": 0.2,
      "amp": 10,
      "dur": 1.2
     }
@@ -298,25 +334,32 @@
    ]
   },
   {
-   "title": "Abu Jahl",
+   "title": "Two Young Men",
    "scene": "photos",
    "cards": [
     {
-     "line": 6,
+     "line": 10,
      "text": "“Both of you *killed him*.”",
      "ref": "Sahih al-Bukhari 3141 (meaning)"
     }
    ],
    "photos": [
     "assets/gen/g0.jpg",
+    "assets/gen/c3.jpg",
     "assets/gen/g1.jpg",
     "assets/gen/g2.jpg",
     "assets/gen/g3.jpg",
+    "assets/gen/f8.jpg",
+    "assets/gen/g2.jpg",
     "assets/gen/g4.jpg",
     "assets/gen/g5.jpg",
+    "assets/gen/i1.jpg",
+    "assets/gen/g6.jpg",
     "assets/gen/g6.jpg",
     "assets/gen/g7.jpg",
     "assets/gen/g8.jpg",
+    "assets/gen/h0.jpg",
+    "assets/gen/g9.jpg",
     "assets/gen/g9.jpg"
    ],
    "photo_at": [
@@ -329,30 +372,31 @@
     6,
     7,
     8,
-    9
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
    ],
-   "shakes": [
-    {
-     "line": 4,
-     "at": 0.2,
-     "amp": 8,
-     "dur": 1
-    }
-   ],
+   "shakes": [],
    "glows": []
   },
   {
-   "title": "The Well",
+   "title": "Words at the Well",
    "scene": "photos",
    "cards": [
     {
-     "line": 5,
+     "line": 6,
      "text": "“Have you found what your Lord promised you to be *true*?”",
      "ref": "Sahih al-Bukhari 3976 (meaning)"
     }
    ],
    "photos": [
     "assets/gen/h0.jpg",
+    "assets/gen/f7.jpg",
     "assets/gen/h1.jpg",
     "assets/gen/h2.jpg",
     "assets/gen/h3.jpg",
@@ -371,13 +415,14 @@
     5,
     6,
     7,
-    8
+    8,
+    9
    ],
    "shakes": [],
    "glows": []
   },
   {
-   "title": "The Answer",
+   "title": "What Really Won Badr",
    "scene": "photos",
    "cards": [
     {
@@ -399,7 +444,7 @@
      "en": "And victory is not but from Allah"
     },
     {
-     "line": 8,
+     "line": 13,
      "end": true
     }
    ],
@@ -410,8 +455,13 @@
     "assets/gen/i3.jpg",
     "assets/gen/i4.jpg",
     "assets/gen/i5.jpg",
+    "assets/gen/d7.jpg",
     "assets/gen/i6.jpg",
+    "assets/gen/a2.jpg",
     "assets/gen/i7.jpg",
+    "assets/gen/h8.jpg",
+    "assets/gen/a14.jpg",
+    "assets/gen/i8.jpg",
     "assets/gen/i8.jpg"
    ],
    "photo_at": [
@@ -423,7 +473,12 @@
     5,
     6,
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ],
    "shakes": [],
    "glows": [

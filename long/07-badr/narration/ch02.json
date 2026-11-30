@@ -7,7 +7,8 @@
    "stability": 0.45,
    "similarity_boost": 0.8,
    "style": 0.35,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 1.0
   }
  },
  "voices": {
@@ -20,15 +21,17 @@
   }
  },
  "lines": [
-  "The Prophet, peace be upon him, gathered his Companions. What would they do?",
-  "Then Al-Miqdad, Razi Allah hu Anhu, stood up.",
-  "We will not say as the people of Musa, alayhis salaam, said: go, you and your Lord, and fight.",
-  "We will fight on your right, and on your left, in front of you, and behind you!",
-  "And the face of the Prophet, peace be upon him, lit up with joy.",
-  "Then Sa'd ibn Ubadah, Razi Allah hu Anhu, spoke for the Ansar.",
-  "If you ordered us to plunge our horses into the sea… we would do it.",
-  "So they marched on… toward the wells of Badr.",
-  "A little over three hundred… as many as the men of Talut who crossed the river.",
-  "And that night… he would show them something no one could have known."
+  "The Prophet, peace be upon him, gathered his Companions, and asked them what they thought.",
+  "Al-Miqdad, Razi Allah hu Anhu, stood up.",
+  "We will not say what the people of Musa, alayhis salaam, said: go, you and your Lord, and fight.",
+  "We will fight on your right and on your left, in front of you, and behind you.",
+  "Ibn Mas'ud, Razi Allah hu Anhu, was there.",
+  "He said the face of the Prophet, peace be upon him, lit up with joy.",
+  "Then Sa'd ibn Ubadah, Razi Allah hu Anhu, spoke for the Ansar:",
+  "If you ordered us to drive our horses into the sea, we would do it.",
+  "So they marched on toward the wells of Badr.",
+  "A little over three hundred men, as many as the men of Talut who crossed the river with him.",
+  "And that night, the Prophet, peace be upon him, would show them something no one could have known:",
+  "exactly where the leaders of Quraysh would fall."
  ]
 }

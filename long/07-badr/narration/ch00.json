@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.5,
    "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
   }
  },
  "voices": {
@@ -20,21 +21,25 @@
   }
  },
  "lines": [
-  "The morning of Badr.",
-  "Across the valley… a thousand men of Quraysh. They had marched out boasting, to be seen by people.",
-  "Facing them… a little over three hundred. Most of them had never expected a battle.",
-  "Some of them felt as if they were being driven to death… while they looked on.",
-  "And in a small tent… the Prophet Muhammad, peace be upon him, turned to the qiblah, and raised his hands.",
-  "O Allah… fulfil what You promised me.",
-  "O Allah! If this small band is destroyed… You will not be worshipped on the earth!",
-  "He called, and called… until his cloak slipped from his shoulders.",
-  "Abu Bakr, Razi Allah hu Anhu, lifted it back, and said softly: Enough. He will fulfil His promise to you.",
-  "And Allah did. But not the way anyone imagined.",
-  "Sleep… falling over frightened men.",
-  "Rain… in the middle of the desert.",
-  "Two young men… searching the battlefield for one name.",
-  "And a voice… speaking to the fallen, at a well.",
-  "But how? How could three hundred… stand against a thousand?",
-  "By the end of this film… you will see what Allah says truly won that day."
+  "Three hundred men. One thousand enemies. And a prayer that Allah answered.",
+  "It is the morning of Badr, in the month of Ramadan.",
+  "In a wide desert valley, two armies face each other.",
+  "On one side, about a thousand men of Quraysh.",
+  "They marched out of Makkah boasting, wanting to be seen by people.",
+  "On the other side, a little over three hundred Muslims.",
+  "They left Madinah expecting a trade caravan, not an army.",
+  "They are few, they are tired, and they are far from home.",
+  "Behind their lines stands a small tent.",
+  "Inside it, the Prophet Muhammad, peace be upon him, turns toward the qiblah, and raises his hands.",
+  "O Allah, fulfil for me what You promised me.",
+  "O Allah, if this small band of Muslims is destroyed, You will not be worshipped on the earth.",
+  "He keeps calling on his Lord, until his cloak slips from his shoulders.",
+  "Abu Bakr, Razi Allah hu Anhu, lifts it back, holds him, and says: That is enough.",
+  "Your Lord will fulfil what He promised you.",
+  "But how would Allah keep that promise, to three hundred tired men?",
+  "Before this day ends, a calm sleep will fall over frightened believers, and rain will fall on the desert.",
+  "Two young men will whisper one name in the ranks. And words will be spoken over a well.",
+  "Many people believe Badr was won by swords. The Quran says something very different.",
+  "Stay to the end, and you will hear it in Allah's own words."
  ]
 }

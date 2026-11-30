@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.5,
    "similarity_boost": 0.8,
    "style": 0.35,
-   "use_speaker_boost": true
+   "use_speaker_boost": true,
+   "speed": 0.95
   }
  },
  "voices": {
@@ -20,14 +21,15 @@
   }
  },
  "lines": [
-  "When the dust settled… seventy of Quraysh were killed, and seventy were captured.",
-  "Twenty-four of their leaders were thrown into a well of Badr.",
-  "The Prophet, peace be upon him, stood at its edge… and called them by their names.",
+  "When the dust settled, seventy men of Quraysh had been killed, and seventy had been captured.",
+  "And the places he had pointed to the night before? Each of those leaders had fallen exactly there.",
+  "Twenty-four of their leaders were thrown into one of the wells of Badr.",
+  "On the third day, the Prophet, peace be upon him, stood at the edge of that well, and called them by their names, and their fathers' names:",
   "Would it not have pleased you to have obeyed Allah and His Messenger?",
   "We have found what our Lord promised us to be true.",
   "Have you found what your Lord promised you to be true?",
-  "Umar, Razi Allah hu Anhu, said: O Messenger of Allah… you speak to bodies with no souls?",
-  "He said: You do not hear what I say better than they do.",
-  "The promise of that night… had been kept."
+  "Umar, Razi Allah hu Anhu, said: O Messenger of Allah, you are speaking to bodies that have no souls.",
+  "He answered: You do not hear what I am saying any better than they do.",
+  "The promise he had prayed for in that small tent had been kept, to the letter."
  ]
 }

@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.4,
    "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
+   "style": 0.5,
+   "use_speaker_boost": true,
+   "speed": 1.0
   }
  },
  "voices": {
@@ -20,14 +21,19 @@
   }
  },
  "lines": [
-  "The armies clashed. And the believers cried out to their Lord.",
-  "And Allah answered: Indeed, I will reinforce you with a thousand of the angels, following one another.",
-  "And Allah made it only good tidings… so your hearts would be at rest.",
-  "In the ranks stood a man named Umayr, Razi Allah hu Anhu… holding a few dates.",
-  "He heard of a garden… as wide as the heavens and the earth.",
-  "He threw the dates away. If I live long enough to eat these… that is too long a life.",
-  "Allah says: And you threw not when you threw… but it was Allah who threw.",
-  "And you did not kill them… but it was Allah who killed them.",
-  "And somewhere in the dust… two young men were searching for one man."
+  "As the armies clashed, the believers cried out to their Lord.",
+  "And Allah answered them: I will reinforce you with a thousand of the angels, following one another.",
+  "Allah says He made this only good news, to put their hearts at rest.",
+  "Because victory comes from Him alone.",
+  "Then the Prophet, peace be upon him, called out: Rise to a Paradise as wide as the heavens and the earth.",
+  "Umayr ibn al-Humam, Razi Allah hu Anhu, said he hoped to be among its people.",
+  "The Prophet, peace be upon him, told him: You are among its people.",
+  "Umayr had a few dates in his hand.",
+  "He threw them away and said: If I live long enough to eat these dates, that would be too long a life.",
+  "He went forward, and fought until he was martyred.",
+  "The believers fought with everything they had. But Allah tells them who truly gave the victory:",
+  "You did not kill them, but it was Allah who killed them.",
+  "And you did not throw when you threw, but it was Allah who threw.",
+  "And somewhere in that dust, two young men were searching for one man."
  ]
 }

@@ -4,10 +4,11 @@
   "voice_id": "IRHApOXLvnW57QJPQH2P",
   "model_id": "eleven_multilingual_v2",
   "settings": {
-   "stability": 0.45,
+   "stability": 0.4,
    "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
+   "style": 0.5,
+   "use_speaker_boost": true,
+   "speed": 1.0
   }
  },
  "voices": {
@@ -20,18 +21,25 @@
   }
  },
  "lines": [
-  "Abd al-Rahman ibn Awf, Razi Allah hu Anhu, stood in the ranks between two young men of the Ansar.",
-  "One leaned close and whispered: Uncle… do you know Abu Jahl?",
-  "I have heard he insults the Messenger of Allah. If I see him, I will not leave him.",
-  "Then the other whispered… the very same words.",
-  "He pointed him out. And they rushed at him with their swords.",
-  "They struck him down… and ran to the Prophet, peace be upon him.",
-  "Each said: I killed him. He looked at their swords… and said: both of you killed him.",
-  "At the end of the day, Ibn Mas'ud, Razi Allah hu Anhu, found him. He said:",
+  "Abd al-Rahman ibn Awf, Razi Allah hu Anhu, was standing between two young men of the Ansar.",
+  "He wished he were standing between stronger men.",
+  "Then one of them leaned close and whispered: Uncle, do you know Abu Jahl?",
+  "I have heard he insults the Messenger of Allah.",
+  "If I see him, I will not leave him until one of us dies.",
+  "A moment later, the other young man whispered the very same thing.",
+  "Abd al-Rahman, Razi Allah hu Anhu, looked across the field, and saw Abu Jahl. He pointed.",
+  "The two young men ran at him with their swords, and struck him down.",
+  "Their names were Mu'adh ibn Amr ibn al-Jamuh, and Mu'adh ibn Afra, Razi Allah hu Anhuma.",
+  "They ran to the Prophet, peace be upon him. Each one said: I killed him.",
+  "He looked at both of their swords, and said: Both of you killed him.",
+  "Abu Jahl lay on the field, near death.",
+  "At the end of the day, Ibn Mas'ud, Razi Allah hu Anhu, found him.",
+  "Even then, his pride spoke:",
   {
    "text": "Is there anyone greater than a man killed by his own people?",
    "voice": "abujahl"
   },
-  "The man who led the army… was gone."
+  "The man who led the army against the Prophet, peace be upon him, was gone.",
+  "But the most striking moment of Badr was still to come."
  ]
 }
