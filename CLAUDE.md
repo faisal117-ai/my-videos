@@ -7,7 +7,7 @@ after every change.
 Every new rule the user gives goes into THIS file the same turn (not only into scripts/*), so every session sees it.
 1. Score every Short/film with the skills' own tools (title.py, hookscore) before showing it; show the scorecard.
 2. Compare the rule version with the best version and recommend as the channel owner.
-3. Check length (Shorts 30–45 s, aim 30–35), honorifics, no holy figure in any image (Gemini prompts say NO PEOPLE for
+3. Check length (Shorts 30–45 s; NO fixed target inside that (user, 1 Dec: "No fixed time"): the script decides; data guide only: 31–36 s Shorts had the best median views, ≤30 s the worst), honorifics, no holy figure in any image (Gemini prompts say NO PEOPLE for
    any scene tied to a holy figure), Arabic voiced with eleven_v3 + speech-to-text check, plain captions (no *chip*).
 4. LIGHT FITS THE SCRIPT (user, 1 Dec: "don't keep never-dark as a rule; choose depending on the requirements of the script"):
    bright daylight, dark, night, storm or sunrise are all allowed; pick what the story needs (e.g. a storm at sea, a night
