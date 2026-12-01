@@ -506,3 +506,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user: apply vivid colour to NEW Shorts (rule 31): build_short 'vivid' grade + new_short default + gen_scenes DAY prompt asks for vivid rich colours/strong contrast. Checked: cow frame saturation 41 % → 54 %. Sample: tests/ai-video/colour-before-after.jpg.
 - 1 Dec: user OK'd re-render of all 24 scheduled Shorts (2–13 Dec) with the vivid grade only (spec vivid/motes; same voice/pictures). Old renders kept in scratchpad/previvid. Rendering in 2 batches; then before/after samples → user approval → swap all 24 in Metricool.
 - 1 Dec 17:33: 2:186 photoreal test stayed 17.4 % after 88 min (21 views): calm opening again loses. Compare with 93:3 (Adam, old style) tomorrow to separate the voice.
+- 1 Dec: user: Ease-style hook is the standard for new Shorts (CLAUDE.md rule 32).

@@ -91,6 +91,12 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    ours 30 % / 48): every NEW Short gets the vivid grade (spec "vivid": saturate 1.33, contrast 1.15, lighter shade,
    half the motes; new_short.py default) and Gemini prompts ask for vivid rich colours and strong contrast. Already-approved
    Shorts are not rebuilt for this. Def "vivid": false switches it off for a script that needs a soft look.
+32. EASE-STYLE HOOK = STANDARD for new Shorts (user, 1 Dec; best Short "Ease With Every Hardship": 2,962 views, 10.7 % likes;
+   calm-face 2:186 test only 17.4 % stayed): frame 1 = BIG bold text with a SURPRISING CLAIM that corrects a common belief or
+   states a contradiction ("Allah never said ease comes AFTER hardship…", key word highlighted), never a soft question or a
+   calm picture alone; then the common belief / struggle → the verse card → a payoff that answers the claim exactly → the
+   ending. The picture under the hook can be anything that fits (dark is fine); the claim stops the swipe. Every claim must
+   be exactly true to the Quran / sahih source — never exaggerated for effect.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
