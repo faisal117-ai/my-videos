@@ -511,3 +511,7 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user: 'amend all' → rule-32 hooks rewritten on the 14 soft-hook scheduled Shorts (53 54 56 57 58 59 60 61 62 63 68 69 70 72), re-voiced (Adam kept on 53) + vivid; other 10 keep hooks (already claims) with colour-only re-render. Renders next; then approval + swap of all 24.
 - 1 Dec: YouTube's own analysis of 2:186 (21.4 % stayed): answer given in first 3 s + whole hook readable at once. Fixed: open-loop hooks (answer withheld) on the 14 scheduled Shorts + build_short 'split_hook' (2-beat hook reveal synced to voice). Rule 32 updated. Rendering 14.
 - 1 Dec: same fix checked on the other 10: openings rewritten (answer was given up front) on 65 66 71 73 75; split_hook added to all 10 (52 55 64 67 74 keep their words). Rendering in batches c/d.
+
+## 1 Dec (late): render queue + length fix
+- 52-king rendered (vivid + split_hook, 27.6 s, same words as approved). Render failures came from parallel batches sharing one lock; now one queue + a second lane (separate cache dir /root/.cache/hyperframes-shorts2).
+- The open-loop rewrites had pushed 7 Shorts under 30 s (53 25.5, 56 26.2, 57 28.7, 61 25.6, 63 25.1, 68 29.2, 73 29.2). Added one sourced phrase each (hooks unchanged): now 53 31.5, 56 32.5, 57 32.1, 61 32.0, 63 30.9, 68 34.0, 73 31.2 s. 52 (27.6) and 58 (26.6) were already approved under 30.
