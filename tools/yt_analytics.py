@@ -1,0 +1,21 @@
+"""YouTube Analytics API (owner sign-in from yt_studio.py; API enabled by the user 2 Dec 2026).
+  python3 tools/yt_analytics.py videos <start> <end> [max]   # per-video report, sorted by views
+Studio-only metrics (stayed-to-watch, traffic sources for Shorts feed) are not in this API."""
+import json, subprocess, sys
+sys.path.insert(0, __import__('os').path.dirname(__file__))
+import yt_studio as y
+M = "views,engagedViews,likes,shares,subscribersGained,subscribersLost,averageViewDuration,averageViewPercentage"
+
+def report(params):
+    q = "&".join(f"{k}={v}" for k, v in params.items())
+    r = json.loads(subprocess.run(["curl", "-s", "https://youtubeanalytics.googleapis.com/v2/reports?" + q,
+                                   "-H", f"Authorization: Bearer {y.access()}"], capture_output=True, text=True).stdout)
+    if "error" in r:
+        sys.exit(f"Analytics error: {r['error'].get('message','')[:300]}")
+    return [h["name"] for h in r["columnHeaders"]], r.get("rows", [])
+
+if __name__ == "__main__" and sys.argv[1:2] == ["videos"]:
+    s, e = sys.argv[2], sys.argv[3]; mx = sys.argv[4] if len(sys.argv) > 4 else "50"
+    h, rows = report({"ids": "channel==MINE", "startDate": s, "endDate": e, "metrics": M, "dimensions": "video",
+                      "sort": "-views", "maxResults": mx})
+    print(json.dumps({"headers": h, "rows": rows}))
