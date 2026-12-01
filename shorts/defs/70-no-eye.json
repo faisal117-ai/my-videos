@@ -1,7 +1,7 @@
 {
  "id": "70-no-eye",
  "lines": [
-  "Lost something? No eye has seen what replaces it.",
+  "No eye has ever seen what Allah has prepared.",
   "The Prophet, peace be upon him, told us that Allah said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and no heart has imagined.",
   "And no soul knows what has been hidden for them of comfort for eyes.",
   "Whatever you are losing here, whatever hurts today, what is waiting for you is more.",
@@ -9,8 +9,8 @@
  ],
  "beats": [
   {
-   "text": "Lost something? No eye has seen what replaces it.",
-   "ur": "کچھ کھو دیا؟ جو ملے گا وہ کسی آنکھ نے نہیں دیکھا",
+   "text": "No eye has EVER seen what Allah has prepared.",
+   "ur": "اللہ نے جو تیار کیا ہے وہ کسی آنکھ نے نہیں دیکھا",
    "hook": true,
    "reveal": false
   },

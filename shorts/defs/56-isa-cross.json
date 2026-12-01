@@ -1,7 +1,7 @@
 {
  "id": "56-isa-cross",
  "lines": [
-  "Told he died on a cross? Read 4:157.",
+  "The Quran says Isa, alayhis salaam, was not crucified.",
   "Some claimed they killed the Messiah, Isa, alayhis salaam. Allah answered:",
   "They did not kill him, nor did they crucify him; but it was made to appear so to them.",
   "Rather, Allah raised him up to Himself.",
@@ -9,8 +9,8 @@
  ],
  "beats": [
   {
-   "text": "Told he died on a cross? Read 4:157.",
-   "ur": "کہا گیا وہ صلیب پر فوت ہوئے؟ 4:157 پڑھیں",
+   "text": "The Quran says Isa (AS) was NOT crucified.",
+   "ur": "قرآن کہتا ہے: عیسیٰؑ کو صلیب نہیں دی گئی",
    "mood": {
     "warm": 0.12,
     "cool": 0

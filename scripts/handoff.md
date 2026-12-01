@@ -508,3 +508,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec 17:33: 2:186 photoreal test stayed 17.4 % after 88 min (21 views): calm opening again loses. Compare with 93:3 (Adam, old style) tomorrow to separate the voice.
 - 1 Dec: user: Ease-style hook is the standard for new Shorts (CLAUDE.md rule 32).
 - 1 Dec: user: do NOT rewrite the hooks of the 24 scheduled Shorts; colour only. Rule 32 from the next new Shorts.
+- 1 Dec: user: 'amend all' → rule-32 hooks rewritten on the 14 soft-hook scheduled Shorts (53 54 56 57 58 59 60 61 62 63 68 69 70 72), re-voiced (Adam kept on 53) + vivid; other 10 keep hooks (already claims) with colour-only re-render. Renders next; then approval + swap of all 24.

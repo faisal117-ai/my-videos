@@ -1,7 +1,7 @@
 {
  "id": "59-zakariya-dua",
  "lines": [
-  "Too late for your dua? Read 19:4.",
+  "It's never too late. Allah said: It is easy for Me.",
   "Prophet Zakariya, alayhis salaam, was old, and his wife could not have children. He called his Lord in secret:",
   "My bones have weakened, my head is white, and never have I been unhappy in my dua to You, my Lord.",
   "Allah answered: a son named Yahya, alayhis salaam.",
@@ -9,8 +9,8 @@
  ],
  "beats": [
   {
-   "text": "Too late for your dua? Read 19:4.",
-   "ur": "دعا کے لیے دیر ہو گئی؟ 19:4 پڑھیں",
+   "text": "Never too late. Allah said: “It is easy for Me.”",
+   "ur": "کبھی دیر نہیں ہوتی۔ اللہ نے فرمایا: یہ میرے لیے آسان ہے",
    "mood": {
     "warm": 0.12,
     "cool": 0

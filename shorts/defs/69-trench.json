@@ -1,7 +1,7 @@
 {
  "id": "69-trench",
  "lines": [
-  "Would you keep your faith over a pit of fire?",
+  "They were thrown in fire for one reason: their faith.",
   "They dug a trench, filled it with fire, and sat by it, watching what they did to the believers.",
   "And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy.",
   "The believers did not turn back. And Allah says: that is the great attainment.",
@@ -9,8 +9,8 @@
  ],
  "beats": [
   {
-   "text": "Would you keep your faith over a pit of fire?",
-   "ur": "آگ کے گڑھے کے سامنے ایمان پر قائم رہتے؟",
+   "text": "Thrown in fire for ONE reason: their faith.",
+   "ur": "انہیں ایک ہی وجہ سے آگ میں ڈالا گیا: ایمان",
    "hook": true,
    "reveal": false
   },

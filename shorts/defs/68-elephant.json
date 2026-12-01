@@ -1,7 +1,7 @@
 {
  "id": "68-elephant",
  "lines": [
-  "You think armies win? Birds beat elephants.",
+  "Birds defeated an army of elephants.",
   "An army came with elephants, marching against the House of Allah in Makkah. No one could stop it.",
   "And He sent against them birds in flocks, striking them with stones of hard clay.",
   "And He made them like eaten straw.",
@@ -9,8 +9,8 @@
  ],
  "beats": [
   {
-   "text": "You think armies win? Birds beat elephants.",
-   "ur": "سمجھتے ہو لشکر جیتتے ہیں؟ پرندے ہاتھیوں پر غالب آ گئے",
+   "text": "Birds defeated an army of elephants.",
+   "ur": "پرندوں نے ہاتھیوں کے لشکر کو شکست دی",
    "hook": true,
    "reveal": false
   },
