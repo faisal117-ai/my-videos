@@ -82,8 +82,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    recommendation → what needs his OK), plus a short Friday summary. Rules and formats change whenever the data says so.
 29. SHORT OPENINGS (Studio data, 1 Dec, data/studio/2026-12-01-stayed-7d.md: stayed-to-watch 30 % and falling; best 36–40 %
    = fire / jinn-mystery openings with strong stakes and a striking first picture). The on-screen hooks were already sentences,
-   so the fix is the FIRST SHOT: from 1 Dec evening every Short opens on a MOVING photoreal Kling clip with the key object/person
-   and clear stakes, and titles avoid opening with a bare number or verse reference ("38:35:", "99 to 1") (test).
+   so the likely fix is the FIRST SHOT. TEST ONLY (user, 1 Dec): one Short (2:186, Tue 1 Dec 16:00) opens on a MOVING photoreal
+   Kling clip; the user decides from its results whether and when to apply this to Shorts — don't roll it out before that; and titles avoid opening with a bare number or verse reference ("38:35:", "99 to 1") (test).
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
