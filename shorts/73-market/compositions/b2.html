@@ -5,19 +5,19 @@
       display: flex; flex-direction: column; justify-content: flex-start; gap: 20px; }
   </style>
   <div id="b2" data-composition-id="b2" data-width="1080" data-height="1920">
-    <div id="b2-wrap" class="clip" data-start="0" data-duration="6.72">
-      <div id="b2-txt" class="txt"><span class="w" id="b2-w0">A</span> <span class="w" id="b2-w1">market,</span> <span class="w" id="b2-w2">every</span> <span class="w" id="b2-w3">Friday.</span></div>
-      <div id="b2-ur" class="ur" dir="rtl" lang="ur" data-layout-allow-overflow>ہر جمعہ ایک بازار</div>
+    <div id="b2-wrap" class="clip" data-start="0" data-duration="4.34">
+      <div id="b2-txt" class="txt"><span class="w" id="b2-w0">What</span> <span class="w" id="b2-w1">happens</span> <span class="w" id="b2-w2">there?</span></div>
+      <div id="b2-ur" class="ur" dir="rtl" lang="ur" data-layout-allow-overflow>وہاں کیا ہوتا ہے؟</div>
       <div id="b2-ref" class="ref">Sahih Muslim 2833</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#b2 .w", {opacity: 0, y: 22, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "power2.out", stagger: 1.127}, 0.12);
-    tl.fromTo("#b2 .hi", {textShadow: "0 0 0px rgba(0,0,0,0)"}, {textShadow: "0 0 28px var(--accent)", duration: 0.6, ease: "power1.out"}, 2.89);
+    tl.fromTo("#b2 .w", {opacity: 0, y: 22, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "power2.out", stagger: 0.899}, 0.12);
+    tl.fromTo("#b2 .hi", {textShadow: "0 0 0px rgba(0,0,0,0)"}, {textShadow: "0 0 28px var(--accent)", duration: 0.6, ease: "power1.out"}, 1.73);
     tl.fromTo("#b2-ur", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.35, ease: "power2.out"}, 0.15);
     tl.fromTo("#b2-ref", {opacity: 0, y: 12}, {opacity: 1, y: 0, duration: 0.45, ease: "power2.out"}, 0.35);
-    tl.fromTo("#b2-wrap", {opacity: 1}, {opacity: 0, duration: 0.22, ease: "power1.in"}, 6.48);
+    tl.fromTo("#b2-wrap", {opacity: 1}, {opacity: 0, duration: 0.22, ease: "power1.in"}, 4.10);
     window.__timelines["b2"] = tl;
   </script>
 </template>
