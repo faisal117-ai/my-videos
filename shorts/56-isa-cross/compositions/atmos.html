@@ -22,6 +22,10 @@
     #ph0 { transform-origin: 50% 62%; }
     .tr { text-shadow: 0 2px 10px rgba(0,0,0,0.95), 0 0 3px rgba(0,0,0,0.95) !important; color: #fff6e6 !important; }
 
+    .ph img, .ph video { filter: saturate(1.33) contrast(1.15) brightness(1.02) !important; }
+    #phshade { background: linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.18) 22%, rgba(0,0,0,0.0) 38%,
+      rgba(0,0,0,0) 88%, rgba(0,0,0,0.18) 100%) !important; }
+
     .phglow { position: absolute; inset: 0; opacity: 0; mix-blend-mode: screen;
       background: radial-gradient(ellipse 70% 55% at 50% 62%, rgba(255,214,140,0.95) 0%, rgba(255,170,80,0.45) 40%, rgba(0,0,0,0) 75%); }
 
@@ -38,7 +42,7 @@
     <div id="phsc" class="clip" data-start="0" data-duration="28.11"><div id="ph0" class="ph"><img src="assets/gen/s1.jpg" alt=""></div><div id="ph1" class="ph"><img src="assets/gen/s2.jpg" alt=""></div><div id="ph2" class="ph"><img src="assets/gen/s3.jpg" alt=""></div><div id="ph3" class="ph"><img src="assets/gen/s4.jpg" alt=""></div><div id="ph4" class="ph"><img src="assets/gen/s5.jpg" alt=""></div><div id="ph0b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s1.jpg" alt=""></div><div id="ph1b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s2.jpg" alt=""></div><div id="ph2b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s3.jpg" alt=""></div><div id="ph4b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s5.jpg" alt=""></div><div id="phg0" class="phglow"></div><div id="phg1" class="phglow"></div><div id="phshade"></div></div>
     <div id="warm" class="clip" data-start="0" data-duration="28.11"><div id="warm-g" style="opacity:0"><div id="warm-b"></div></div></div>
     <div id="cool" class="clip" data-start="0" data-duration="28.11"><div id="cool-g" style="opacity:0"></div></div>
-    <div id="embers" class="clip" data-start="0" data-duration="28.11"><div id="embers-g" style="opacity:0.35">
+    <div id="embers" class="clip" data-start="0" data-duration="28.11"><div id="embers-g" style="opacity:0.18">
       
     </div></div>
     <div id="vig" class="clip" data-start="0" data-duration="28.11"></div>
@@ -83,16 +87,16 @@
     tl.fromTo("#warm-b", {scaleY: 1}, {scaleY: 1.06, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 17}, 0);
     tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 5.08);
     tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 5.08);
-    tl.fromTo("#embers-g", {opacity: 0.35}, {opacity: 0.35, duration: 0.9, immediateRender: false}, 5.08);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 5.08);
     tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 11.35);
     tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 11.35);
-    tl.fromTo("#embers-g", {opacity: 0.35}, {opacity: 0.35, duration: 0.9, immediateRender: false}, 11.35);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 11.35);
     tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 17.63);
     tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 17.63);
-    tl.fromTo("#embers-g", {opacity: 0.35}, {opacity: 0.35, duration: 0.9, immediateRender: false}, 17.63);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 17.63);
     tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 21.05);
     tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 21.05);
-    tl.fromTo("#embers-g", {opacity: 0.35}, {opacity: 0.35, duration: 0.9, immediateRender: false}, 21.05);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 21.05);
     const et = gsap.timeline({ paused: true });
     
     // Sparks are already mid-flight on frame 0: play their own timeline from 7 s in.

@@ -1,7 +1,7 @@
 {
  "accent": "#f2b04a",
  "embers": false,
- "motes": 0.35,
+ "motes": 0.18,
  "mote": "#f6dcae",
  "flash": 0.0,
  "bed_volume": 1.0,
@@ -139,5 +139,6 @@
    "follow": "Send this to someone who needs it",
    "stay": true
   }
- ]
+ ],
+ "vivid": true
 }
