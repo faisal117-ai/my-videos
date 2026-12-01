@@ -27,3 +27,21 @@ Not for us: fiction "moral stories" (Urdu Story Hub, Purane Qisse) and kids' car
 - **Start a Sahaba series** (sahih only, nobody shown): Bilal (RA), Abu Bakr (RA) at the cave, Mus'ab (RA). Shorts first, then a film.
 - **Start "The Story Behind Surah X":** Al-Kawthar, Al-Masad, Abasa, Ad-Duha (we already have the 93:3 material), from sahih asbab al-nuzul.
 - **Test 2 Urdu-first Shorts a week** (original scripts, Roman-Urdu 1–3 word titles, Callum Urdu voice, Hindi/Urdu hooks), not twins of the English ones. Compare at the Friday review.
+
+## How the leaders make them (frames and captions checked, 1 Dec)
+| Video | How it is made |
+|---|---|
+| "YUNUS – The Movie" (Hijazi, 3.3M, 64 min) | Cinematic AI **video** (moving shots, not stills), a full **cast of ordinary characters** (sailors, townspeople) with faces, **acted dialogue** with several voices, screaming, storm SFX. It opens in the middle of the storm. |
+| "Story Behind Surah Lahab" (Really Maktoob, 4.8M, 16 min) | A **real presenter on camera** talking to the viewer, cutting to AI scenes. His face builds trust and repeat viewers. |
+| "Hazrat Musa Ka Waqia" (Islam Studio, 12.7M, 2 h 11 min) | Very simple: landscape footage and Urdu text, a calm narration. It wins on **length and search title**, not production. |
+| Really Maktoob Shorts (100k–600k) | **Up to 3 minutes long**, the presenter's face plus AI characters (children, families), modern everyday lessons, Hindi/Urdu. |
+| miracleofislamm "Uzair Slept 100 Years" (28k) | **2 min 49 s**, documentary narration, one-word captions in the centre, background music. It shows the prophet with a glowing face, which **we never do**. |
+
+## What we are missing
+1. **Moving pictures.** They use AI video clips; we use still pictures with camera moves. We already have access to video generation (Atlas Cloud). Add 3–6 AI video shots per film (storms, crowds, fire, sea) and 1 per Short.
+2. **People in the scenes.** Our scenes are mostly empty places and objects. Theirs are full of ordinary people acting (sailors, villagers, families). Our rules allow ordinary non-holy people (rule 20c). Only holy figures are off-limits.
+3. **Dialogue and a cast.** Their films are acted scenes with several voices; ours are mostly narration. Our second-voice rule allows more, for non-holy speakers only.
+4. **Longer Shorts.** The leaders' best Shorts run 2.5–3 minutes; ours are capped at 30–45 s. Test 60–90 s story Shorts.
+5. **A face.** The biggest new channel (Really Maktoob) puts a real presenter on screen. Optional: only if the user wants to appear or record a short intro.
+6. **Length** (see above): 15–20 min films, and 50–60 min compilations.
+Deliberately not copied: background music (our rule, voice only), showing prophets or Companions, fiction.
