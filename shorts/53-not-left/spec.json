@@ -114,8 +114,8 @@
   "beats": [
     {
       "hook": true,
-      "text": "Feel like Allah left you? Listen.",
-      "ur": "لگتا ہے اللہ نے آپ کو چھوڑ دیا؟ سنیے",
+      "text": "Feel like Allah left you? Allah answered that exact fear.",
+      "ur": "لگتا ہے اللہ نے آپ کو چھوڑ دیا؟ اللہ نے اسی ڈر کا جواب دیا",
       "mood": {
         "warm": 0.2,
         "cool": 0

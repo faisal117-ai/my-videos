@@ -1,7 +1,7 @@
 {
  "id": "53-not-left",
  "lines": [
-  "Feel like Allah left you? Listen.",
+  "Feel like Allah left you? Allah answered that exact fear.",
   "When revelation paused, a woman said to the Prophet, sallallahu alayhi wa sallam: your Lord has left you. Then Allah sent this:",
   "Your Lord has not taken leave of you, nor has He detested you.",
   "Not left. Not forgotten.",
@@ -10,8 +10,8 @@
  "beats": [
   {
    "hook": true,
-   "text": "Feel like Allah left you? Listen.",
-   "ur": "لگتا ہے اللہ نے آپ کو چھوڑ دیا؟ سنیے",
+   "text": "Feel like Allah left you? Allah answered that exact fear.",
+   "ur": "لگتا ہے اللہ نے آپ کو چھوڑ دیا؟ اللہ نے اسی ڈر کا جواب دیا",
    "mood": {
     "warm": 0.2,
     "cool": 0

@@ -114,8 +114,8 @@
   "beats": [
     {
       "hook": true,
-      "text": "Alone, broke, far from home? Say this.",
-      "ur": "تنہا، خالی ہاتھ، گھر سے دور؟ یہ کہیے",
+      "text": "Alone, broke, far from home? So was Musa (AS).",
+      "ur": "تنہا، خالی ہاتھ، گھر سے دور؟ موسیٰؑ بھی تھے",
       "mood": {
         "warm": 0.2,
         "cool": 0

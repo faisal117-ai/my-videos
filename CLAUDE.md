@@ -84,6 +84,9 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    = fire / jinn-mystery openings with strong stakes and a striking first picture). The on-screen hooks were already sentences,
    so the likely fix is the FIRST SHOT. TEST ONLY (user, 1 Dec): one Short (2:186, Tue 1 Dec 16:00) opens on a MOVING photoreal
    Kling clip; the user decides from its results whether and when to apply this to Shorts — don't roll it out before that; and titles avoid opening with a bare number or verse reference ("38:35:", "99 to 1") (test).
+30. NO FILLER OPENINGS (user's Studio insight on 13:28, 1 Dec: 55 %+ completion but low stayed-to-watch): never end a hook with
+   "Listen.", "Say this.", "Here's what…"; the hook itself carries the struggle + the tension ("Feel like Allah left you?
+   Allah answered that exact fear."). Comfort Shorts blend the reflection with a quick real moment / sahih context.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
