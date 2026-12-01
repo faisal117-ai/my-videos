@@ -40,7 +40,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 18. SHORT MOVIES (2–4 min mini-films, e.g. the 1000-dinar hadith) follow the SAME film rules (user, 30 Nov): cold open inside the
    climax, questions at the start, then a sequential build-up chapter by chapter; second voices only for non-holy speakers.
 19. Second voices must clearly CONTRAST (user, 30 Nov: Dinar movie voices sounded the same): different age/register, measure each
-   line's pitch vs the narrator before rendering, and send a dialogue sample first.
+   line's pitch vs the narrator before rendering. NO dialogue sample to the user (user, 1 Dec: "No need to send me dialogue sample").
 20. LEARN FROM BIG CHANNELS, TAKE ONLY THE GOOD (user, 30 Nov, after the @miracleofislamm comparison): copy packaging and format,
    never their fiction or clickbait. Adopted: (a) story Shorts titled with the famous story name, 1–4 words ("Ashab al-Kahf",
    "The 3 Men in the Cave"); (b) the unseen (Jannah, grave, signs of the Last Day, Iblees) from sahih sources only; (c) close-up
@@ -80,6 +80,10 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    required… keep monitoring and recommend"): no long fixed plans. tools/channel_watch.py runs daily (scheduled task
    "Daily channel watch", 13:23 PKT; snapshots in data/stats/); message the user ONLY when something is actionable (numbers →
    recommendation → what needs his OK), plus a short Friday summary. Rules and formats change whenever the data says so.
+29. SHORT OPENINGS (Studio data, 1 Dec, data/studio/2026-12-01-stayed-7d.md: stayed-to-watch 30 % and falling; best 36–40 %
+   = fire / jinn-mystery openings with strong stakes and a striking first picture). The on-screen hooks were already sentences,
+   so the fix is the FIRST SHOT: from 1 Dec evening every Short opens on a MOVING photoreal Kling clip with the key object/person
+   and clear stakes, and titles avoid opening with a bare number or verse reference ("38:35:", "99 to 1") (test).
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 

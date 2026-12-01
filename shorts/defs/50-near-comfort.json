@@ -70,14 +70,21 @@
   "s5"
  ],
  "scenes": {
-  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple and dark-to-plain (text sits there), the action in the lower two thirds. Quiet, intimate, hopeful. ABSOLUTELY NO PEOPLE, no human figures, no hands, no silhouettes anywhere.",
+  "style": "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field. Vertical 9:16, keep the top third fairly simple and plain (text sits there), the action in the lower two thirds. Quiet, intimate, hopeful. No people except where the scene asks for one ordinary person.",
   "scenes": {
-   "s1": "A small quiet room at night, a prayer rug on the floor lit by one soft beam of moonlight from a window, deep blue darkness around.",
-   "s2": "Prayer beads resting on an open window sill at night, a single candle flickering, the dark city far below.",
-   "s3": "A vast clear night sky full of stars above a calm desert, one star shining brighter and closer than all the others, soft glow.",
+   "s1": "Close-up of an ordinary young man sitting on a prayer rug in a sunlit room in the morning, eyes closed, lips moving softly in a whispered dua, a tear on his cheek, warm daylight from a window.",
+   "s2": "Prayer beads resting on an open window sill in bright morning light, a quiet city below.",
+   "s3": "A clear blue sky over a calm desert with a soft bright light, peaceful and vast.",
    "s4": "First light of dawn pouring through an open wooden window onto a prayer rug, warm gold light, dust glowing in the air.",
    "s5": "A peaceful sunrise over a quiet old city of domes and minarets, golden light, birds in the sky."
-  }
+  },
+  "look": "photoreal",
+  "face_keys": [
+   "s1"
+  ],
+  "dawn_keys": [
+   "s4"
+  ]
  },
  "pauses": {
   "2": 0.5,
@@ -96,5 +103,8 @@
    "style": 0.35,
    "use_speaker_boost": true
   }
+ },
+ "clips": {
+  "s1": "The young man slowly raises his face, eyes still closed, whispering, light moving softly across his face, gentle camera push-in."
  }
 }
