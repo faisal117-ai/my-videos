@@ -9,11 +9,10 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 2. Compare the rule version with the best version and recommend as the channel owner.
 3. Check length (Shorts 30–45 s, aim 30–35), honorifics, no holy figure in any image (Gemini prompts say NO PEOPLE for
    any scene tied to a holy figure), Arabic voiced with eleven_v3 + speech-to-text check, plain captions (no *chip*).
-4. Shorts are BRIGHT (user approved 25 Nov): clear DAYLIGHT pictures by default (blue sky, white sunlight, true colours;
-   NO brown/sunset haze over everything; rooms get morning sun). ONE hardship picture may be dark. A real SUNRISE
-   (gold sun over a dark sky, like "Ease") is allowed ONLY at the turn/lesson, because dawn = hope. gen_scenes.py adds the
-   daylight line to every prompt; mark the hardship key in "dark_keys" and the turn key in "dawn_keys". Bright first frame
-   with the key object (fire keeps its flames, in daylight); ~70 % of runtime bright; neutral grade.
+4. LIGHT FITS THE SCRIPT (user, 1 Dec: "don't keep never-dark as a rule; choose depending on the requirements of the script"):
+   bright daylight, dark, night, storm or sunrise are all allowed; pick what the story needs (e.g. a storm at sea, a night
+   prayer, a dark trench). Bright daylight is just the default for neutral scenes (gen_scenes.py adds the daylight line unless
+   the key is in "dark_keys"/"dawn_keys" or scenes.json "light": "free"). Earlier data (27–28 Nov) is a guide, not a ban.
 5. FORMAT v2 for every Short (shorts-plan.md); films follow scripts/film-guidelines.md (not the Shorts rules).
 6. Slots: 10:00 story → film, 16:00 comfort (≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 19:00 PKT from the Badr
    film (12–13 Dec) on (user, 30 Nov: worldwide English audience: South Asia prime time, UK afternoon, US morning). No Hindustani twins.
@@ -26,7 +25,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 11. Short covers: videoCoverMilliseconds = 1000 (hook text + first picture), never the hook END (lands on a cut; user approved 26 Nov).
 12. Distant armies/crowds (a long row of tiny soldiers with banners, no single figure standing out, no faces) are FINE in
    pictures and thumbnails even in a prophet's story (user, 27 Nov): nobody will take them for the prophet.
-13. NO dark/calm first frames (tested 27–28 Nov: stars calm hook 17.8 % stayed vs bright 28–30 %). First frame stays bright, bold hook text.
+13. FIRST FRAMES: choose bright or dark by the script (user, 1 Dec). Guide from data only: a calm, empty starry first frame got
+   17.8 % stayed vs 28–30 % for bright ones (27–28 Nov); a dark frame works when it has a clear subject and stakes.
 14. FILMS: background sound 12 dB under the voice with the low rumble cut (`tools/mix.py <dir> <mp4> 12`); measure voice vs
    bed before showing any film (user 28 Nov: Ibrahim film 'so much noise'). I cannot hear audio, so always measure it.
 15. Respectful wording about the Prophet ﷺ and all prophets: never words like 'mocked' / 'مذاق اڑایا' for what was done or said
