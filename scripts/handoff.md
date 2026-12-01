@@ -515,3 +515,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 ## 1 Dec (late): render queue + length fix
 - 52-king rendered (vivid + split_hook, 27.6 s, same words as approved). Render failures came from parallel batches sharing one lock; now one queue + a second lane (separate cache dir /root/.cache/hyperframes-shorts2).
 - The open-loop rewrites had pushed 7 Shorts under 30 s (53 25.5, 56 26.2, 57 28.7, 61 25.6, 63 25.1, 68 29.2, 73 29.2). Added one sourced phrase each (hooks unchanged): now 53 31.5, 56 32.5, 57 32.1, 61 32.0, 63 30.9, 68 34.0, 73 31.2 s. 52 (27.6) and 58 (26.6) were already approved under 30.
+- 52 approved by user, swapped into Metricool (new post id 449441961, Wed 2 Dec 10:00, cover 1000 ms).
