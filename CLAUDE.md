@@ -60,7 +60,8 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    "Hazrat X AS Ka Waqia Full Movie: <hook>", 45–60 chars, first description line = the search sentence. Every new film and
    Short goes into its playlist after it goes live (scripts/playlists.json; tools/yt_studio.py, owner sign-in via google.com/device,
    writes via youtube.googleapis.com). Edit published videos only for changes the user approved or asked for.
-   Published Shorts keep their titles (user, 1 Dec: "Don't retitle").
+   Shorts published up to 1 Dec keep their titles (user, 1 Dec: "Don't retitle"), but KEEP RECOMMENDING improvements
+   as the owner (user: "I didn't ask to stop recommending").
 26. THE USER DOES (user, 1 Dec): Related video on Shorts, pinning the first comment, film end screens and 2-step verification
    (no API for these). Reminders always send him a short checklist for them; everything else (playlists, titles,
    descriptions, categories) I do myself with tools/yt_studio.py. Never make his email public.
