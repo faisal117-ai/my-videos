@@ -23,6 +23,8 @@ def call(url, body=None):
 
 
 def main():
+    if sys.argv[1] == "--url":  # resume a finished clip: --url <src> <out.mp4> <WxH>
+        return finish(sys.argv[2], Path(sys.argv[3]), sys.argv[4])
     still, prompt, out = sys.argv[1], sys.argv[2], Path(sys.argv[3])
     secs = int(sys.argv[4]) if len(sys.argv) > 4 else 5
     rel = Path(still).resolve().relative_to(ROOT).as_posix()
@@ -43,15 +45,25 @@ def main():
             sys.exit(f"clip failed: {d.get('error')}")
     else:
         sys.exit("clip timed out")
+    finish(d["outputs"][0], out, size)
+
+
+def finish(src, out, size):
+    """Download (retries: a new Atlas file host must be allowed in the environment) and strip audio/scale."""
     raw = out.with_suffix(".raw.mp4")
-    subprocess.run(["curl", "-sf", "-o", str(raw), d["outputs"][0]], check=True)
+    for n in range(4):
+        if subprocess.run(["curl", "-sf", "-o", str(raw), src]).returncode == 0:
+            break
+        time.sleep(20)
+    else:
+        sys.exit(f"download blocked; allow this host in the environment, then: python3 tools/ai_clip.py --url '{src}' {out} {size}")
     W, H = size.split("x")
     out.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-an", "-vf",
                     f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}", "-c:v", "libx264", "-crf", "20",
                     "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out)], check=True)
     raw.unlink()
-    print("CLIP", out, secs, "s")
+    print("CLIP", out)
 
 
 if __name__ == "__main__":
