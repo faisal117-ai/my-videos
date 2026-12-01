@@ -75,7 +75,11 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    DECIDED (user, 1 Dec): PHOTOREAL look (scenes.json "look": "photoreal"; tests/ai-video/cartoon-vs-real.mp4) + KLING 3.0 Turbo
    (~$0.48 per 5-s 1080p clip), CHEAPER PLAN: one clip on the first picture of every STORY Short (def "clips") and 4 clips per
    film (photo entry .mp4); comfort Shorts stay stills. Make clips with tools/ai_clip.py (still pushed to main first).
-   From the week of 14 Dec (8–13 Dec Shorts are already approved). Atlas balance: tell the user when under $5.
+   Apply to new videos as the data supports (8–13 Dec Shorts are already approved). Atlas balance: tell the user when under $5.
+28. DATA-LED, NOT FIXED PLANS (user, 1 Dec: "don't plan; we will plan as per analyses through the API and change as and when
+   required… keep monitoring and recommend"): no long fixed plans. tools/channel_watch.py runs daily (scheduled task
+   "Daily channel watch", 13:23 PKT; snapshots in data/stats/); message the user ONLY when something is actionable (numbers →
+   recommendation → what needs his OK), plus a short Friday summary. Rules and formats change whenever the data says so.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
