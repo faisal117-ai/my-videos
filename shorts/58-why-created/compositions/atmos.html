@@ -37,67 +37,67 @@
     #brand span { color: #f2b04a; }
   </style>
   <div id="atmos" data-composition-id="atmos" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="sky" class="clip" data-start="0" data-duration="26.63"></div>
+    <div id="sky" class="clip" data-start="0" data-duration="25.93"></div>
 
-    <div id="phsc" class="clip" data-start="0" data-duration="26.63"><div id="ph0" class="ph"><img src="assets/gen/s1.jpg" alt=""></div><div id="ph1" class="ph"><img src="assets/gen/s2.jpg" alt=""></div><div id="ph2" class="ph"><img src="assets/gen/s3.jpg" alt=""></div><div id="ph3" class="ph"><img src="assets/gen/s4.jpg" alt=""></div><div id="ph4" class="ph"><img src="assets/gen/s5.jpg" alt=""></div><div id="ph1b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s2.jpg" alt=""></div><div id="ph2b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s3.jpg" alt=""></div><div id="ph4b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s5.jpg" alt=""></div><div id="phg0" class="phglow"></div><div id="phg1" class="phglow"></div><div id="phshade"></div></div>
-    <div id="warm" class="clip" data-start="0" data-duration="26.63"><div id="warm-g" style="opacity:0"><div id="warm-b"></div></div></div>
-    <div id="cool" class="clip" data-start="0" data-duration="26.63"><div id="cool-g" style="opacity:0"></div></div>
-    <div id="embers" class="clip" data-start="0" data-duration="26.63"><div id="embers-g" style="opacity:0.18">
+    <div id="phsc" class="clip" data-start="0" data-duration="25.93"><div id="ph0" class="ph"><img src="assets/gen/s1.jpg" alt=""></div><div id="ph1" class="ph"><img src="assets/gen/s2.jpg" alt=""></div><div id="ph2" class="ph"><img src="assets/gen/s3.jpg" alt=""></div><div id="ph3" class="ph"><img src="assets/gen/s4.jpg" alt=""></div><div id="ph4" class="ph"><img src="assets/gen/s5.jpg" alt=""></div><div id="ph1b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s2.jpg" alt=""></div><div id="ph2b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s3.jpg" alt=""></div><div id="ph4b" class="ph" style="transform-origin:50% 68%"><img src="assets/gen/s5.jpg" alt=""></div><div id="phg0" class="phglow"></div><div id="phg1" class="phglow"></div><div id="phshade"></div></div>
+    <div id="warm" class="clip" data-start="0" data-duration="25.93"><div id="warm-g" style="opacity:0"><div id="warm-b"></div></div></div>
+    <div id="cool" class="clip" data-start="0" data-duration="25.93"><div id="cool-g" style="opacity:0"></div></div>
+    <div id="embers" class="clip" data-start="0" data-duration="25.93"><div id="embers-g" style="opacity:0.18">
       
     </div></div>
-    <div id="vig" class="clip" data-start="0" data-duration="26.63"></div>
+    <div id="vig" class="clip" data-start="0" data-duration="25.93"></div>
     <div id="flash-host" class="clip" data-start="0" data-duration="0.6"><div id="flash"></div></div>
-    <div id="brand" class="clip" data-start="0" data-duration="26.63">HAQ <span>·</span> STORIES</div>
+    <div id="brand" class="clip" data-start="0" data-duration="25.93">HAQ <span>·</span> STORIES</div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#flash", {opacity: 0.0}, {opacity: 0, duration: 0.55, ease: "power2.out"}, 0);
     tl.set("#ph0", {opacity: 1}, 0);
-    tl.fromTo("#ph0", {scale: 1.14, x: 0}, {scale: 1.26, x: 0, duration: 4.97, ease: "none", immediateRender: false}, 0.00);
-    tl.to("#ph0", {opacity: 0, duration: 0.3, immediateRender: false}, 4.57);
-    tl.fromTo("#ph1", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 3.87);
-    tl.fromTo("#ph1", {scale: 1.12, x: -20}, {scale: 1.0, x: 20, duration: 7.45, ease: "none", immediateRender: false}, 3.87);
-    tl.fromTo("#ph1b", {opacity: 0, scale: 1.28}, {opacity: 1, scale: 1.36, duration: 0.5, immediateRender: false}, 7.10);
-    tl.fromTo("#ph1b", {scale: 1.36}, {scale: 1.44, duration: 3.88, ease: "none", immediateRender: false}, 7.60);
-    tl.to("#ph1b", {opacity: 0, duration: 0.3, immediateRender: false}, 11.12);
-    tl.to("#ph1", {opacity: 0, duration: 0.3, immediateRender: false}, 11.12);
-    tl.fromTo("#ph2", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 10.42);
-    tl.fromTo("#ph2", {scale: 1.0, x: 0}, {scale: 1.12, x: 0, duration: 6.32, ease: "none", immediateRender: false}, 10.42);
-    tl.fromTo("#ph2b", {opacity: 0, scale: 1.28}, {opacity: 1, scale: 1.36, duration: 0.5, immediateRender: false}, 13.08);
-    tl.fromTo("#ph2b", {scale: 1.36}, {scale: 1.44, duration: 3.31, ease: "none", immediateRender: false}, 13.58);
-    tl.to("#ph2b", {opacity: 0, duration: 0.3, immediateRender: false}, 16.54);
-    tl.to("#ph2", {opacity: 0, duration: 0.3, immediateRender: false}, 16.54);
-    tl.fromTo("#ph3", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 15.84);
-    tl.fromTo("#ph3", {scale: 1.12, x: -20}, {scale: 1.0, x: 20, duration: 4.57, ease: "none", immediateRender: false}, 15.84);
-    tl.to("#ph3", {opacity: 0, duration: 0.3, immediateRender: false}, 20.21);
-    tl.fromTo("#ph4", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 19.51);
-    tl.fromTo("#ph4", {scale: 1.0, x: 0}, {scale: 1.12, x: 0, duration: 7.82, ease: "none", immediateRender: false}, 19.51);
-    tl.fromTo("#ph4b", {opacity: 0, scale: 1.28}, {opacity: 1, scale: 1.36, duration: 0.5, immediateRender: false}, 22.92);
-    tl.fromTo("#ph4b", {scale: 1.36}, {scale: 1.44, duration: 4.06, ease: "none", immediateRender: false}, 23.42);
-    tl.fromTo("#phsc", {filter: "brightness(1) saturate(1) hue-rotate(0deg)"}, {filter: "brightness(1.14) saturate(1.03)", duration: 1.8, ease: "power2.out", immediateRender: false}, 10.42);
+    tl.fromTo("#ph0", {scale: 1.14, x: 0}, {scale: 1.26, x: 0, duration: 4.30, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#ph0", {opacity: 0, duration: 0.3, immediateRender: false}, 3.90);
+    tl.fromTo("#ph1", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 3.20);
+    tl.fromTo("#ph1", {scale: 1.12, x: -20}, {scale: 1.0, x: 20, duration: 7.55, ease: "none", immediateRender: false}, 3.20);
+    tl.fromTo("#ph1b", {opacity: 0, scale: 1.28}, {opacity: 1, scale: 1.36, duration: 0.5, immediateRender: false}, 6.47);
+    tl.fromTo("#ph1b", {scale: 1.36}, {scale: 1.44, duration: 3.93, ease: "none", immediateRender: false}, 6.97);
+    tl.to("#ph1b", {opacity: 0, duration: 0.3, immediateRender: false}, 10.55);
+    tl.to("#ph1", {opacity: 0, duration: 0.3, immediateRender: false}, 10.55);
+    tl.fromTo("#ph2", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 9.85);
+    tl.fromTo("#ph2", {scale: 1.0, x: 0}, {scale: 1.12, x: 0, duration: 6.12, ease: "none", immediateRender: false}, 9.85);
+    tl.fromTo("#ph2b", {opacity: 0, scale: 1.28}, {opacity: 1, scale: 1.36, duration: 0.5, immediateRender: false}, 12.41);
+    tl.fromTo("#ph2b", {scale: 1.36}, {scale: 1.44, duration: 3.21, ease: "none", immediateRender: false}, 12.91);
+    tl.to("#ph2b", {opacity: 0, duration: 0.3, immediateRender: false}, 15.77);
+    tl.to("#ph2", {opacity: 0, duration: 0.3, immediateRender: false}, 15.77);
+    tl.fromTo("#ph3", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 15.07);
+    tl.fromTo("#ph3", {scale: 1.12, x: -20}, {scale: 1.0, x: 20, duration: 4.49, ease: "none", immediateRender: false}, 15.07);
+    tl.to("#ph3", {opacity: 0, duration: 0.3, immediateRender: false}, 19.36);
+    tl.fromTo("#ph4", {opacity: 0}, {opacity: 1, duration: 0.7, ease: "sine.inOut", immediateRender: false}, 18.66);
+    tl.fromTo("#ph4", {scale: 1.0, x: 0}, {scale: 1.12, x: 0, duration: 7.97, ease: "none", immediateRender: false}, 18.66);
+    tl.fromTo("#ph4b", {opacity: 0, scale: 1.28}, {opacity: 1, scale: 1.36, duration: 0.5, immediateRender: false}, 22.14);
+    tl.fromTo("#ph4b", {scale: 1.36}, {scale: 1.44, duration: 4.13, ease: "none", immediateRender: false}, 22.64);
+    tl.fromTo("#phsc", {filter: "brightness(1) saturate(1) hue-rotate(0deg)"}, {filter: "brightness(1.14) saturate(1.03)", duration: 1.8, ease: "power2.out", immediateRender: false}, 9.85);
     tl.fromTo("#phsc", {x: 0, y: 0}, {x: 8, y: 4.8, duration: 0.05, yoyo: true, repeat: 20, ease: "none", immediateRender: false}, 0.30);
     tl.to("#phsc", {x: 0, y: 0, duration: 0.08}, 1.35);
-    tl.fromTo("#phsc", {x: 0, y: 0}, {x: 10, y: 6.0, duration: 0.05, yoyo: true, repeat: 26, ease: "none", immediateRender: false}, 10.62);
-    tl.to("#phsc", {x: 0, y: 0, duration: 0.08}, 12.07);
-    tl.fromTo("#phg0", {opacity: 0}, {keyframes: [{opacity: 0.25, duration: 1.05, ease: "power2.out"}, {opacity: 0, duration: 1.95, ease: "sine.in"}], immediateRender: false}, 10.72);
-    tl.fromTo("#phg1", {opacity: 0}, {keyframes: [{opacity: 0.25, duration: 1.22, ease: "power2.out"}, {opacity: 0, duration: 2.27, ease: "sine.in"}], immediateRender: false}, 10.82);
+    tl.fromTo("#phsc", {x: 0, y: 0}, {x: 10, y: 6.0, duration: 0.05, yoyo: true, repeat: 26, ease: "none", immediateRender: false}, 10.05);
+    tl.to("#phsc", {x: 0, y: 0, duration: 0.08}, 11.50);
+    tl.fromTo("#phg0", {opacity: 0}, {keyframes: [{opacity: 0.25, duration: 1.05, ease: "power2.out"}, {opacity: 0, duration: 1.95, ease: "sine.in"}], immediateRender: false}, 10.15);
+    tl.fromTo("#phg1", {opacity: 0}, {keyframes: [{opacity: 0.25, duration: 1.22, ease: "power2.out"}, {opacity: 0, duration: 2.27, ease: "sine.in"}], immediateRender: false}, 10.25);
     tl.fromTo("#warm-b", {scaleY: 1}, {scaleY: 1.06, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 16}, 0);
-    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 4.07);
-    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 4.07);
-    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 4.07);
-    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 10.62);
-    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 10.62);
-    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 10.62);
-    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 16.04);
-    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 16.04);
-    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 16.04);
-    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 19.71);
-    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 19.71);
-    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 19.71);
+    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 3.40);
+    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 3.40);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 3.40);
+    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 10.05);
+    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 10.05);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 10.05);
+    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 15.27);
+    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 15.27);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 15.27);
+    tl.fromTo("#warm-g", {opacity: 0}, {opacity: 0, duration: 0.9, ease: "sine.inOut", immediateRender: false}, 18.86);
+    tl.fromTo("#cool-g", {opacity: 0}, {opacity: 0, duration: 1.2, ease: "sine.inOut", immediateRender: false}, 18.86);
+    tl.fromTo("#embers-g", {opacity: 0.18}, {opacity: 0.18, duration: 0.9, immediateRender: false}, 18.86);
     const et = gsap.timeline({ paused: true });
     
     // Sparks are already mid-flight on frame 0: play their own timeline from 7 s in.
-    tl.add(et.tweenFromTo(7, 33.63, { ease: "none" }), 0);
+    tl.add(et.tweenFromTo(7, 32.93, { ease: "none" }), 0);
     window.__timelines["atmos"] = tl;
   </script>
 </template>

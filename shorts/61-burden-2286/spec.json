@@ -1,176 +1,175 @@
 {
- "accent": "#f2b04a",
- "embers": false,
- "motes": 0.18,
- "mote": "#f6dcae",
- "flash": 0.0,
- "bed_volume": 1.0,
- "hold_end": 0.3,
- "text_top": 300,
- "text_bottom": 780,
- "tr_size": 56,
- "scene": "photos",
- "photos": [
-  "assets/gen/s1.jpg",
-  "assets/gen/s2.jpg",
-  "assets/gen/s3.jpg",
-  "assets/gen/s4.jpg",
-  "assets/gen/s5.jpg"
- ],
- "push": 0.12,
- "shot2": 4.5,
- "transform": 2,
- "bright": true,
- "shakes": [
-  {
-   "beat": 0,
-   "at": 0.3,
-   "amp": 8,
-   "dur": 1.0
-  },
-  {
-   "beat": 2,
-   "at": 0.0,
-   "amp": 10,
-   "dur": 1.4
-  }
- ],
- "glows": [
-  {
-   "beat": 2,
-   "at": 0.1,
-   "dur": 3.0,
-   "peak": 0.25
-  },
-  {
-   "beat": 2,
-   "at": 0.2,
-   "dur": 3.5,
-   "peak": 0.25
-  }
- ],
- "sound": [
-  {
-   "prompt": "lib",
-   "src": "../../long/01-yusuf/assets/sfx/992f69b875be.mp3",
-   "beat": 0,
-   "offset": 0,
-   "dur": 100,
-   "gain": -17,
-   "fade_in": 0.5,
-   "fade_out": 1.5
-  },
-  {
-   "prompt": "lib",
-   "src": "../03-cave/assets/sfx/03b5f68efefc.mp3",
-   "beat": 0,
-   "offset": 0.2,
-   "dur": 3,
-   "gain": -13,
-   "fade_in": 0.02,
-   "fade_out": 1
-  },
-  {
-   "prompt": "lib",
-   "src": "../../long/04-sulaiman/assets/sfx/93fa1b20e45f.mp3",
-   "beat": 1,
-   "offset": 0,
-   "dur": 8,
-   "gain": -13,
-   "fade_in": 0.5,
-   "fade_out": 1.5
-  },
-  {
-   "prompt": "lib",
-   "src": "../../long/04-sulaiman/assets/sfx/72cc4baec592.mp3",
-   "beat": 2,
-   "offset": -3.6,
-   "dur": 3.8,
-   "gain": -8,
-   "fade_in": 0.4,
-   "fade_out": 0.3
-  },
-  {
-   "prompt": "lib",
-   "src": "../../long/04-sulaiman/assets/sfx/f0b78dedaad6.mp3",
-   "beat": 2,
-   "offset": 0,
-   "dur": 4,
-   "gain": -7,
-   "fade_in": 0.02,
-   "fade_out": 1.5
-  },
-  {
-   "prompt": "lib",
-   "src": "../06-ant/assets/sfx/cabf6e6577de.mp3",
-   "beat": 2,
-   "offset": 0,
-   "dur": 30,
-   "gain": -13,
-   "fade_in": 1.0,
-   "fade_out": 1.5
-  }
- ],
- "beats": [
-  {
-   "text": "Think you can't carry this? One verse says you can.",
-   "ur": "لگتا ہے یہ بوجھ نہیں اٹھا سکتے؟ ایک آیت کہتی ہے: اٹھا سکتے ہیں",
-   "mood": {
-    "warm": 0.12,
-    "cool": 0
-   },
-   "hook": true,
-   "reveal": false
-  },
-  {
-   "text": "Heavier than you can bear?",
-   "ur": "برداشت سے زیادہ بھاری؟",
-   "mood": {
-    "warm": 0.12,
-    "cool": 0
-   }
-  },
-  {
-   "q": "2:286",
-   "ar_words": [
-    1,
-    6
-   ],
-   "en": "Allah does not charge a soul except [with that within] its capacity",
-   "ur_a": [
-    "اللہ کسی متنفس",
-    "بوجھ نہیں ڈالتا"
-   ],
-   "ref": "Al-Baqarah 2:286",
-   "mood": {
-    "warm": 0.12,
-    "cool": 0
-   },
-   "arabic": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ",
-   "translation": "“Allah does not charge a soul except [with that within] its capacity”",
-   "ur": "اللہ کسی متنفس پر اُس کی مقدرت سے بڑھ کر ذمہ داری کا بوجھ نہیں ڈالتا"
-  },
-  {
-   "text": "If He placed it on you, you can carry it.",
-   "ur": "اگر اس نے رکھا ہے، تو آپ اٹھا سکتے ہیں",
-   "size": 100,
-   "mood": {
-    "warm": 0.12,
-    "cool": 0
-   }
-  },
-  {
-   "text": "Our Lord, burden us not beyond our strength.",
-   "ur": "اے ہمارے رب! ہم پر طاقت سے زیادہ بوجھ نہ ڈال",
-   "follow": "Send this to someone who needs it",
-   "ref": "Al-Baqarah 2:286",
-   "mood": {
-    "warm": 0.12,
-    "cool": 0
-   },
-   "stay": true
-  }
- ],
- "word_captions": true,
- "vivid": true
+  "accent": "#f2b04a",
+  "embers": false,
+  "motes": 0.18,
+  "mote": "#f6dcae",
+  "flash": 0.0,
+  "bed_volume": 1.0,
+  "hold_end": 0.3,
+  "text_top": 300,
+  "text_bottom": 780,
+  "tr_size": 56,
+  "scene": "photos",
+  "photos": [
+    "assets/gen/s1.jpg",
+    "assets/gen/s2.jpg",
+    "assets/gen/s3.jpg",
+    "assets/gen/s4.jpg",
+    "assets/gen/s5.jpg"
+  ],
+  "push": 0.12,
+  "shot2": 4.5,
+  "transform": 2,
+  "bright": true,
+  "vivid": true,
+  "shakes": [
+    {
+      "beat": 0,
+      "at": 0.3,
+      "amp": 8,
+      "dur": 1.0
+    },
+    {
+      "beat": 2,
+      "at": 0.0,
+      "amp": 10,
+      "dur": 1.4
+    }
+  ],
+  "glows": [
+    {
+      "beat": 2,
+      "at": 0.1,
+      "dur": 3.0,
+      "peak": 0.25
+    },
+    {
+      "beat": 2,
+      "at": 0.2,
+      "dur": 3.5,
+      "peak": 0.25
+    }
+  ],
+  "sound": [
+    {
+      "prompt": "lib",
+      "src": "../../long/01-yusuf/assets/sfx/992f69b875be.mp3",
+      "beat": 0,
+      "offset": 0,
+      "dur": 100,
+      "gain": -17,
+      "fade_in": 0.5,
+      "fade_out": 1.5
+    },
+    {
+      "prompt": "lib",
+      "src": "../03-cave/assets/sfx/03b5f68efefc.mp3",
+      "beat": 0,
+      "offset": 0.2,
+      "dur": 3,
+      "gain": -13,
+      "fade_in": 0.02,
+      "fade_out": 1
+    },
+    {
+      "prompt": "lib",
+      "src": "../../long/04-sulaiman/assets/sfx/93fa1b20e45f.mp3",
+      "beat": 1,
+      "offset": 0,
+      "dur": 8,
+      "gain": -13,
+      "fade_in": 0.5,
+      "fade_out": 1.5
+    },
+    {
+      "prompt": "lib",
+      "src": "../../long/04-sulaiman/assets/sfx/72cc4baec592.mp3",
+      "beat": 2,
+      "offset": -3.6,
+      "dur": 3.8,
+      "gain": -8,
+      "fade_in": 0.4,
+      "fade_out": 0.3
+    },
+    {
+      "prompt": "lib",
+      "src": "../../long/04-sulaiman/assets/sfx/f0b78dedaad6.mp3",
+      "beat": 2,
+      "offset": 0,
+      "dur": 4,
+      "gain": -7,
+      "fade_in": 0.02,
+      "fade_out": 1.5
+    },
+    {
+      "prompt": "lib",
+      "src": "../06-ant/assets/sfx/cabf6e6577de.mp3",
+      "beat": 2,
+      "offset": 0,
+      "dur": 30,
+      "gain": -13,
+      "fade_in": 1.0,
+      "fade_out": 1.5
+    }
+  ],
+  "beats": [
+    {
+      "text": "Allah NEVER gives you more than you can carry.",
+      "ur": "اللہ آپ پر طاقت سے زیادہ بوجھ کبھی نہیں ڈالتا",
+      "mood": {
+        "warm": 0.12,
+        "cool": 0
+      },
+      "hook": true,
+      "reveal": false
+    },
+    {
+      "text": "Heavier than you can bear?",
+      "ur": "برداشت سے زیادہ بھاری؟",
+      "mood": {
+        "warm": 0.12,
+        "cool": 0
+      }
+    },
+    {
+      "q": "2:286",
+      "ar_words": [
+        1,
+        6
+      ],
+      "en": "Allah does not charge a soul except [with that within] its capacity",
+      "ur_a": [
+        "اللہ کسی متنفس",
+        "بوجھ نہیں ڈالتا"
+      ],
+      "ref": "Al-Baqarah 2:286",
+      "mood": {
+        "warm": 0.12,
+        "cool": 0
+      },
+      "arabic": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ",
+      "translation": "“Allah does not charge a soul except [with that within] its capacity”",
+      "ur": "اللہ کسی متنفس پر اُس کی مقدرت سے بڑھ کر ذمہ داری کا بوجھ نہیں ڈالتا"
+    },
+    {
+      "text": "If He placed it on you, you can carry it.",
+      "ur": "اگر اس نے رکھا ہے، تو آپ اٹھا سکتے ہیں",
+      "size": 100,
+      "mood": {
+        "warm": 0.12,
+        "cool": 0
+      }
+    },
+    {
+      "text": "Our Lord, burden us not beyond our strength.",
+      "ur": "اے ہمارے رب! ہم پر طاقت سے زیادہ بوجھ نہ ڈال",
+      "follow": "Send this to someone who needs it",
+      "ref": "Al-Baqarah 2:286",
+      "mood": {
+        "warm": 0.12,
+        "cool": 0
+      },
+      "stay": true
+    }
+  ]
 }
