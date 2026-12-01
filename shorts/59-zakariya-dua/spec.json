@@ -114,14 +114,15 @@
   ],
   "beats": [
     {
-      "text": "Never too late. Allah said: “It is easy for Me.”",
-      "ur": "کبھی دیر نہیں ہوتی۔ اللہ نے فرمایا: یہ میرے لیے آسان ہے",
+      "text": "He asked for a child when it seemed impossible.",
+      "ur": "انہوں نے اولاد مانگی جب یہ ناممکن لگتا تھا",
       "mood": {
         "warm": 0.12,
         "cool": 0
       },
       "hook": true,
-      "reveal": false
+      "reveal": false,
+      "split_hook": true
     },
     {
       "text": "Old. No child. One secret dua.",

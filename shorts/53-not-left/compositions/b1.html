@@ -5,17 +5,19 @@
       display: flex; flex-direction: column; justify-content: flex-start; gap: 20px; }
   </style>
   <div id="b1" data-composition-id="b1" data-width="1080" data-height="1920">
-    <div id="b1-wrap" class="clip" data-start="0" data-duration="3.81">
-      <div id="b1-txt" class="txt hook"><span class="w" id="b1-w0">Allah</span> <span class="w" id="b1-w1">swore</span> <span class="w" id="b1-w2">it:</span> <span class="w" id="b1-w3">He</span> <span class="w" id="b1-w4">has</span> <span class="w" id="b1-w5">NOT</span> <span class="w" id="b1-w6">left</span> <span class="w" id="b1-w7">you.</span></div>
-      <div id="b1-ur" class="ur" dir="rtl" lang="ur" data-layout-allow-overflow>اللہ نے قسم کھا کر کہا: اس نے آپ کو نہیں چھوڑا</div>
+    <div id="b1-wrap" class="clip" data-start="0" data-duration="5.57">
+      <div id="b1-txt" class="txt hook"><span class="w" id="b1-w0">A</span> <span class="w" id="b1-w1">woman</span> <span class="w" id="b1-w2">told</span> <span class="w" id="b1-w3">the</span> <span class="w" id="b1-w4">Prophet</span> <span class="w" id="b1-w5"><span class="saw">ﷺ</span>:</span> <span class="w" id="b1-w6">“Your</span> <span class="w" id="b1-w7">Lord</span> <span class="w" id="b1-w8">has</span> <span class="w" id="b1-w9">left</span> <span class="w" id="b1-w10">you.”</span></div>
+      <div id="b1-ur" class="ur" dir="rtl" lang="ur" data-layout-allow-overflow>ایک عورت نے نبی <span class="saw">ﷺ</span> سے کہا: آپ کے رب نے آپ کو چھوڑ دیا</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b1-txt", {scale: 1.18}, {scale: 1, duration: 0.35, ease: "back.out(2)"}, 0);
-    tl.fromTo("#b1 .hi", {textShadow: "0 0 0px rgba(0,0,0,0)"}, {textShadow: "0 0 28px var(--accent)", duration: 0.6, ease: "power1.out"}, 1.47);
+    tl.set("#b1-w6, #b1-w7, #b1-w8, #b1-w9, #b1-w10", {opacity: 0}, 0);
+    tl.fromTo("#b1-w6, #b1-w7, #b1-w8, #b1-w9, #b1-w10", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.25, stagger: 0.06, ease: "power2.out", immediateRender: false}, 2.44);
+    tl.fromTo("#b1 .hi", {textShadow: "0 0 0px rgba(0,0,0,0)"}, {textShadow: "0 0 28px var(--accent)", duration: 0.6, ease: "power1.out"}, 2.39);
     tl.fromTo("#b1-ur", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.35, ease: "power2.out"}, 0.15);
-    tl.fromTo("#b1-wrap", {opacity: 1}, {opacity: 0, duration: 0.22, ease: "power1.in"}, 3.57);
+    tl.fromTo("#b1-wrap", {opacity: 1}, {opacity: 0, duration: 0.22, ease: "power1.in"}, 5.33);
     window.__timelines["b1"] = tl;
   </script>
 </template>

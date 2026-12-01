@@ -115,17 +115,18 @@
   "beats": [
     {
       "hook": true,
-      "text": "Allah swore it: He has NOT left you.",
-      "ur": "اللہ نے قسم کھا کر کہا: اس نے آپ کو نہیں چھوڑا",
+      "text": "A woman told the Prophet ﷺ: “Your Lord has left you.”",
+      "ur": "ایک عورت نے نبی ﷺ سے کہا: آپ کے رب نے آپ کو چھوڑ دیا",
       "mood": {
         "warm": 0.2,
         "cool": 0
       },
-      "reveal": false
+      "reveal": false,
+      "split_hook": true
     },
     {
-      "text": "When revelation paused, a woman said: “Your Lord has left you.”",
-      "ur": "جب وحی رکی تو ایک عورت نے کہا: آپ کے رب نے آپ کو چھوڑ دیا",
+      "text": "The revelation had paused. Then Allah answered.",
+      "ur": "وحی رکی ہوئی تھی۔ پھر اللہ نے جواب دیا",
       "mood": {
         "warm": 0.12,
         "cool": 0

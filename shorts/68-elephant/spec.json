@@ -117,7 +117,8 @@
       "text": "Birds defeated an army of elephants.",
       "ur": "پرندوں نے ہاتھیوں کے لشکر کو شکست دی",
       "hook": true,
-      "reveal": false
+      "reveal": false,
+      "split_hook": true
     },
     {
       "text": "The companions of the elephant.",

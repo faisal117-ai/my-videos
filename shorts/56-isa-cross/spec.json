@@ -114,18 +114,19 @@
   ],
   "beats": [
     {
-      "text": "The Quran says Isa (AS) was NOT crucified.",
-      "ur": "قرآن کہتا ہے: عیسیٰؑ کو صلیب نہیں دی گئی",
+      "text": "“We killed the Messiah,” they said. Allah answered.",
+      "ur": "انہوں نے کہا: ہم نے مسیح کو قتل کیا۔ اللہ نے جواب دیا",
       "mood": {
         "warm": 0.12,
         "cool": 0
       },
       "hook": true,
-      "reveal": false
+      "reveal": false,
+      "split_hook": true
     },
     {
-      "text": "They claimed: “We killed the Messiah.”",
-      "ur": "انہوں نے دعویٰ کیا: ہم نے مسیح کو قتل کر دیا",
+      "text": "They meant Isa (AS).",
+      "ur": "ان کی مراد عیسیٰؑ تھے",
       "mood": {
         "warm": 0.12,
         "cool": 0

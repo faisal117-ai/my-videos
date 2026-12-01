@@ -114,10 +114,11 @@
   ],
   "beats": [
     {
-      "text": "Thrown in fire for ONE reason: their faith.",
-      "ur": "انہیں ایک ہی وجہ سے آگ میں ڈالا گیا: ایمان",
+      "text": "They were thrown in fire for ONE reason.",
+      "ur": "انہیں ایک ہی وجہ سے آگ میں ڈالا گیا",
       "hook": true,
-      "reveal": false
+      "reveal": false,
+      "split_hook": true
     },
     {
       "text": "The companions of the trench.",

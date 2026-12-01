@@ -114,14 +114,15 @@
   ],
   "beats": [
     {
-      "text": "Allah NEVER gives you more than you can carry.",
-      "ur": "اللہ آپ پر طاقت سے زیادہ بوجھ کبھی نہیں ڈالتا",
+      "text": "Allah made you ONE promise about your burdens.",
+      "ur": "اللہ نے آپ کے بوجھ کے بارے میں ایک وعدہ کیا",
       "mood": {
         "warm": 0.12,
         "cool": 0
       },
       "hook": true,
-      "reveal": false
+      "reveal": false,
+      "split_hook": true
     },
     {
       "text": "Heavier than you can bear?",
