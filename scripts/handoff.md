@@ -519,3 +519,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 52 approved by user, swapped into Metricool (new post id 449441961, Wed 2 Dec 10:00, cover 1000 ms).
 - 53 approved, swapped into Metricool (new post id 449451420, Wed 2 Dec 16:00). Recommended retitle (not applied): 'Feel Like Allah Left You? 🤍' (rule 29 test: no verse-number opening).
 - 58 also lengthened (26.4 → 31.8 s: 51:57 'free of all need' + 'every kind word'); re-rendering on lane 2.
+- 1 Dec 20:47 daily follow-up: 13:28 (iRcX0eGcyS0) + 2:186 (WMAd4bEAjho) published OK, both already in Comfort Shorts playlist; no film today; checklist sent.
