@@ -524,3 +524,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user: Badr UR title STAYS as is ('Ghazwa e Badr: 300 vs 1000 | Allah Ka Wada | Urdu/Hindi', Sun 13 Dec 19:00). Don't re-suggest.
 - 1 Dec 21:00 channel watch (user asked): subs 219 (+6), views +547/d. 1 Dec Shorts 385 (2:186, 15.6 % likes) / 366 (13:28) early; 30 Nov Shorts 276/365 — under median 704. Like rates rising 8 → 13–16 % while views fall = swipe problem (first frame), which the open-loop hooks from 2 Dec target. Ibrahim EN film 13 views/d after search retitle (others ~0). No action needed.
 - 1 Dec: user asked → 53 retitled 'Feel Like Allah Left You? 1 Verse Says No 🤍' (title.py 98/100 with cover 'A woman told'); Metricool post now 449646879.
+- 1 Dec: scheduled task trig_01Cjszbp4emYrZgK5r4V5Dnu fires 2 Dec 21:30 PKT: stayed-to-watch analysis of 52/53 (user asked; needs his Studio screenshot).
