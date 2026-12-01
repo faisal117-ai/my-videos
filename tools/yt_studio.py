@@ -116,3 +116,35 @@ if __name__ == "__main__":
 def raw(method, path, body=None):
     """For one-off calls from other scripts: api() with JSON body."""
     return api(method, path, body)
+
+
+def upload(path, title, description, tags, lang="en", privacy="private", publish_at=None, thumb=None):
+    """Resumable upload of a long video (user, 1 Dec: compilations too big for GitHub/Metricool). Uploads PRIVATE so the
+    user approves it in the YouTube app first (rule 8); publish_at (RFC3339) schedules it once approved."""
+    import os
+    status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
+    if publish_at:
+        status["publishAt"] = publish_at
+    meta = {"snippet": {"title": title, "description": description, "tags": tags, "categoryId": "27",
+                        "defaultLanguage": lang, "defaultAudioLanguage": lang}, "status": status}
+    size = os.path.getsize(path)
+    hdr = subprocess.run(["curl", "-s", "-D", "-", "-o", "/dev/null", "-X", "POST",
+                          "https://youtube.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                          "-H", f"Authorization: Bearer {access()}", "-H", "Content-Type: application/json; charset=UTF-8",
+                          "-H", f"X-Upload-Content-Length: {size}", "-H", "X-Upload-Content-Type: video/mp4",
+                          "-d", json.dumps(meta, ensure_ascii=False)], capture_output=True, text=True).stdout
+    loc = [l.split(":", 1)[1].strip() for l in hdr.splitlines() if l.lower().startswith("location:")]
+    if not loc:
+        sys.exit(f"upload start failed:\n{hdr[:800]}")
+    r = subprocess.run(["curl", "-s", "-X", "PUT", loc[0], "-H", f"Authorization: Bearer {access()}",
+                        "-H", "Content-Type: video/mp4", "--data-binary", f"@{path}"], capture_output=True, text=True).stdout
+    d = json.loads(r or "{}")
+    if "id" not in d:
+        sys.exit(f"upload failed: {r[:800]}")
+    vid = d["id"]
+    if thumb:
+        subprocess.run(["curl", "-s", "-X", "POST", f"https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+                        "-H", f"Authorization: Bearer {access()}", "-H", "Content-Type: image/jpeg", "--data-binary", f"@{thumb}"],
+                       capture_output=True, text=True)
+    print("UPLOADED", vid, d["status"].get("privacyStatus"))
+    return vid
