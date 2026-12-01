@@ -484,3 +484,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user asked about upcoming films in the channel description: description now lists only published films + a '⏳ Coming soon' line (Isa 5/6 Dec, Badr 12/13 Dec); the daily reminder moves each film into the published list the evening it goes live and keeps Coming soon current.
 - 1 Dec: user: DON'T retitle the November Shorts (keep their titles). Only films were retitled search-first.
 - 1 Dec: user clarified: published Shorts titles stay, but keep recommending (CLAUDE.md rule 25 fixed).
+- 1 Dec: user OK'd ('Do it') better descriptions for the November Shorts (titles untouched): playlist link as line 2, hashtags up to 12, +3 tags. 38 of 41 done before YouTube's daily quota ran out; tools/nov_shorts_desc.py (idempotent) finishes the rest at 13:15 PKT (send_later). The 3 Urdu Shorts are not in any playlist, so they're skipped.
