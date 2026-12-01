@@ -67,6 +67,11 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    descriptions, categories) I do myself with tools/yt_studio.py. Never make his email public.
    ASK HIM ANY TIME (user, 1 Dec): whenever a task, however small, needs something I can't do myself, tell him
    straight away with exact iPhone steps instead of skipping it or working around it.
+27. VIRAL PRODUCTION UPGRADES (user, 1 Dec, after the niche comparison): (a) AI VIDEO clips (image-to-video from our Gemini
+   stills, Atlas Cloud; cheapest = alibaba/wan-3.0 at $0.04/s) — 3–6 moving shots per film, 1 per Short, audio stripped
+   (no music); (b) PEOPLE in scenes: ordinary non-holy people (sailors, townspeople, enemy soldiers, families) acting,
+   holy figures still never; (c) DIALOGUE + a cast of second voices for non-holy speakers (rule 19 contrast).
+   NOT wanted: 2–3 min Shorts, a presenter face.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
