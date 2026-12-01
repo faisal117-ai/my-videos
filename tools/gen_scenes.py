@@ -54,9 +54,22 @@ FACE_STYLE = ("High-quality 3D animated feature film still, close to photoreal (
               "the top third simple (text sits there). ")
 
 
+# Rule 27 (user, 1 Dec: "images are close to cartoon"): scenes.json "look": "photoreal" swaps the animated-film look
+# for a real historical-drama film look (same people rules). Keep gemini-2.5-flash-image: gemini-3-pro-image turns 9:16 sideways.
+ANIM = "High-quality 3D animated feature film still, close to photoreal (modern big-studio animation look), rich detail, cinematic lighting and depth of field."
+PHOTO = ("Photorealistic cinematic film still from a big historical drama, shot on ARRI Alexa, 35mm lens, natural skin and "
+         "material texture, real light, shallow depth of field, rich detail.")
+PHOTO_FACE = ("Photorealistic cinematic close-up from a big historical drama, shot on ARRI Alexa, 50mm lens, natural skin texture, "
+              "real light, shallow depth of field. Vertical 9:16, the face in the lower two thirds, the top third simple (text sits there). ")
+
+
 def gen(d, cfg, k):
     face = k in cfg.get("face_keys", [])
-    txt = (FACE_STYLE + FACE_RULES if face else cfg["style"] + " " + RULES) + light(cfg, k) + cfg["scenes"][k]
+    real = cfg.get("look") == "photoreal"
+    style = cfg["style"].replace(ANIM, PHOTO) if real else cfg["style"]
+    if real and ANIM not in cfg["style"]:
+        style = PHOTO + " " + cfg["style"]
+    txt = ((PHOTO_FACE if real else FACE_STYLE) + FACE_RULES if face else style + " " + RULES) + light(cfg, k) + cfg["scenes"][k]
     body = {"contents": [{"parts": [{"text": txt}]}],
             "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": cfg.get("aspect", "9:16")}}}
     out = subprocess.run(["curl", "-sS", "-H", "x-goog-api-key: proxy-injected", "-H", "Content-Type: application/json",

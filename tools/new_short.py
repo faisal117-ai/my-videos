@@ -11,6 +11,7 @@ definition.json:
   "photos": ["s1", "c02a", ...],                        # one per beat (key of a scene or a crop)
   "scenes": {"style": "...", "scenes": {"s1": "prompt", ...}},     # optional: Gemini 9:16 stills
   "crops":  {"c02a": "long/04-sulaiman/assets/gen/c02a.jpg", ...}, # optional: centre-crop film stills to 9:16
+  "clips":  {"s1": "motion prompt"},                    # rule 27: Kling clip for these keys (make with tools/ai_clip.py)
   "pauses": {"7": 1.0},                                 # silence before these lines (turns)
   "shakes": [...], "glows": [...],                      # house-style effects (beat-based)
   "turn": 7, "hum": 9                                   # beat of the main turn (riser+boom) and where humming starts
@@ -75,7 +76,9 @@ def main():
         {"prompt": "lib", "src": "../06-ant/assets/sfx/cabf6e6577de.mp3", "beat": hum, "offset": 0, "dur": 30, "gain": -13, "fade_in": 1.0, "fade_out": 1.5}]
     spec = {"accent": "#f2b04a", "embers": False, "motes": 0.35, "mote": "#f6dcae", "flash": 0.0, "bed_volume": 1.0,
             "hold_end": D.get("hold_end", 0.3 if D.get("v2") else 1.2), "text_top": 300, "text_bottom": 780, "tr_size": 56, "scene": "photos",
-            "photos": [f"assets/gen/{p}.jpg" for p in D["photos"]],
+            # Rule 27: a key listed in "clips" uses its Kling clip assets/gen/<key>.mp4 once tools/ai_clip.py has made it.
+            "photos": [f"assets/gen/{p}.mp4" if p in D.get("clips", {}) and (d / f"assets/gen/{p}.mp4").exists()
+                       else f"assets/gen/{p}.jpg" for p in D["photos"]],
             **({"push": 0.12, "shot2": 4.5, "transform": turn, "bright": True} if D.get("v2") else {}),
             **({"calm_hook": True} if D.get("calm_hook") else {}),
             "shakes": D.get("shakes", [{"beat": 0, "at": 0.3, "amp": 8, "dur": 1.0}, {"beat": turn, "at": 0.0, "amp": 10, "dur": 1.4}]),

@@ -72,6 +72,10 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    (no music); (b) PEOPLE in scenes: ordinary non-holy people (sailors, townspeople, enemy soldiers, families) acting,
    holy figures still never; (c) DIALOGUE + a cast of second voices for non-holy speakers (rule 19 contrast).
    NOT wanted: 2–3 min Shorts, a presenter face.
+   DECIDED (user, 1 Dec): PHOTOREAL look (scenes.json "look": "photoreal"; tests/ai-video/cartoon-vs-real.mp4) + KLING 3.0 Turbo
+   (~$0.48 per 5-s 1080p clip), CHEAPER PLAN: one clip on the first picture of every STORY Short (def "clips") and 4 clips per
+   film (photo entry .mp4); comfort Shorts stay stills. Make clips with tools/ai_clip.py (still pushed to main first).
+   From the week of 14 Dec (8–13 Dec Shorts are already approved). Atlas balance: tell the user when under $5.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 

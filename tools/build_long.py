@@ -714,7 +714,16 @@ def photo_scene(t, L, E, D, photos, at, shakes=(), glows=()):
     css = """
     .§ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
     .§ph img { width: 100%; height: 100%; object-fit: cover; display: block; }"""
-    m = "".join(f'<div id="§ph{k}" class="§ph"><img src="{src}" alt=""></div>' for k, src in enumerate(photos))
+    # Rule 27 (1 Dec): a photo entry ending in .mp4 is an AI video clip (Kling): it plays muted from its shot.
+    _st = [0.0 if k == 0 else max(L[a] - 0.6, 0.1) for k, a in enumerate(at)]
+    def _layer(k, src):
+        if not src.endswith(".mp4"):
+            return f'<div id="§ph{k}" class="§ph"><img src="{src}" alt=""></div>'
+        e = _st[k + 1] + 1.4 if k + 1 < len(_st) else D
+        return (f'<div id="§ph{k}" class="§ph"><video class="clip" src="{src}" muted playsinline data-start="{_st[k]:.2f}" '
+                f'data-duration="{max(e - _st[k], 1):.2f}" data-track-index="{20 + k}" data-volume="0" '
+                f'style="width:100%;height:100%;object-fit:cover;display:block"></video></div>')
+    m = "".join(_layer(k, src) for k, src in enumerate(photos))
     # House style (20 Nov): a shake before each turn and a warm light bloom that grows at each turn.
     # Chapter spec: "shakes": [{"line", "at", "amp", "dur"}], "glows": [{"line", "at", "dur", "peak"}].
     if shakes or glows:
