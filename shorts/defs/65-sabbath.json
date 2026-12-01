@@ -1,7 +1,7 @@
 {
  "id": "65-sabbath",
  "lines": [
-  "Cheat a test from Allah, and you still fail it.",
+  "A town found a trick around Allah's test.",
   "A town of Bani Israil by the sea was forbidden to fish on the Sabbath.",
   "And their fish came to them openly on their Sabbath, and on the other days, they did not come.",
   "They found a trick around the law. And Allah said to them: Be apes, despised.",
@@ -9,10 +9,11 @@
  ],
  "beats": [
   {
-   "text": "Cheat a test from Allah, and you still fail it.",
-   "ur": "اللہ کے امتحان میں دھوکا؟ پھر بھی ناکامی",
+   "text": "A town found a trick around Allah's test.",
+   "ur": "ایک بستی نے اللہ کے امتحان کا حیلہ نکالا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "No fishing on the Sabbath.",

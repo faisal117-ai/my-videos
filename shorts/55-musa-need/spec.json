@@ -120,7 +120,8 @@
     "warm": 0.2,
     "cool": 0
    },
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "Musa (AS) fled Egypt with nothing.",

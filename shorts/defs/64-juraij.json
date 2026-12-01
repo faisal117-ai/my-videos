@@ -12,7 +12,8 @@
    "text": "Ignore your mother once. Watch what her dua did.",
    "ur": "ماں کو ایک بار نظرانداز کیا۔ دیکھیں ان کی دعا نے کیا کیا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "His mother called. He kept praying.",

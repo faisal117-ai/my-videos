@@ -21,6 +21,7 @@
  "shot2": 4.5,
  "transform": 2,
  "bright": true,
+ "vivid": true,
  "shakes": [
   {
    "beat": 0,
@@ -113,10 +114,11 @@
  ],
  "beats": [
   {
-   "text": "Your prayer is judged before anything else you did.",
-   "ur": "آپ کی نماز کا حساب سب سے پہلے ہو گا",
+   "text": "The first question on Judgement Day isn't about money.",
+   "ur": "قیامت کے دن پہلا سوال پیسے کے بارے میں نہیں ہوگا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "The first deed judged: the prayer.",
@@ -139,6 +141,5 @@
    "follow": "Send this to someone who needs it",
    "stay": true
   }
- ],
- "vivid": true
+ ]
 }

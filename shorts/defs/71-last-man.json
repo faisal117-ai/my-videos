@@ -1,7 +1,7 @@
 {
  "id": "71-last-man",
  "lines": [
-  "Even the last one into Jannah gets ten worlds. You?",
+  "The last man into Jannah thinks it is full.",
   "The last man comes out of the Fire, crawling, after everyone else is gone. Allah tells him: Go, enter Jannah.",
   "He goes, comes back, and says: My Lord, I found it full.",
   "And Allah says: You will have the like of the world, and ten times more.",
@@ -9,10 +9,11 @@
  ],
  "beats": [
   {
-   "text": "Even the last one into Jannah gets ten worlds. You?",
-   "ur": "جنت میں جانے والا آخری شخص بھی دس دنیائیں پائے گا",
+   "text": "The last man into Jannah thinks it's full.",
+   "ur": "جنت میں جانے والا آخری شخص سمجھتا ہے وہ بھری ہوئی ہے",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "“Go, enter Jannah.”",

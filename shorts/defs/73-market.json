@@ -1,22 +1,23 @@
 {
  "id": "73-market",
  "lines": [
-  "Every Friday in Jannah, you'll be more beautiful.",
-  "The Prophet, peace be upon him, said: in Jannah there is a market they come to every Friday.",
+  "There is a market in Jannah. It opens every Friday.",
+  "The Prophet, peace be upon him, told us what happens there.",
   "A wind blows over their faces and clothes, and they grow more beautiful.",
   "They return home, and their families say: By Allah, you've grown more beautiful. And they say: by Allah, so have you.",
   "Make your Fridays count here. Send this to someone who needs it."
  ],
  "beats": [
   {
-   "text": "Every Friday in Jannah, you'll be more beautiful.",
-   "ur": "جنت میں ہر جمعہ آپ اور خوبصورت ہو جائیں گے",
+   "text": "There's a market in Jannah. It opens every Friday.",
+   "ur": "جنت میں ایک بازار ہے، جو ہر جمعہ کھلتا ہے",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
-   "text": "A market, every Friday.",
-   "ur": "ہر جمعہ ایک بازار",
+   "text": "What happens there?",
+   "ur": "وہاں کیا ہوتا ہے؟",
    "ref": "Sahih Muslim 2833"
   },
   {

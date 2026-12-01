@@ -116,7 +116,8 @@
    "text": "You want a sign? They got one and killed it.",
    "ur": "نشانی چاہیے؟ انہیں ملی، اور انہوں نے اسے مار ڈالا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "The she-camel of Allah.",

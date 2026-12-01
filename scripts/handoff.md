@@ -510,3 +510,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Dec: user: do NOT rewrite the hooks of the 24 scheduled Shorts; colour only. Rule 32 from the next new Shorts.
 - 1 Dec: user: 'amend all' → rule-32 hooks rewritten on the 14 soft-hook scheduled Shorts (53 54 56 57 58 59 60 61 62 63 68 69 70 72), re-voiced (Adam kept on 53) + vivid; other 10 keep hooks (already claims) with colour-only re-render. Renders next; then approval + swap of all 24.
 - 1 Dec: YouTube's own analysis of 2:186 (21.4 % stayed): answer given in first 3 s + whole hook readable at once. Fixed: open-loop hooks (answer withheld) on the 14 scheduled Shorts + build_short 'split_hook' (2-beat hook reveal synced to voice). Rule 32 updated. Rendering 14.
+- 1 Dec: same fix checked on the other 10: openings rewritten (answer was given up front) on 65 66 71 73 75; split_hook added to all 10 (52 55 64 67 74 keep their words). Rendering in batches c/d.

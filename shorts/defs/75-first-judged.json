@@ -1,7 +1,7 @@
 {
  "id": "75-first-judged",
  "lines": [
-  "Your prayer is judged before anything else you did.",
+  "The first question on Judgement Day isn't about money.",
   "The Prophet, peace be upon him, said: the first deed a servant will be judged for on the Day of Resurrection is the prayer.",
   "If it is sound, he has succeeded. If it is lacking, he has lost.",
   "And if something is missing, Allah will say: see if My servant has any voluntary prayers, to complete it.",
@@ -9,10 +9,11 @@
  ],
  "beats": [
   {
-   "text": "Your prayer is judged before anything else you did.",
-   "ur": "آپ کی نماز کا حساب سب سے پہلے ہو گا",
+   "text": "The first question on Judgement Day isn't about money.",
+   "ur": "قیامت کے دن پہلا سوال پیسے کے بارے میں نہیں ہوگا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "The first deed judged: the prayer.",

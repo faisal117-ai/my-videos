@@ -21,6 +21,7 @@
  "shot2": 4.5,
  "transform": 2,
  "bright": true,
+ "vivid": true,
  "shakes": [
   {
    "beat": 0,
@@ -113,10 +114,11 @@
  ],
  "beats": [
   {
-   "text": "Even the last one into Jannah gets ten worlds. You?",
-   "ur": "جنت میں جانے والا آخری شخص بھی دس دنیائیں پائے گا",
+   "text": "The last man into Jannah thinks it's full.",
+   "ur": "جنت میں جانے والا آخری شخص سمجھتا ہے وہ بھری ہوئی ہے",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "“Go, enter Jannah.”",
@@ -139,6 +141,5 @@
    "follow": "Send this to someone who needs it",
    "stay": true
   }
- ],
- "vivid": true
+ ]
 }

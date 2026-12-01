@@ -21,6 +21,7 @@
  "shot2": 4.5,
  "transform": 2,
  "bright": true,
+ "vivid": true,
  "shakes": [
   {
    "beat": 0,
@@ -113,14 +114,15 @@
  ],
  "beats": [
   {
-   "text": "Every Friday in Jannah, you'll be more beautiful.",
-   "ur": "جنت میں ہر جمعہ آپ اور خوبصورت ہو جائیں گے",
+   "text": "There's a market in Jannah. It opens every Friday.",
+   "ur": "جنت میں ایک بازار ہے، جو ہر جمعہ کھلتا ہے",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
-   "text": "A market, every Friday.",
-   "ur": "ہر جمعہ ایک بازار",
+   "text": "What happens there?",
+   "ur": "وہاں کیا ہوتا ہے؟",
    "ref": "Sahih Muslim 2833"
   },
   {
@@ -139,6 +141,5 @@
    "follow": "Send this to someone who needs it",
    "stay": true
   }
- ],
- "vivid": true
+ ]
 }

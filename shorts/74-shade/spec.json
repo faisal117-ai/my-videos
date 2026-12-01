@@ -116,7 +116,8 @@
    "text": "When the sun is a mile away, you could be shaded.",
    "ur": "جب سورج ایک میل پر ہو گا، آپ سائے میں ہو سکتے ہیں",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "A just leader. A young worshipper. A heart in the mosque.",
