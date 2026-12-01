@@ -1,7 +1,7 @@
 {
  "id": "61-burden-2286",
  "lines": [
-  "Allah never gives you more than you can carry.",
+  "Allah made you one promise about your burdens.",
   "When life feels heavier than you can bear, Allah made you this promise:",
   "Allah does not charge a soul except with that within its capacity.",
   "If He placed it on you, you can carry it.",
@@ -9,14 +9,15 @@
  ],
  "beats": [
   {
-   "text": "Allah NEVER gives you more than you can carry.",
-   "ur": "اللہ آپ پر طاقت سے زیادہ بوجھ کبھی نہیں ڈالتا",
+   "text": "Allah made you ONE promise about your burdens.",
+   "ur": "اللہ نے آپ کے بوجھ کے بارے میں ایک وعدہ کیا",
    "mood": {
     "warm": 0.12,
     "cool": 0
    },
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "Heavier than you can bear?",

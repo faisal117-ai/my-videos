@@ -119,6 +119,19 @@ def beat_html(i: int, beat: dict, dur: float, spoken: float, accent: str) -> str
             if beat.get("hook"):
                 # Every word is readable on frame 0 and lands with a punch in the first half second.
                 js.append(f'tl.fromTo("#{bid}-txt", {{scale: 1.18}}, {{scale: 1, duration: 0.35, ease: "back.out(2)"}}, 0);')
+                # YouTube's own advice (1 Dec): don't let viewers read the whole hook in one second. With beat
+                # "split_hook", the words after the first sentence break appear when the voice reaches them.
+                if beat.get("split_hook"):
+                    import re as _re2
+                    toks = beat["text"].split()
+                    k = next((j + 1 for j, t in enumerate(toks[:-1]) if _re2.search(r"[.?!:…]$|[.?!:…][”\"]$", t)), None)
+                    if k:
+                        before = len(" ".join(toks[:k])); total = len(" ".join(toks))
+                        t2 = max(0.6, spoken * before / max(total, 1))
+                        sel = ", ".join(f"#{bid}-w{j}" for j in range(k, n))
+                        js.append(f'tl.set("{sel}", {{opacity: 0}}, 0);')
+                        js.append(f'tl.fromTo("{sel}", {{opacity: 0, y: 14}}, {{opacity: 1, y: 0, duration: 0.25, stagger: 0.06, '
+                                  f'ease: "power2.out", immediateRender: false}}, {t2:.2f});')
             else:
                 js.append(f'tl.fromTo("#{bid}-txt", {{scale: 1}}, {{scale: 1.04, duration: {dur:.2f}, ease: "none"}}, 0);')
             if beat.get("sub"):

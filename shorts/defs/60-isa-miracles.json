@@ -16,7 +16,8 @@
     "cool": 0
    },
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "A bird… shaped from clay.",

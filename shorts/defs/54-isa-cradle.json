@@ -1,7 +1,7 @@
 {
  "id": "54-isa-cradle",
  "lines": [
-  "A newborn's first words were: I am the servant of Allah.",
+  "They said a baby can't speak. Then he did.",
   "Maryam, alayhas salaam, pointed to her baby. They said: how can we speak to a child in the cradle?",
   "Isa, alayhis salaam, said: Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet.",
   "His first words: I am Allah's servant.",
@@ -10,13 +10,14 @@
  "beats": [
   {
    "hook": true,
-   "text": "A newborn's first words: “I am Allah's servant.”",
-   "ur": "ایک نومولود کے پہلے الفاظ: میں اللہ کا بندہ ہوں",
+   "text": "They said a baby can't speak. Then he did.",
+   "ur": "انہوں نے کہا بچہ کیسے بولے گا؟ پھر وہ بول پڑا",
    "mood": {
     "warm": 0.2,
     "cool": 0
    },
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "q": "19:29",

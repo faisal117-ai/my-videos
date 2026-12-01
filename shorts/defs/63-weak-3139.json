@@ -1,7 +1,7 @@
 {
  "id": "63-weak-3139",
  "lines": [
-  "Allah told the believers: do not grieve.",
+  "After their worst day, Allah told them two things.",
   "After the painful day of Uhud, when the believers were hurt and grieving, Allah sent this:",
   "So do not weaken and do not grieve, and you will be superior if you are true believers.",
   "Do not weaken. Do not grieve.",
@@ -9,14 +9,15 @@
  ],
  "beats": [
   {
-   "text": "Allah told the believers: do NOT grieve.",
-   "ur": "اللہ نے مومنوں سے فرمایا: غم نہ کرو",
+   "text": "After their worst day, Allah told them TWO things.",
+   "ur": "ان کے سب سے مشکل دن کے بعد اللہ نے انہیں دو باتیں کہیں",
    "mood": {
     "warm": 0.12,
     "cool": 0
    },
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "After Uhud: hurt and grieving.",

@@ -96,7 +96,10 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    states a contradiction ("Allah never said ease comes AFTER hardship…", key word highlighted), never a soft question or a
    calm picture alone; then the common belief / struggle → the verse card → a payoff that answers the claim exactly → the
    ending. The picture under the hook can be anything that fits (dark is fine); the claim stops the swipe. Every claim must
-   be exactly true to the Quran / sahih source — never exaggerated for effect.
+   be exactly true to the Quran / sahih source — never exaggerated for effect. OPEN A LOOP, DON'T CLOSE IT (YouTube Studio's own
+   analysis of 2:186, 1 Dec: "the opening asks and answers in 3 s, so there's no reason to stay"): the hook withholds the answer
+   until the verse card (~9–13 s), and with beat "split_hook" the words after the first sentence break appear only when the
+   voice reaches them (never the whole hook readable in one second).
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 

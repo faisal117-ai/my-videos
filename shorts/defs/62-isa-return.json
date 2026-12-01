@@ -1,7 +1,7 @@
 {
  "id": "62-isa-return",
  "lines": [
-  "Isa, alayhis salaam, is coming back, as a just ruler.",
+  "Isa, alayhis salaam, will return. Then one act will be worth more than the world.",
   "Allah says: Rather, Allah raised him up to Himself.",
   "The Prophet Muhammad, peace be upon him, said: the son of Maryam will come down among you as a just ruler.",
   "And one prostration to Allah will be better than the whole world.",
@@ -9,14 +9,15 @@
  ],
  "beats": [
   {
-   "text": "Isa (AS) is coming back, as a just ruler.",
-   "ur": "عیسیٰؑ واپس آئیں گے، ایک عادل حاکم بن کر",
+   "text": "Isa (AS) will return. Then ONE act will beat the world.",
+   "ur": "عیسیٰؑ واپس آئیں گے۔ تب ایک عمل دنیا سے بہتر ہوگا",
    "mood": {
     "warm": 0.12,
     "cool": 0
    },
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "q": "4:158",

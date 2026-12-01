@@ -1,7 +1,7 @@
 {
  "id": "57-hope-yaqub",
  "lines": [
-  "Allah says losing hope is not for believers.",
+  "Allah says only one kind of people lose hope.",
   "Prophet Yaqub, alayhis salaam, lost Yusuf, alayhis salaam, for years, then another son. He told his sons:",
   "Despair not of relief from Allah. No one despairs of it except the disbelieving people.",
   "And Allah gave both sons back to him.",
@@ -9,14 +9,15 @@
  ],
  "beats": [
   {
-   "text": "Allah says losing hope is NOT for believers.",
-   "ur": "اللہ فرماتا ہے: مایوسی مومنوں کا کام نہیں",
+   "text": "Allah says only ONE kind of people lose hope.",
+   "ur": "اللہ فرماتا ہے: صرف ایک قسم کے لوگ مایوس ہوتے ہیں",
    "mood": {
     "warm": 0.12,
     "cool": 0
    },
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "A father lost two sons… and still hoped.",

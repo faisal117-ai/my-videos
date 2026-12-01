@@ -1,7 +1,7 @@
 {
  "id": "69-trench",
  "lines": [
-  "They were thrown in fire for one reason: their faith.",
+  "They were thrown in fire for one reason.",
   "They dug a trench, filled it with fire, and sat by it, watching what they did to the believers.",
   "And they resented them not except because they believed in Allah, the Exalted in Might, the Praiseworthy.",
   "The believers did not turn back. And Allah says: that is the great attainment.",
@@ -9,10 +9,11 @@
  ],
  "beats": [
   {
-   "text": "Thrown in fire for ONE reason: their faith.",
-   "ur": "انہیں ایک ہی وجہ سے آگ میں ڈالا گیا: ایمان",
+   "text": "They were thrown in fire for ONE reason.",
+   "ur": "انہیں ایک ہی وجہ سے آگ میں ڈالا گیا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "The companions of the trench.",

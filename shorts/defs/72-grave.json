@@ -12,7 +12,8 @@
    "text": "Your grave will ask you 3 questions.",
    "ur": "قبر میں آپ سے تین سوال پوچھے جائیں گے",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "Who is your Lord? Your religion? This man?",

@@ -12,7 +12,8 @@
    "text": "No eye has EVER seen what Allah has prepared.",
    "ur": "اللہ نے جو تیار کیا ہے وہ کسی آنکھ نے نہیں دیکھا",
    "hook": true,
-   "reveal": false
+   "reveal": false,
+   "split_hook": true
   },
   {
    "text": "No eye has seen. No ear has heard.",
