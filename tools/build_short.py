@@ -1722,6 +1722,12 @@ def photos_scene(spec, beats, total):
                     f'data-start="{b["start"]:.2f}" data-duration="{b["dur"] + 0.6:.2f}" data-track-index="{3 + i}" data-volume="0" '
                     f'style="width:100%;height:100%;object-fit:cover;display:block"></video></div>')
         return f'<div id="ph{i}" class="ph"><img src="{src}" alt=""></div>'
+    if spec.get("vivid"):  # user 1 Dec: top Shorts are ~25 % more saturated, ~20 % more contrast than ours
+        css += """
+    .ph img, .ph video { filter: saturate(1.33) contrast(1.15) brightness(1.02) !important; }
+    #phshade { background: linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.18) 22%, rgba(0,0,0,0.0) 38%,
+      rgba(0,0,0,0) 88%, rgba(0,0,0,0.18) 100%) !important; }
+"""
     layers = "".join(layer(i) for i in range(len(beats)))
     if spec.get("shot2"):  # second (closer) shot layers, origin low-centre where the subject usually is
         layers += "".join(f'<div id="ph{i}b" class="ph" style="transform-origin:50% 68%"><img src="{photos[i]}" alt=""></div>'

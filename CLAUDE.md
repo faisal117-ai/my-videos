@@ -87,6 +87,10 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 30. NO FILLER OPENINGS (user's Studio insight on 13:28, 1 Dec: 55 %+ completion but low stayed-to-watch): never end a hook with
    "Listen.", "Say this.", "Here's what…"; the hook itself carries the struggle + the tension ("Feel like Allah left you?
    Allah answered that exact fear."). Comfort Shorts blend the reflection with a quick real moment / sahih context.
+31. VIVID COLOUR (user, 1 Dec: "our Shorts are too light colour"; measured: top channels 39 % saturation / contrast 60 vs
+   ours 30 % / 48): every NEW Short gets the vivid grade (spec "vivid": saturate 1.33, contrast 1.15, lighter shade,
+   half the motes; new_short.py default) and Gemini prompts ask for vivid rich colours and strong contrast. Already-approved
+   Shorts are not rebuilt for this. Def "vivid": false switches it off for a script that needs a soft look.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 

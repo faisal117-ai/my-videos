@@ -9,8 +9,8 @@ RULES = ("Ordinary people only; no prophets, no religious or holy figures, no ha
          "focus, no close-up portraits. No text, no letters, no writing, no logos. ")
 MODEL = "gemini-2.5-flash-image"
 # Shorts rule (user 25 Nov 2026): daylight pictures, no sunset/brown cast. scenes.json "light": "day" (default) | "free"
-DAY = ("Lighting: bright clear late-morning daylight, light-blue sky, neutral white sunlight, true natural colours; "
-       "no sunset, no golden hour, no orange or brown cast, no dark interiors (rooms lit by morning sun). ")
+DAY = ("Lighting: bright clear late-morning daylight, deep blue sky, crisp sunlight, vivid rich saturated colours and strong "
+       "contrast like a high-end film; no sunset haze, no orange or brown cast over everything, no washed-out pastel look. ")
 DAWN = ("Lighting: a real sunrise at the moment of hope: a bright gold sun rising over a deep blue sky, clean light, "
         "crisp true colours; no brown haze. ")
 

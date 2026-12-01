@@ -81,6 +81,8 @@ def main():
                        else f"assets/gen/{p}.jpg" for p in D["photos"]],
             **({"push": 0.12, "shot2": 4.5, "transform": turn, "bright": True} if D.get("v2") else {}),
             **({"calm_hook": True} if D.get("calm_hook") else {}),
+            # User 1 Dec: new Shorts get the vivid grade and half the floating specks (less haze); old defs keep theirs.
+            **({"vivid": True, "motes": 0.18} if D.get("vivid", True) else {}),
             "shakes": D.get("shakes", [{"beat": 0, "at": 0.3, "amp": 8, "dur": 1.0}, {"beat": turn, "at": 0.0, "amp": 10, "dur": 1.4}]),
             "glows": D.get("glows", [{"beat": turn, "at": 0.1, "dur": 3.0, "peak": 0.6}, {"beat": hum, "at": 0.2, "dur": 3.5, "peak": 0.85}]),
             "sound": D.get("sound", sound), "beats": D["beats"]}
