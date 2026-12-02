@@ -541,3 +541,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 2 Dec 17:20 (user: 'hope you haven't drawn any conclusion'): ALL 2 Dec explanations above (repeated Ibrahim topic, bulk edits, new renders, 'engaged rate fails the seed test') are UNCONFIRMED HYPOTHESES, not findings. Nothing was changed because of them: no rule, no CLAUDE.md line, no schedule, no video, no metadata. Decide only after the peak hours / more data, with the user.
 - 2 Dec 17:25 (user): removed the 'API views lag Studio' lesson line; no standing rule from it.
 - 2 Dec 17:16 (user): evening Short got the boost; morning King Short still not. API: 53 45 views / 2 likes, 52 13 / 4. No conclusions (user).
+- 2 Dec 19:00 numbers sent (no verdict).
