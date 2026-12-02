@@ -536,3 +536,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 2 Dec: category check (last 20 uploads each): miracleofislamm 218k Education 18/20 · DeenStoriesTV 237k Education 16/20 · OnePathNetwork 2.06M Education 20/20 · sakeenainstitute 21.6k People&Blogs 13/Education 7 · ReallyMaktoob 1.98M People&Blogs 20/20. Keep Education (27).
 - 2 Dec 13:24 daily watch: subs 223 (+4), views +1,995/d. 1 Dec Shorts 856 / 746 (≈ median 746). 52 King still 5 views (API) — already with user, check 15:30. Films ~0–4/d (Ibrahim EN back to 2/d). Nothing new actionable.
 - 2 Dec 15:30 check: King Short still held (API 5, Studio 14 at 14:35; feed 7 vs ~190 usual; avg viewed 105.6 %). Hypothesis: 4 Ibrahim Shorts in 6 days. 16:00 Short = control; check scheduled 19:00 (trig_012DW2JKrfqaZSyEik4dCUjH). User agreed to post 16:00 on time.
+- 2 Dec 16:03: 53 published OK as esEddC020eg (Metricool showed 'publishing' at 16:00–16:03, normal 2–5 min upload delay).
