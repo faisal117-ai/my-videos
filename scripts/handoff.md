@@ -542,3 +542,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 2 Dec 17:25 (user): removed the 'API views lag Studio' lesson line; no standing rule from it.
 - 2 Dec 17:16 (user): evening Short got the boost; morning King Short still not. API: 53 45 views / 2 likes, 52 13 / 4. No conclusions (user).
 - 2 Dec 19:00 numbers sent (no verdict).
+- 2 Dec 20:48 daily follow-up: 52 King (uRGzbr4-gYE) → psh, 53 (esEddC020eg) → csh; both published OK; checklist sent.
