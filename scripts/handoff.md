@@ -543,3 +543,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 2 Dec 17:16 (user): evening Short got the boost; morning King Short still not. API: 53 45 views / 2 likes, 52 13 / 4. No conclusions (user).
 - 2 Dec 19:00 numbers sent (no verdict).
 - 2 Dec 20:48 daily follow-up: 52 King (uRGzbr4-gYE) → psh, 53 (esEddC020eg) → csh; both published OK; checklist sent.
+- 3 Dec 09:15 morning reading (after peak hours): 'Feel Like Allah Left You?' 670 views / 60 likes (9 %) in 17 h — normal pace, ahead of 'How Close' (856 after 2 days). King 40 / 6 after 23 h — still held. Subs 226 (+3 overnight). Thu 54 (10:00) and 55 (16:00) pending in Metricool. Analytics API has no 2 Dec data yet (2-day lag). No changes made.
