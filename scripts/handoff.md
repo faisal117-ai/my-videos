@@ -547,3 +547,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 3 Dec 11:30 (user: morning Shorts stalling): Isa cradle (-9WbDvrpvjc) 23 views / 3 likes at 1.5 h; King 40 after 30 h; evening 53 670. Both stalled = 10:00 prophet-story Shorts in new render (Callum); working = 16:00 comfort (Adam). Earlier 10:00 story Shorts (28–29 Nov, old render) reached 680–900. No change made; asked user for Isa Reach screenshot.
 - 3 Dec 13:07 recheck: Isa cradle 100 views / 15 likes at ~3 h (picking up; King had 14 at 4.5 h). King 40. Evening 53 670 (API count not refreshed).
 - 3 Dec 13:24 daily watch: subs 229 (+6), views +966/d; 53 +670, Isa cradle +125, King +36. Analytics up to 1 Dec only. Nothing new actionable (user following live).
+- 3 Dec: Isa cradle (-9WbDvrpvjc) added to psh early (user asked about playlists). Playlists: psh 35, hsh 30, csh 21.
