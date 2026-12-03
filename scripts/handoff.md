@@ -544,3 +544,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 2 Dec 19:00 numbers sent (no verdict).
 - 2 Dec 20:48 daily follow-up: 52 King (uRGzbr4-gYE) → psh, 53 (esEddC020eg) → csh; both published OK; checklist sent.
 - 3 Dec 09:15 morning reading (after peak hours): 'Feel Like Allah Left You?' 670 views / 60 likes (9 %) in 17 h — normal pace, ahead of 'How Close' (856 after 2 days). King 40 / 6 after 23 h — still held. Subs 226 (+3 overnight). Thu 54 (10:00) and 55 (16:00) pending in Metricool. Analytics API has no 2 Dec data yet (2-day lag). No changes made.
+- 3 Dec 11:30 (user: morning Shorts stalling): Isa cradle (-9WbDvrpvjc) 23 views / 3 likes at 1.5 h; King 40 after 30 h; evening 53 670. Both stalled = 10:00 prophet-story Shorts in new render (Callum); working = 16:00 comfort (Adam). Earlier 10:00 story Shorts (28–29 Nov, old render) reached 680–900. No change made; asked user for Isa Reach screenshot.
