@@ -549,3 +549,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 3 Dec 13:24 daily watch: subs 229 (+6), views +966/d; 53 +670, Isa cradle +125, King +36. Analytics up to 1 Dec only. Nothing new actionable (user following live).
 - 3 Dec: Isa cradle (-9WbDvrpvjc) added to psh early (user asked about playlists). Playlists: psh 35, hsh 30, csh 21.
 - 3 Dec (user): keep Metricool for now (still has paid balance). Option for later: move Shorts/films to direct YouTube scheduling (yt_studio.upload, publishAt); only loss = first comment (no comment scope via device sign-in) → user pastes it. Ask again when the Metricool balance is ending.
+- 3 Dec 20:48 daily follow-up: Isa cradle (-9WbDvrpvjc, psh) + Musa dua (u5P59_2jYjk → csh) published OK; checklist sent.
