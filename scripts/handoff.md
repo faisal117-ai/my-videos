@@ -552,3 +552,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 3 Dec 20:48 daily follow-up: Isa cradle (-9WbDvrpvjc, psh) + Musa dua (u5P59_2jYjk → csh) published OK; checklist sent.
 - 4 Dec 02:00 analysis (user asked): subs 237 (219 on 1 Dec → +18 in 2.5 days). Shorts (public): How Close 1,035/112 · Calm 848 · Feel Like Allah Left You 684 · Isa cradle 277/39 · Musa dua 269/43 · King 40. Analytics (to 1–2 Dec): How Close 7 subs (8.2/1k), engaged 27 %, 56 % viewed; Calm 3 subs, engaged 31 %, 75 % viewed. Like rates 14–16 % on the 3 Dec Shorts. No changes.
 - 4 Dec (user): 'Adam Dark is more likeable' (Shorts voice test). Asked him: new Shorts in Adam Dark from the next batch, and/or re-voice the scheduled ones (4–13 Dec)? Pending.
+- 4 Dec (user): Adam Dark for NEW Shorts; scheduled ones (to 13 Dec) stay Callum. CLAUDE.md rule 22 + rules line, scripts/voice.md and tools/new_short.py default voice updated.

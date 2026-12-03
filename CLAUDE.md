@@ -48,7 +48,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    (d) tests: one-word centre captions, longer story descriptions with search keywords + 10–15 hashtags, a long video at 20:00 PKT.
    Never: invented 'true' modern stories, fake news-style titles, unsourced details.
 22. VOICES (user, 30 Nov): FILMS and short movies are narrated by ADAM DARK ("Adam - American, Dark and Tough",
-   IRHApOXLvnW57QJPQH2P, eleven_multilingual_v2, stability 0.45, style 0.35); SHORTS stay CALLUM. Chosen after a head-to-head
+   IRHApOXLvnW57QJPQH2P, eleven_multilingual_v2, stability 0.45, style 0.35). SHORTS: ADAM DARK for every NEW Short (user, 4 Dec: "Adam Dark for new Shorts, leave scheduled ones"; test: Adam Shorts 1,035 views/7 subs and 684 vs Callum 848/3); the Shorts already scheduled to 13 Dec keep Callum. Chosen after a head-to-head
    with @miracleofislamm's narrator. Second voices must contrast with Adam (e.g. Bill for older men).
    TEST (user, 30 Nov): 2 Shorts THIS week in Adam Dark, both evening slots: Tue 1 Dec 16:00 (2:186, 50-near-comfort) and
    Wed 2 Dec 16:00 (93:3, 53-not-left); all others Callum. Compare stayed-to-watch / avg % viewed at the Friday review.
@@ -132,7 +132,7 @@ Skills that have nothing to do with videos (keyboard shortcuts, config, code rev
 - Shorts 30–45 s, no fixed target inside (rule 3; never over 45 s; user 25 Nov, FORMAT v2 in shorts-plan.md). Hook in 5 s, a question held open, suspense, the core message (dua / mercy / gratitude), a real closing lesson,
   and the ending "Watch the full movie(s) of <named film(s)>, link(s) below" (story Shorts) or "Send this to someone who needs it" (comfort Shorts, film link in description/Related video).
 - House style = shorts/24-cave (20 Nov; see shorts-plan.md). Gemini scenes for every Short and film; captions in the top band. No instrumental music (voice-only humming is fine).
-- Arabic phrases in Arabic script in the TTS text, checked with speech-to-text. Callum narrates Shorts and Urdu films; Adam Dark narrates English films (rule 22; Urdu test 30 Nov: Callum 9.5 vs Adam 4–6).
+- Arabic phrases in Arabic script in the TTS text, checked with speech-to-text. Adam Dark narrates new Shorts (4 Dec) and English films; Callum narrates Urdu films (rule 22; Urdu test 30 Nov: Callum 9.5 vs Adam 4–6).
 - After render: `tools/mix.py`. AI-content box ticked. Shorts 10:00 / 16:00, films 19:00 PKT (rule 6).
 - **Every Short and film is scored before it reaches the user (user's rule, 23 Nov 2026; details in checklist.md):**
   Short scorecard /100 (Hook 40 · Payoff/lesson 25 · Retention/pacing 20 · Packaging 5 · Accuracy 10), with the hook rule:

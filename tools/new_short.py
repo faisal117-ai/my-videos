@@ -91,7 +91,9 @@ def main():
         if g["beat"] in verse:
             g["peak"] = min(g["peak"], 0.25)
     (d / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
-    eleven = D.get("eleven", {"voice_id": "N2lVS1w4EtoT3dr4eOWO"})
+    # User 4 Dec: new Shorts are narrated by Adam Dark (rule 22); a def can still set its own "eleven".
+    eleven = D.get("eleven", {"voice_id": "IRHApOXLvnW57QJPQH2P", "model_id": "eleven_multilingual_v2",
+                              "settings": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True}})
     (d / "narration.json").write_text(json.dumps({"lead": 0.3, "eleven": eleven, "lines": D["lines"]}, ensure_ascii=False, indent=1), encoding="utf-8")
     if any("q" in b for b in D["beats"]):
         run("tools/fill_verses.py", str(d))
