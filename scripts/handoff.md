@@ -554,3 +554,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 4 Dec (user): 'Adam Dark is more likeable' (Shorts voice test). Asked him: new Shorts in Adam Dark from the next batch, and/or re-voice the scheduled ones (4–13 Dec)? Pending.
 - 4 Dec (user): Adam Dark for NEW Shorts; scheduled ones (to 13 Dec) stay Callum. CLAUDE.md rule 22 + rules line, scripts/voice.md and tools/new_short.py default voice updated.
 - 4 Dec 11:25: Fri 10:00 'Was Isa (AS) Crucified?' (RW6Aye2OfV8) 0 views at 1h20 (API). Old style (no vivid/split): 50 How Close 1,035, 51 Calm 848. New style: 52 King 40, 53 Feel 684 (Adam), 54 Isa cradle 301, 55 Musa 287, 56 0 so far. Offered test: today 16:00 = old approved 57 render (git eff8759, 29.9 s, old hook) — needs user OK.
+- 4 Dec (user): 'It's not about version' — no swap/test; keep all scheduled Shorts as they are. Don't propose version swaps again unless he asks.
