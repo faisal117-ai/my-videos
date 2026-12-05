@@ -559,3 +559,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 4 Dec 20:48 daily follow-up: 56 Isa crucified (RW6Aye2OfV8 → psh), 57 Yaqub (istiDXItsXE → csh); checklist sent.
 - 5 Dec 13:24 daily watch: subs 245 (+6). 'A Father Who Never Gave Up on Allah' (new style, Callum, 16:00) 943 in 21 h; 'The 1 Reason You Exist' 262 in 3 h; 'Was Isa (AS) Crucified?' 4 views after 24 h — held like the King Short. Films 0–2/d. Isa EN film 19:00 today. No changes.
 - 5 Dec 19:20: Isa EN film LIVE rsYfG62LO0U (in 'en' playlist, cat 27, en). Isa film link put in Metricool 60 (now 455437292), 62 (455437326), 64 (455437383, + first comment), and at the start of the Badr EN film list (455437587) + long/07-badr/UPLOAD.md. Playlists: Zakariya CraLOeq_zAM + 1 Reason ZD0l61u2r3A → csh. Checklist sent.
+- 5 Dec 20:48: channel description updated (Isa EN in published list; Coming soon: Isa UR 6 Dec, compilations 7/8 Dec, Badr 12/13 Dec).
