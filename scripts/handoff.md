@@ -565,3 +565,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 6 Dec: Earn tab (as of 30 Nov): 250 subs, 16 qualified watch hours/4,000, 12k qualified Shorts views/10M (90 d). Added to scripts/ypp-tracker.md.
 - 6 Dec 19:25: Isa UR film LIVE i8tq7feBZ9I (added to 'ur' playlist); put at the start of the Badr UR film list (Metricool now 456442687) + long/07-badr-ur/UPLOAD.md.
 - 6 Dec 20:30: Isa film links added to both compilations' 'Each film on its own' lists (EN ZZ0j-fhniRU, UR OhCW2RUwDHE; still private, publishAt Mon 7 / Tue 8 20:00) + UPLOAD.md.
+- 6 Dec 20:50 daily follow-up: Isa miracles (uBLevW1j6Xc → psh), 2:286 (sbp8Q_dEIuM → csh); channel description: Isa AS added to Urdu list, Coming soon = compilations 7/8 Dec + Badr 12–13 Dec; trailer kept. Checklist sent.
