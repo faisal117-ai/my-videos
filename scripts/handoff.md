@@ -562,3 +562,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 5 Dec 20:48: channel description updated (Isa EN in published list; Coming soon: Isa UR 6 Dec, compilations 7/8 Dec, Badr 12/13 Dec).
 - 5 Dec 20:55: channel description write confirmed (PUT response); trailer wSX3fbkqLwo re-sent with it (a write without unsubscribedTrailer clears the trailer — always include it). Description limit 1,000 chars.
 - 6 Dec 13:24 daily watch: subs 250 (+5). Zakariya 822, 1 Reason 903 (both new style, Callum). Isa EN film 7 views in 18 h. Today 10:00 Isa miracles Short 4 views at ~3.4 h (third Isa 10:00 Short; crucified still 4). Numbers sent, no verdict.
+- 6 Dec: Earn tab (as of 30 Nov): 250 subs, 16 qualified watch hours/4,000, 12k qualified Shorts views/10M (90 d). Added to scripts/ypp-tracker.md.
