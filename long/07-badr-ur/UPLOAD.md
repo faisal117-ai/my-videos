@@ -10,7 +10,7 @@ thumbnail/thumbnail-ur.jpg ("مٹھی بھر؟ / MUTTHI BHAR?" · a thin line of
 Callum (eleven_v3) narrates: Urdu test 30 Nov, accent 9.5 vs Adam Dark 4–6 (tests/badr-ur-voice). Abu Jahl: Kamran (~140 Hz vs narrator ~105–115 Hz).
 
 ## Description
-🎥 مکمل فلمیں دیکھیے: حضرت ابراہیمؑ 👉 https://youtu.be/gWCj2hJ48oE · حضرت سلیمانؑ 👉 https://youtu.be/s_Ja6UvoWRQ · حضرت موسیٰؑ 👉 https://youtu.be/h59TV5hdSew
+🎥 مکمل فلمیں دیکھیے: حضرت عیسیٰؑ 👉 https://youtu.be/i8tq7feBZ9I · حضرت ابراہیمؑ 👉 https://youtu.be/gWCj2hJ48oE · حضرت سلیمانؑ 👉 https://youtu.be/s_Ja6UvoWRQ · حضرت موسیٰؑ 👉 https://youtu.be/h59TV5hdSew
 Ghazwa e Badr Full Movie Urdu/Hindi: Jang e Badr ka mukammal waqia, Quran aur Sahih Hadith se: 300 se kuch zyada Musalman, 1000 ka lashkar, Ramadan 2 Hijri. Khaime mein dua, neend aur barish, muqabla, Abu Jahl, kunwan, aur Allah ka jawab.
 ग़ज़वा-ए-बद्र का मुकम्मल वाक़िया, क़ुरआन और सहीह हदीस से: 300 बनाम 1000, और अल्लाह का वादा
 
