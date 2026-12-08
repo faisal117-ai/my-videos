@@ -5,6 +5,7 @@ subtitles and comments. Reads env YT_FULL_CLIENT_ID / YT_FULL_CLIENT_SECRET / YT
   python3 tools/yt_full.py check                          # token works?
   python3 tools/yt_full.py captions <videoId>             # list subtitle tracks
   python3 tools/yt_full.py upload-srt <videoId> <lang> <file.srt> [name]
+  python3 tools/yt_full.py replace-srt <captionId> <file.srt>  # new file for an existing track
   python3 tools/yt_full.py comment <videoId> "<text>"     # top-level comment (as the channel)
   python3 tools/yt_full.py reply <commentId> "<text>"     # reply to a comment
 """
@@ -48,6 +49,18 @@ def upload_srt(vid, lang, path, name=""):
         sys.exit(f"upload failed: {r[:600]}")
     print("UPLOADED", vid, lang, d["id"])
 
+def replace_srt(cid, path):
+    meta = json.dumps({"id": cid, "snippet": {"isDraft": False}})
+    r = subprocess.run(["curl", "-s", "-X", "PUT",
+                        "https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart",
+                        "-H", f"Authorization: Bearer {token()}",
+                        "-F", f"metadata={meta};type=application/json; charset=UTF-8",
+                        "-F", f"file=@{path};type=application/octet-stream"], capture_output=True, text=True).stdout
+    d = json.loads(r or "{}")
+    if "id" not in d:
+        sys.exit(f"replace failed: {r[:600]}")
+    print("REPLACED", d["id"])
+
 if __name__ == "__main__":
     c = sys.argv[1] if len(sys.argv) > 1 else ""
     if c == "check":
@@ -57,6 +70,8 @@ if __name__ == "__main__":
             s = i["snippet"]; print(i["id"], s["language"], s["trackKind"], s.get("name", ""))
     elif c == "upload-srt":
         upload_srt(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else "")
+    elif c == "replace-srt":
+        replace_srt(sys.argv[2], sys.argv[3])
     elif c == "comment":
         r = call("POST", "commentThreads?part=snippet", {"snippet": {"videoId": sys.argv[2],
                  "topLevelComment": {"snippet": {"textOriginal": sys.argv[3]}}}}); print("COMMENT", r["id"])
