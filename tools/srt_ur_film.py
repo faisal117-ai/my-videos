@@ -27,7 +27,9 @@ def ts(t: float) -> str:
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def split(text: str) -> list[str]:
+def split(text) -> list[str]:
+    if isinstance(text, dict):  # second-voice line: {"text": ..., "voice": ...}
+        text = text["text"]
     parts = [p.strip() for p in re.split(r"(?<=[.?!۔؟।])\s+", text.strip()) if p.strip()]
     out = []
     for p in parts:  # merge short pieces, keep each cue under MAX where possible
@@ -80,7 +82,7 @@ def main() -> None:
             raise SystemExit(f"ch{n:02d}: {len(ul)} Urdu, {len(el)} English, {len(tm)} timings")
         key = f"ch{n:02d}"
         if key not in hi_all:
-            hi_all[key] = to_hindi(ul)
+            hi_all[key] = to_hindi([x["text"] if isinstance(x, dict) else x for x in ul])
             cache.write_text(json.dumps(hi_all, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"{key}: Hindi done")
         for t, e, h in zip(tm, el, hi_all[key]):
