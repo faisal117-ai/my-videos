@@ -572,3 +572,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 7 Dec (user: 'Maseeh isn't appropriate'): UR Isa film back to 'Hazrat Isa AS Ka Waqia Full Movie: Gehware Mein Kalaam', first line restored, 'maseeh' tags removed. Rule added to CLAUDE.md (rule 25). EN title with Messiah kept.
 - 7 Dec 20:50 daily follow-up: UR compilation LIVE OhCW2RUwDHE (in 'ur'); Bukhari 3448 bUBEXLyvEZE → psh; 3:139 OE-mJfrQGl4 → csh; channel description updated (UR compilation published; Coming soon: EN compilation 8 Dec, Badr 12/13). Checklist sent.
 - 8 Dec 12:20: OAuth token expired (invalid_grant, as expected ~7–8 Dec); new device login started, code given to user. Analysis: subs 264 (+8), UR compilation 49 views day 1, Isa UR film 117 total, Shorts: Uhud 849, Bukhari 3448 101, Juraij 0 at ~2 h (API).
+- 8 Dec 13:24 daily watch: same as 12:20 analysis; first sign-in code expired unused, new code sent.
