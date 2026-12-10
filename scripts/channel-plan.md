@@ -268,11 +268,14 @@ films, a thumbnail checked at feed size with yt-package. Only this lesson was ad
 ## URDU LONG-FORM FIRST (user approved 10 Dec 2026, after the watch-time data)
 Data: Qasas ul Anbiya UR compilation (OhCW2RUwDHE) = top organic watch-time source (10 Dec: 116 views, 21 watch hours in one day;
 ~11 min per view; 93 % suggested traffic; PK + IN). EN long-form weak (EN compilation 12 views, Isa EN 31). YPP needs 4,000 long-form hours.
-1. **EN Uhud film DROPPED.** New films are Urdu first; an EN version only if EN long-form data turns.
+1. **ONE ENGLISH FILM A WEEK CONTINUES (user, 10 Dec: 'for the UK audience')**: Sat 19:00 PKT (UK afternoon), the English twin of
+   that week's Urdu film, same pictures/clips (cost = Adam Dark narration + English cards). EN Uhud RESTORED for Sat 19 Dec.
+   Data 21 Nov–10 Dec: GB = 3rd country by views (1,159, mostly Shorts) after IN and MY; EN films got only ~14 organic views →
+   push each EN film with an English Short + Related video; judge at 4 weeks (views/day, watch hours, GB share).
 2. **Ghazwat compilation (UR):** Badr + Uhud, 22:12, uploaded PRIVATE -xyc_1-1Xfg (long/10-ghazwat-ur/meta.json). On 21 Dec: replace
    BADR_UR_LINK / UHUD_UR_LINK in its description with the live film links, then publish on the user's OK (suggest Tue 22 Dec 20:00 PKT).
 3. **Qasas ul Anbiya link everywhere:** first line of every Urdu film description; end screen of every Urdu film (user does it in Studio).
-4. **Qasas ul Anbiya Vol. 2 (5 new Urdu prophet films, Sundays 19:00 PKT), then the Vol. 2 compilation:**
+4. **Qasas ul Anbiya Vol. 2 (5 new Urdu prophet films, Sundays 19:00 PKT; English twins Saturdays 19:00 → Stories of the Prophets Vol. 2), then the Vol. 2 compilation:**
    | Sun | Film | Main sources |
    |---|---|---|
    | 27 Dec | Hazrat Nuh AS (950 years, the Ark, his son) | Hud 11:25–49, Nuh 71, Al-Mu'minun 23:23–30; Bukhari 3337, 4487 |

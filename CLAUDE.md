@@ -14,7 +14,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    prayer, a dark trench). Bright daylight is just the default for neutral scenes (gen_scenes.py adds the daylight line unless
    the key is in "dark_keys"/"dawn_keys" or scenes.json "light": "free"). Earlier data (27–28 Nov) is a guide, not a ban.
 5. FORMAT v2 for every Short (shorts-plan.md); films follow scripts/film-guidelines.md (not the Shorts rules).
-6. Slots: BOTH 10:00 and 16:00 = comfort / unseen / dua Shorts (user approved 10 Dec, from 14 Dec: plain story Shorts fell to 7–300 views since 2 Dec vs 690–1,020 for comfort/unseen in either slot); story Shorts only as tests, told through a feeling/dua; (older: 10:00 story → film, 16:00 comfort ≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 19:00 PKT from the Badr
+6. Slots: BOTH 10:00 and 16:00 = comfort / unseen / dua Shorts (user approved 10 Dec, from 14 Dec: plain story Shorts fell to 7–300 views since 2 Dec vs 690–1,020 for comfort/unseen in either slot); story Shorts only as tests, told through a feeling/dua; (older: 10:00 story → film, 16:00 comfort ≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 19:00 PKT (user, 10 Dec: Urdu long-form first for watch hours, but ONE English film every Saturday continues for the UK audience, the English twin of the Urdu film with the same pictures) from the Badr
    film (12–13 Dec) on (user, 30 Nov: worldwide English audience: South Asia prime time, UK afternoon, US morning). No Hindustani twins.
 7. Every change: commit and push to the branch AND main; log it in scripts/handoff.md.
 8. Never publish or swap a video into Metricool without the user's approval of the finished video.
