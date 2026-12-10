@@ -125,6 +125,510 @@
    ],
    "shakes": [],
    "glows": []
+  },
+  {
+   "title": "پچاس تیر انداز",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "کون اسے لے گا، اس کا حق ادا کرنے کے لیے؟",
+     "ref": "صحیح مسلم 2470 (مفہوم)"
+    },
+    {
+     "line": 7,
+     "q": "3:152",
+     "w": [
+      1,
+      7
+     ],
+     "en": "And Allah had certainly fulfilled His promise to you when you were killing the enemy by His permission",
+     "ur": "اللہ نے (تائید و نصرت کا) جو وعدہ تم سے کیا تھا وہ تو اُس نے پورا کر دیا"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "مالِ غنیمت",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "q": "3:152",
+     "w": [
+      8,
+      20
+     ],
+     "en": "you lost courage and fell to disputing about the order [given by the Prophet] and disobeyed after He had shown you that which you love",
+     "ur": "مگر جب تم نے کمزوری دکھائی اور اپنے کام میں باہم اختلاف کیا"
+    },
+    {
+     "line": 5,
+     "q": "3:152",
+     "w": [
+      33,
+      35
+     ],
+     "en": "And He has already forgiven you",
+     "ur": "اللہ نے پھر بھی تمہیں معاف ہی کر دیا"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/d3.jpg",
+    "assets/gen/d4.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [
+    {
+     "line": 7,
+     "at": 2.5,
+     "amp": 6,
+     "dur": 0.8
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "پیچھے دیکھو!",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "اے اللہ کے بندو! میرے والد! میرے والد!",
+     "ref": "صحیح بخاری 4065 (مفہوم)"
+    },
+    {
+     "line": 6,
+     "q": "3:153",
+     "w": [
+      1,
+      10
+     ],
+     "en": "when you [fled and] climbed [the mountain] without looking aside at anyone while the Messenger was calling you from behind",
+     "ur": "یاد کرو جب تم بھاگے چلے جا رہے تھے، کسی کی طرف پلٹ کر دیکھنے تک کا ہوش تمہیں نہ تھا، اور رسولؐ تمہارے پیچھے تم کو پکار رہا تھا"
+    },
+    {
+     "line": 7,
+     "q": "3:155",
+     "w": [
+      14,
+      17
+     ],
+     "en": "But Allah has already forgiven them",
+     "ur": "اللہ نے انہیں معاف کر دیا"
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg",
+    "assets/gen/e6.jpg",
+    "assets/gen/e7.jpg",
+    "assets/gen/e8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [
+    {
+     "line": 0,
+     "at": 0.3,
+     "amp": 7,
+     "dur": 0.9
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "میرا سینہ آپ کے سینے سے پہلے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "text": "سر مت اٹھائیے، میرا سینہ آپ کے سینے سے پہلے",
+     "ref": "صحیح بخاری 4064 (مفہوم)"
+    },
+    {
+     "line": 5,
+     "text": "مجھے اُحُد کے پیچھے سے جنت کی خوشبو آ رہی ہے",
+     "ref": "صحیح بخاری 2805 (مفہوم)"
+    }
+   ],
+   "photos": [
+    "assets/gen/f0.jpg",
+    "assets/gen/f1.jpg",
+    "assets/gen/f2.jpg",
+    "assets/gen/f3.jpg",
+    "assets/gen/f4.jpg",
+    "assets/gen/f5.jpg",
+    "assets/gen/f6.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 5,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.4
+    }
+   ]
+  },
+  {
+   "title": "زخم",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "text": "وہ قوم کیسے کامیاب ہو گی، جس نے اپنے نبی کو زخمی کیا؟",
+     "ref": "صحیح مسلم 1791 (مفہوم)"
+    },
+    {
+     "line": 2,
+     "q": "3:128",
+     "w": [
+      1,
+      10
+     ],
+     "en": "Not for you, [O Muhammad, but for Allah], is the decision whether He should [cut them down] or forgive them or punish them",
+     "ur": "فیصلہ کے اختیارات میں تمہارا کوئی حصہ نہیں، اللہ کو اختیار ہے چاہے انہیں معاف کرے، چاہے سزا دے"
+    },
+    {
+     "line": 6,
+     "q": "3:144",
+     "w": [
+      1,
+      16
+     ],
+     "en": "Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels",
+     "ur": "محمدؐ اس کے سوا کچھ نہیں کہ بس ایک رسول ہیں، اُن سے پہلے اور رسول بھی گزر چکے ہیں، پھر کیا اگر وہ مر جائیں یا قتل کر دیے جائیں تو تم لوگ الٹے پاؤں پھر جاؤ گے؟"
+    }
+   ],
+   "photos": [
+    "assets/gen/g0.jpg",
+    "assets/gen/g1.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g3.jpg",
+    "assets/gen/g4.jpg",
+    "assets/gen/g5.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [
+    {
+     "line": 0,
+     "at": 0.4,
+     "amp": 5,
+     "dur": 0.7
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "پہاڑ سے ایک آواز",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:154",
+     "w": [
+      1,
+      11
+     ],
+     "en": "Then after distress, He sent down upon you security [in the form of] drowsiness, overcoming a faction of you",
+     "ur": "اس غم کے بعد پھر اللہ نے تم میں سے کچھ لوگوں پر ایسی اطمینان کی سی حالت طاری کر دی کہ وہ اونگھنے لگے"
+    },
+    {
+     "line": 5,
+     "text": "اللہ سب سے بلند اور سب سے بڑا ہے",
+     "ref": "صحیح بخاری 3039 (مفہوم)"
+    },
+    {
+     "line": 6,
+     "q": "3:140",
+     "w": [
+      9,
+      13
+     ],
+     "en": "And these days [of varying conditions] We alternate among the people",
+     "ur": "یہ تو زمانہ کے نشیب و فراز ہیں جنہیں ہم لوگوں کے درمیان گردش دیتے رہتے ہیں"
+    }
+   ],
+   "photos": [
+    "assets/gen/h0.jpg",
+    "assets/gen/h1.jpg",
+    "assets/gen/h2.jpg",
+    "assets/gen/h3.jpg",
+    "assets/gen/h4.jpg",
+    "assets/gen/h5.jpg",
+    "assets/gen/h6.jpg",
+    "assets/gen/h7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 1,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.35
+    }
+   ]
+  },
+  {
+   "title": "ستر",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "text": "سر ڈھانپ دو، اور پاؤں پر گھاس ڈال دو",
+     "ref": "صحیح بخاری 1276 (مفہوم)"
+    },
+    {
+     "line": 4,
+     "text": "قیامت کے دن میں ان پر گواہ ہوں گا",
+     "ref": "صحیح بخاری 1343 (مفہوم)"
+    },
+    {
+     "line": 5,
+     "q": "3:169",
+     "w": [
+      1,
+      13
+     ],
+     "en": "And never think of those who have been killed in the cause of Allah as dead. Rather, they are alive with their Lord, receiving provision",
+     "ur": "جو لوگ اللہ کی راہ میں قتل ہوئے ہیں انہیں مردہ نہ سمجھو، وہ تو حقیقت میں زندہ ہیں، اپنے رب کے پاس رزق پا رہے ہیں"
+    }
+   ],
+   "photos": [
+    "assets/gen/i0.jpg",
+    "assets/gen/i1.jpg",
+    "assets/gen/i2.jpg",
+    "assets/gen/i3.jpg",
+    "assets/gen/i4.jpg",
+    "assets/gen/i5.jpg",
+    "assets/gen/i6.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 5,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.4
+    }
+   ]
+  },
+  {
+   "title": "تمہاری اپنی طرف سے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "3:165",
+     "w": [
+      1,
+      9
+     ],
+     "en": "when a [single] disaster struck you [on the day of Uhud], although you had struck [the enemy in the battle of Badr] with one twice as great, you said, \"From where is this?\"",
+     "ur": "جب تم پر مصیبت آ پڑی تو تم کہنے لگے یہ کہاں سے آئی؟"
+    },
+    {
+     "line": 1,
+     "q": "3:165",
+     "w": [
+      10,
+      14
+     ],
+     "en": "Say, \"It is from yourselves.\"",
+     "ur": "یہ مصیبت تمہاری اپنی لائی ہوئی ہے"
+    },
+    {
+     "line": 4,
+     "q": "3:159",
+     "w": [
+      15,
+      21
+     ],
+     "en": "So pardon them and ask forgiveness for them and consult them in the matter",
+     "ur": "اِن کے قصور معاف کر دو، اِن کے حق میں دعا ئے مغفرت کرو"
+    },
+    {
+     "line": 5,
+     "q": "3:139",
+     "w": [
+      1,
+      9
+     ],
+     "en": "So do not weaken and do not grieve, and you will be superior if you are [true] believers",
+     "ur": "دل شکستہ نہ ہو، غم نہ کرو، تم ہی غالب رہو گے اگر تم مومن ہو"
+    }
+   ],
+   "photos": [
+    "assets/gen/j0.jpg",
+    "assets/gen/j1.jpg",
+    "assets/gen/j2.jpg",
+    "assets/gen/j3.jpg",
+    "assets/gen/j4.jpg",
+    "assets/gen/j5.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 1,
+     "at": 0.3,
+     "dur": 2.5,
+     "peak": 0.35
+    }
+   ]
+  },
+  {
+   "title": "اگلی صبح",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "3:173",
+     "w": [
+      11,
+      17
+     ],
+     "en": "But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs",
+     "ur": "تو یہ سن کر ان کا ایمان اور بڑھ گیا اور اُنہوں نے جواب دیا کہ ہمارے لیے اللہ کافی ہے اور وہی بہترین کارسا ز ہے"
+    },
+    {
+     "line": 6,
+     "text": "یہ پہاڑ ہم سے محبت کرتا ہے، اور ہم اس سے",
+     "ref": "صحیح بخاری 4084 (مفہوم)"
+    },
+    {
+     "line": 7,
+     "end": true,
+     "sub": "قرآن اور سنت کی سچی کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/k0.jpg",
+    "assets/gen/k1.jpg",
+    "assets/gen/k2.jpg",
+    "assets/gen/k3.jpg",
+    "assets/gen/k4.jpg",
+    "assets/gen/k5.jpg",
+    "assets/gen/k6.jpg",
+    "assets/gen/k7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 3,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.4
+    }
+   ]
   }
  ],
  "sound": [
@@ -138,6 +642,60 @@
    "ch": 1,
    "gain": -16,
    "prompt": "desert evening wind, distant camels, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -16,
+   "prompt": "the clash of a distant battle, swords and shouting far away, wind, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -16,
+   "prompt": "wind over an empty hilltop, distant shouting, then galloping hooves approaching, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "chaotic distant battle din in thick dust, confused shouting, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "close fighting far off, arrows whistling, wind on rocks, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -16,
+   "prompt": "wind on a mountainside, distant shouting fading, heavy silence, no music",
+   "until_end": true
+  },
+  {
+   "ch": 7,
+   "gain": -16,
+   "prompt": "quiet wind on a mountain, a distant echo, then silence, no music",
+   "until_end": true
+  },
+  {
+   "ch": 8,
+   "gain": -16,
+   "prompt": "soft evening wind over a quiet plain, very still, no music",
+   "until_end": true
+  },
+  {
+   "ch": 9,
+   "gain": -16,
+   "prompt": "calm desert night wind, very quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 10,
+   "gain": -16,
+   "prompt": "desert dawn breeze, birds, calm, no music",
    "until_end": true
   }
  ]
