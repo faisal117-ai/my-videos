@@ -1,0 +1,144 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "lang": "ur",
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "text": "اپنی جگہ مت چھوڑنا، چاہے دیکھو کہ پرندے ہمیں اچک رہے ہیں",
+     "ref": "صحیح بخاری 3039 (مفہوم)"
+    },
+    {
+     "line": 15,
+     "title": "غزوۂ اُحُد",
+     "sub": "یہ کہاں سے آئی؟ · حق کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.mp4",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/a13.jpg",
+    "assets/gen/a14.jpg",
+    "assets/gen/a15.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "shakes": [
+    {
+     "line": 9,
+     "at": 0.3,
+     "amp": 6,
+     "dur": 0.8
+    }
+   ],
+   "glows": [
+    {
+     "line": 11,
+     "at": 0.3,
+     "dur": 2.5,
+     "peak": 0.4
+    }
+   ]
+  },
+  {
+   "title": "ٹوٹی ہوئی تلوار",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "میں نے ایک تلوار ہلائی، تو اس کا پھل ٹوٹ گیا",
+     "ref": "صحیح بخاری 4081 (مفہوم)"
+    },
+    {
+     "line": 5,
+     "q": "3:121",
+     "w": [
+      1,
+      8
+     ],
+     "en": "left your family in the morning to post the believers at their stations for the battle",
+     "ur": "جب تم صبح سویرے اپنے گھر سے نکلے تھے اور (احد کے میدان میں) مسلمانوں کو جنگ کے لیے جا بجا مامور کر رہے تھے"
+    },
+    {
+     "line": 7,
+     "q": "3:122",
+     "w": [
+      7,
+      8
+     ],
+     "en": "but Allah was their ally",
+     "ur": "حالانکہ اللہ ان کی مدد پر موجود تھا"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -16,
+   "prompt": "distant battle din far away across a plain, wind and dust, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "desert evening wind, distant camels, no music",
+   "until_end": true
+  }
+ ]
+}
