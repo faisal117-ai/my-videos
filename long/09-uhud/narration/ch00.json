@@ -1,0 +1,32 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "A small hill. Fifty archers. And one order they must never break.",
+  "The third year after the Hijrah. At the foot of Mount Uhud, the battle has begun.",
+  "And the Muslims are winning. The army of Quraysh is breaking, and running.",
+  "Before the battle, the Prophet, peace be upon him, had given these archers his order:",
+  "Do not leave your place, even if you see birds snatching us.",
+  "And even if you see us defeat them, do not leave it, until I send for you.",
+  "Now, below them, the enemy camp lies open.",
+  "A voice rises: The booty! The booty! Your companions have won. What are you waiting for?",
+  "Their commander, Abdullah ibn Jubayr, may Allah be pleased with him, calls out: Have you forgotten what the Messenger of Allah told you?",
+  "What happened next would turn the whole day around.",
+  "A son will cry out for his father, as his own side strikes him down.",
+  "A man will smell the scent of Paradise, beyond Mount Uhud.",
+  "The blessed face of the Prophet, peace be upon him, will be wounded.",
+  "And seventy martyrs will be buried, two in each grave.",
+  "But when it was over, the believers asked one question: Where did this come from?",
+  "Allah Himself answered them, in the Quran. Stay to the end, and you will hear His answer."
+ ]
+}

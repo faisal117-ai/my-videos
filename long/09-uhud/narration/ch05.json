@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "At one moment, only seven men of the Ansar and two of Quraysh were left with him.",
+  "He said: Who will push them back from us? He will have Paradise.",
+  "A man of the Ansar stepped forward, and fought until he was martyred. Then another. Until all seven had fallen.",
+  "Talhah, may Allah be pleased with him, shielded him with his own hand. Years later, that hand was still paralysed.",
+  "Abu Talhah, may Allah be pleased with him, stood in front of him with a shield, shooting arrow after arrow. When he raised his head to look, Abu Talhah said: Do not raise your head. My chest before your chest.",
+  "And Anas ibn an-Nadr, may Allah be pleased with him, ran toward the fighting, saying: O Sa'd! Paradise! I smell its scent beyond Uhud.",
+  "Later they found more than eighty wounds on him. Only his sister knew him, by his fingertips."
+ ]
+}

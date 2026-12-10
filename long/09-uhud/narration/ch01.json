@@ -1,0 +1,25 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "A year earlier, Quraysh had lost at Badr. Their leaders were dead, and Makkah wanted revenge.",
+  "Now they marched on Madinah. Seerah books put their army at about three thousand.",
+  "Before they arrived, the Prophet, peace be upon him, saw a dream.",
+  "He said: I moved a sword, and its blade broke.",
+  "That broken blade was the believers who would fall on the day of Uhud.",
+  "Allah says: Remember when you left your family in the morning, to post the believers at their stations for battle.",
+  "Then, on the road, some people turned back, and went home.",
+  "And two groups of the believers nearly lost heart. But Allah says: Allah was their ally.",
+  "Seerah books say about seven hundred reached Uhud. Seven hundred, against three thousand. How do you stand against that?"
+ ]
+}

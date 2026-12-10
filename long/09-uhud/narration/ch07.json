@@ -1,0 +1,24 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "Abu Talhah, may Allah be pleased with him, said: drowsiness came over us. My sword kept falling from my hand, and I kept picking it up.",
+  "Allah says: Then after the distress, He sent down security upon you: drowsiness, overcoming a group of you.",
+  "Then, from the mountain, Abu Sufyan, the leader of Quraysh, may Allah be pleased with him, who was not yet a Muslim, called out: Is Muhammad among you? Abu Bakr? Umar?",
+  "The Prophet said: Do not answer him. Silence. He said: These are all dead.",
+  "Umar, may Allah be pleased with him, could not hold back: You lied, enemy of Allah! Everyone you named is alive.",
+  "He called: Be high, Hubal! The Prophet said: Answer him: Allah is the Highest, and the most Majestic.",
+  "He called: This day for the day of Badr. War goes in turns. And Allah had already said: These days, We alternate among the people.",
+  "Quraysh left. And the believers went down, to find their dead."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "Allah answered: When a disaster struck you, though you had struck them with twice as much, you said: Where is this from?",
+  "Say: It is from yourselves.",
+  "Twice as much: at Badr, seventy of the enemy were killed, and seventy captured.",
+  "The commentators say: from yourselves, meaning the hill that was left, and the order that was broken.",
+  "And yet Allah told His Prophet, peace be upon him: Pardon them, ask forgiveness for them, and consult them in the matter.",
+  "Do not weaken, and do not grieve. You will be superior, if you are believers."
+ ]
+}

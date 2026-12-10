@@ -1,0 +1,24 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "Then the hardest moment came. The Prophet, peace be upon him, was wounded. His blessed face was cut, a tooth was broken, and the helmet broke on his head.",
+  "Wiping the blood, he said: How will a people succeed, who wounded their Prophet, while he called them to Allah?",
+  "And Allah revealed: Not for you is the decision, whether He forgives them or punishes them.",
+  "Fatimah, may Allah be pleased with her, washed the blood from his face, and Ali, may Allah be pleased with him, poured the water.",
+  "The blood would not stop. So she burnt a piece of a mat, and pressed its ash into the wound. And it stopped.",
+  "Seerah books say a cry went up across the field, that the Prophet, peace be upon him, had been killed.",
+  "Allah answered that cry for all time: Muhammad is only a messenger. If he died or were killed, would you turn back on your heels?",
+  "And then, on a battlefield, something strange came over the believers."
+ ]
+}
