@@ -1,0 +1,85 @@
+{
+ "id": "83-night",
+ "v2": true,
+ "lines": [
+  "Every night Allah asks a question. Most of us sleep through it.",
+  "You think your dua is too small, or too late.",
+  "The Prophet, peace be upon him, said: Our Lord descends every night to the nearest heaven, when the last third of the night remains, and says:",
+  "مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ",
+  "Who is calling upon Me, that I may answer him? Who is asking Me, that I may give him? Who is seeking My forgiveness, that I may forgive him?",
+  "Tonight, wake before Fajr, and answer Him. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Every night Allah asks. Most of us sleep.",
+   "ur": "ہر رات اللہ پوچھتا ہے، اکثر ہم سو رہے ہوتے ہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Your dua feels too small?",
+   "ur": "آپ کی دعا چھوٹی لگتی ہے؟"
+  },
+  {
+   "text": "The last third of the night.",
+   "ur": "رات کا آخری تہائی حصہ",
+   "ref": "Sahih al-Bukhari 1145"
+  },
+  {
+   "arabic": "مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ",
+   "translation": "Who is calling upon Me, that I may answer him?",
+   "ref": "Sahih al-Bukhari 1145"
+  },
+  {
+   "text": "Who is asking, that I may give? Who seeks forgiveness, that I may forgive?",
+   "ur": "کون مانگتا ہے کہ میں دوں؟ کون معافی چاہتا ہے کہ میں معاف کروں؟",
+   "ref": "Sahih al-Bukhari 1145",
+   "size": 84
+  },
+  {
+   "text": "Tonight, wake before Fajr.",
+   "ur": "آج رات فجر سے پہلے اٹھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5"
+  ],
+  "dawn_keys": [
+   "s6"
+  ],
+  "scenes": {
+   "s1": "Close-up of a phone alarm glowing on a bedside table at 3 a.m. in a dark bedroom, moonlight through the curtain, a sleeping blanket shape, no visible person.",
+   "s2": "A single small candle-like lamp glowing in a dark quiet room, a folded prayer mat beside it.",
+   "s3": "A deep night sky full of stars over a silent city with only a few lit windows.",
+   "s4": "A prayer mat laid on the floor by a window at night, moonlight falling on it.",
+   "s5": "Moonlight and stars over a mosque dome and minaret, deep blue night, calm.",
+   "s6": "The first blue light of dawn rising over rooftops, a window with a prayer mat, hopeful."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.5,
+  "4": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

@@ -1,0 +1,110 @@
+{
+ "id": "86-archers",
+ "v2": true,
+ "lines": [
+  "They were winning. Then one hill was left empty.",
+  "Uhud. The Prophet, peace be upon him, placed fifty archers on a small hill, and said:",
+  "Do not leave your place, even if you see birds snatching us.",
+  "The enemy broke and ran. Some archers cried: The booty! They went down.",
+  "The battle turned. Seventy were martyred. And Allah said:",
+  "وَعَصَيْتُمْ مِنْ بَعْدِ مَا أَرَاكُمْ مَا تُحِبُّونَ",
+  "And you disobeyed, after He had shown you that which you love. And He has already forgiven you.",
+  "One glance at the world can cost the whole day. The full Uhud movie comes this Sunday."
+ ],
+ "beats": [
+  {
+   "text": "They were winning. Then one hill was left.",
+   "ur": "وہ جیت رہے تھے، پھر ایک پہاڑی چھوڑ دی گئی",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Fifty archers. One small hill.",
+   "ur": "پچاس تیر انداز، ایک چھوٹی پہاڑی",
+   "ref": "Sahih al-Bukhari 3039"
+  },
+  {
+   "text": "“Even if you see birds snatching us.”",
+   "ur": "چاہے پرندے ہمیں اچک رہے ہوں",
+   "ref": "Sahih al-Bukhari 3039",
+   "size": 92
+  },
+  {
+   "text": "“The booty!”",
+   "ur": "مالِ غنیمت!",
+   "ref": "Sahih al-Bukhari 3039",
+   "size": 110
+  },
+  {
+   "text": "Seventy martyrs.",
+   "ur": "ستر شہید",
+   "ref": "Sahih al-Bukhari 3039"
+  },
+  {
+   "q": "3:152",
+   "ar_words": [
+    14,
+    20
+   ],
+   "en": "and disobeyed after He had shown you that which you love",
+   "ref": "Ali 'Imran 3:152",
+   "ur_a": [
+    "جونہی کہ",
+    "کر بیٹھے"
+   ]
+  },
+  {
+   "text": "“And He has already forgiven you.”",
+   "ur": "اور اس نے تمہیں معاف کر دیا",
+   "ref": "Ali 'Imran 3:152",
+   "size": 96
+  },
+  {
+   "text": "One glance at the world can cost the day.",
+   "ur": "دنیا پر ایک نظر پورا دن لے جا سکتی ہے",
+   "follow": "Full Uhud movie: this Sunday",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [],
+  "dawn_keys": [
+   "s7"
+  ],
+  "scenes": {
+   "s1": "A small rocky hill at the foot of a huge red-brown mountain, bows and quivers of arrows lying abandoned on the rocks, nobody there, dust blowing.",
+   "s2": "A row of arrows stuck upright along the edge of a rocky hill overlooking a dusty plain at the foot of a red mountain.",
+   "s3": "Dark birds of prey circling high above a dusty battlefield, the red mountain behind.",
+   "s4": "An abandoned army camp on a plain: tents, camels, scattered chests and bundles, nobody there, dust in the air.",
+   "s5": "Many simple graves marked with plain stones at the foot of a red mountain, evening light, long shadows.",
+   "s6": "The red mountain at dusk under a darkening sky, wind over an empty plain.",
+   "s7": "Soft golden light breaking through clouds over the red mountain, calm after the storm.",
+   "s8": "Close-up of gold coins and silver vessels scattered in the sand, a dropped bow beside them, dust."
+  }
+ },
+ "pauses": {
+  "1": 0.2,
+  "2": 0.4,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.5
+ },
+ "turn": 6,
+ "hum": 6,
+ "clips": {
+  "s1": "Wind blows dust across the hilltop and the abandoned bows; slow push-in; no people appear."
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "id": "82-bridge",
+ "v2": true,
+ "lines": [
+  "A bridge over Hell. And we will have to cross it.",
+  "The Companions asked: O Messenger of Allah, what is the bridge?",
+  "He said: It is slippery, with hooks and thorns along it.",
+  "Some will cross in the blink of an eye. Some like lightning, like the wind, like fast horses.",
+  "Some will be scratched and saved. Some will fall. And the last will be dragged across.",
+  "That day, even the messengers will only say:",
+  "اللَّهُمَّ سَلِّمْ سَلِّمْ",
+  "O Allah, grant safety, grant safety. Your crossing is being built today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "A bridge over Hell. We must cross it.",
+   "ur": "جہنم پر ایک پل، ہمیں اس پر سے گزرنا ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“What is the bridge?”",
+   "ur": "پل کیا ہے؟",
+   "ref": "Sahih al-Bukhari 7439"
+  },
+  {
+   "text": "Slippery. Hooks and thorns.",
+   "ur": "پھسلن، کانٹے اور آنکڑے"
+  },
+  {
+   "text": "Blink of an eye. Lightning. Wind.",
+   "ur": "پلک جھپکتے، بجلی کی طرح، ہوا کی طرح",
+   "ref": "Sahih al-Bukhari 7439"
+  },
+  {
+   "text": "Some saved. Some fall. The last, dragged.",
+   "ur": "کوئی بچ گیا، کوئی گر گیا، آخری گھسٹتا ہوا"
+  },
+  {
+   "text": "Even the messengers will pray:",
+   "ur": "رسول بھی یہی دعا کریں گے",
+   "ref": "Sahih Muslim 182"
+  },
+  {
+   "arabic": "اللَّهُمَّ سَلِّمْ سَلِّمْ",
+   "translation": "O Allah, grant safety, grant safety",
+   "ref": "Sahih Muslim 182"
+  },
+  {
+   "text": "Your crossing is being built today.",
+   "ur": "آپ کا پل آج بن رہا ہے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5"
+  ],
+  "dawn_keys": [
+   "s8"
+  ],
+  "scenes": {
+   "s1": "A long narrow stone bridge stretching over a vast glowing abyss of fire and smoke, dark red sky, dramatic.",
+   "s2": "A dark stormy sky over an immense chasm, a thin bridge disappearing into mist, ominous.",
+   "s3": "Close-up of iron hooks and long curved thorns along the edge of a narrow slippery bridge, firelight below.",
+   "s4": "A brilliant bolt of lightning striking across a dark sky above a narrow bridge, motion blur.",
+   "s5": "A torn piece of cloth caught on an iron hook at the edge of a narrow bridge over fire, smoke drifting.",
+   "s6": "Dark clouds parting high above the abyss, a faint calm light breaking through.",
+   "s7": "A narrow bridge seen from its far end, a calm bright light ahead, fire far below.",
+   "s8": "Sunrise over a quiet modern prayer mat by a window, warm light, peaceful."
+  }
+ },
+ "pauses": {
+  "1": 0.2,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.5
+ },
+ "turn": 6,
+ "hum": 6
+}

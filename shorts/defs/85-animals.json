@@ -1,0 +1,79 @@
+{
+ "id": "85-animals",
+ "v2": true,
+ "lines": [
+  "On Judgement Day, even a sheep gets its justice.",
+  "A hornless sheep is struck by a horned one. No court. No witness. It seems forgotten.",
+  "The Prophet, peace be upon him, said: Rights will certainly be paid back to their owners on the Day of Resurrection.",
+  "Even the hornless sheep will take its right from the horned one.",
+  "If Allah does not forget a sheep, He has not forgotten what was done to you.",
+  "And He has not forgotten what we did to others. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Judgement Day: even a sheep gets justice.",
+   "ur": "قیامت کے دن بکری کو بھی انصاف ملے گا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "No court. No witness.",
+   "ur": "نہ عدالت، نہ گواہ"
+  },
+  {
+   "text": "Every right will be paid back.",
+   "ur": "ہر حق ادا کیا جائے گا",
+   "ref": "Sahih Muslim 2582"
+  },
+  {
+   "text": "Even the hornless sheep, from the horned one.",
+   "ur": "بغیر سینگ والی بکری، سینگ والی سے بدلہ لے گی",
+   "ref": "Sahih Muslim 2582",
+   "size": 92
+  },
+  {
+   "text": "He has not forgotten what was done to you.",
+   "ur": "جو آپ کے ساتھ ہوا، وہ بھولا نہیں",
+   "size": 92
+  },
+  {
+   "text": "Nor what we did to others.",
+   "ur": "اور جو ہم نے دوسروں کے ساتھ کیا، وہ بھی نہیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [],
+  "dawn_keys": [
+   "s6"
+  ],
+  "scenes": {
+   "s1": "Close-up of a small hornless white sheep looking straight at the camera with sad eyes, dramatic sky behind.",
+   "s2": "A big horned ram butting a small hornless sheep on a dusty hillside, dust flying.",
+   "s3": "A vast plain under a huge glowing sky, golden light falling from the clouds, awe.",
+   "s4": "A small hornless sheep standing calmly beside a lowered-head horned ram in golden light.",
+   "s5": "Rain on a window at night, a single warm lamp inside, quiet.",
+   "s6": "Golden sunrise over a peaceful green valley with grazing sheep, calm."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.4,
+  "4": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}

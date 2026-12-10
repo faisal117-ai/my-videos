@@ -1,0 +1,87 @@
+{
+ "id": "84-seventy",
+ "v2": true,
+ "lines": [
+  "Seventy thousand skip the reckoning. Their sign isn't what you think.",
+  "The nations were shown to the Prophet, peace be upon him. One prophet came with only a few. One came with no one at all.",
+  "Then he saw a multitude filling the horizon. It was said: This is your nation.",
+  "Seventy thousand of them will enter Paradise without reckoning.",
+  "Who are they? He said: They do not ask for ruqyah, they do not believe in bad omens, and they do not get themselves branded.",
+  "But upon their Lord they rely.",
+  "Trust Him fully, even in small things. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "70,000 skip the reckoning. Their sign?",
+   "ur": "ستر ہزار بغیر حساب کے، ان کی نشانی؟",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "One prophet came with no one.",
+   "ur": "ایک نبی کے ساتھ کوئی نہیں تھا",
+   "ref": "Sahih al-Bukhari 5705"
+  },
+  {
+   "text": "A multitude filling the horizon.",
+   "ur": "افق کو بھرتا ہوا ایک ہجوم"
+  },
+  {
+   "text": "70,000 enter Paradise without reckoning.",
+   "ur": "ستر ہزار بغیر حساب جنت میں",
+   "ref": "Sahih al-Bukhari 5705",
+   "size": 96
+  },
+  {
+   "text": "No ruqyah requested. No bad omens. No branding.",
+   "ur": "نہ دم کرواتے، نہ بدشگونی، نہ داغ لگواتے"
+  },
+  {
+   "text": "“Upon their Lord they rely.”",
+   "ur": "وہ اپنے رب پر بھروسہ کرتے ہیں",
+   "ref": "Sahih al-Bukhari 5705",
+   "size": 96
+  },
+  {
+   "text": "Trust Him, even in small things.",
+   "ur": "چھوٹی باتوں میں بھی اسی پر بھروسہ",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [],
+  "dawn_keys": [
+   "s7"
+  ],
+  "scenes": {
+   "s1": "An immense crowd of tiny figures filling the whole horizon under a golden sky, seen from very far, no faces, nobody stands out.",
+   "s2": "A vast empty desert plain with a single faint path and no one on it, lonely, wide sky.",
+   "s3": "An endless multitude of tiny people stretching to the horizon at sunrise, seen from very far, no faces.",
+   "s4": "Radiant golden gates of light opening onto a lush green garden, glowing.",
+   "s5": "A black crow on a dry branch against a grey sky, symbolic of omens, moody.",
+   "s6": "A single strong tree standing firm in a storm on a hill, wind and rain, light breaking through.",
+   "s7": "A calm sunrise over the sea, golden light, peaceful."
+  }
+ },
+ "pauses": {
+  "1": 0.2,
+  "2": 0.3,
+  "3": 0.4,
+  "5": 0.4
+ },
+ "turn": 5,
+ "hum": 5
+}

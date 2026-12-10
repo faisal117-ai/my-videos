@@ -1,0 +1,99 @@
+{
+ "id": "88-most-dua",
+ "v2": true,
+ "lines": [
+  "Of all his duas, he said this one the most.",
+  "You make long lists of duas: work, health, family, the future.",
+  "Anas, may Allah be pleased with him, said: the dua the Prophet, peace be upon him, made most was:",
+  "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+  "Our Lord, give us good in this world, and good in the Hereafter, and protect us from the punishment of the Fire.",
+  "One line, and everything you were going to ask is inside it.",
+  "Make it your last dua today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "His most frequent dua was ONE line.",
+   "ur": "آپ ﷺ کی سب سے زیادہ کی جانے والی دعا، ایک سطر",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Work. Health. Family. The future.",
+   "ur": "کام، صحت، گھر، مستقبل"
+  },
+  {
+   "text": "The dua he made most:",
+   "ur": "وہ دعا جو آپ ﷺ سب سے زیادہ کرتے",
+   "ref": "Sahih al-Bukhari 6389"
+  },
+  {
+   "q": "2:201",
+   "ar_words": [
+    4,
+    14
+   ],
+   "en": "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire",
+   "ref": "Al-Baqarah 2:201",
+   "ur_a": [
+    "اے ہمارے رب",
+    "ہمیں بچا"
+   ]
+  },
+  {
+   "text": "Good here. Good there. Safe from the Fire.",
+   "ur": "یہاں بھلائی، وہاں بھلائی، آگ سے حفاظت"
+  },
+  {
+   "text": "Everything you'd ask, in one line.",
+   "ur": "جو کچھ آپ مانگتے، سب ایک سطر میں",
+   "size": 96
+  },
+  {
+   "text": "Make it your last dua today.",
+   "ur": "آج کی آخری دعا یہی ہو",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. No people except where the scene asks for one ordinary modern person.",
+  "dark_keys": [
+   "s6",
+   "s7"
+  ],
+  "dawn_keys": [
+   "s4"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary modern young man with raised open palms in dua, eyes closed, warm light, emotional.",
+   "s2": "A cluttered desk with a long handwritten list, a phone, medicine bottle and family photo frame, soft lamp light, no people.",
+   "s3": "An ancient courtyard of a mud-brick mosque in Madinah at dusk, palm trunks and lamp light, nobody there.",
+   "s4": "A wide golden sunrise over the sea and green hills, rays across the sky.",
+   "s5": "A lush green valley with a river under a bright sky, peaceful and rich.",
+   "s6": "A single lit lantern on a prayer mat in a dark room, calm.",
+   "s7": "Night sky full of stars over a quiet modern home with one lit window."
+  },
+  "face_keys": [
+   "s1"
+  ]
+ },
+ "pauses": {
+  "1": 0.2,
+  "2": 0.4,
+  "3": 0.4,
+  "4": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

@@ -1,0 +1,90 @@
+{
+ "id": "89-three-deeds",
+ "v2": true,
+ "lines": [
+  "When you die, every deed stops. Except three.",
+  "Your prayers, your fasts, your charity. The moment you die, the book is closed.",
+  "The Prophet, peace be upon him, said: When a person dies, his deeds come to an end, except three.",
+  "Charity that keeps flowing.",
+  "Knowledge that people keep benefiting from.",
+  "And a righteous child who prays for him.",
+  "Start one of the three today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "When you die, every deed stops. Except 3.",
+   "ur": "موت کے بعد ہر عمل رک جاتا ہے، سوائے تین کے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The book is closed.",
+   "ur": "اعمال نامہ بند"
+  },
+  {
+   "text": "“Except three.”",
+   "ur": "سوائے تین کے",
+   "ref": "Sahih Muslim 1631",
+   "size": 110
+  },
+  {
+   "text": "1. Charity that keeps flowing",
+   "ur": "صدقۂ جاریہ",
+   "ref": "Sahih Muslim 1631"
+  },
+  {
+   "text": "2. Knowledge that benefits",
+   "ur": "نفع دینے والا علم"
+  },
+  {
+   "text": "3. A righteous child who prays for him",
+   "ur": "نیک اولاد جو دعا کرے",
+   "size": 92
+  },
+  {
+   "text": "Start one of the three today.",
+   "ur": "آج ان تین میں سے ایک شروع کریں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s1",
+   "s2"
+  ],
+  "dawn_keys": [
+   "s7"
+  ],
+  "scenes": {
+   "s1": "An old wooden book closing slowly on a dark table, a candle going out beside it, smoke curling.",
+   "s2": "An empty prayer mat in a dim room with a pair of reading glasses and prayer beads left on it, nobody there.",
+   "s3": "A quiet graveyard with simple stone markers at sunset, long shadows, birds in the sky.",
+   "s4": "Clear water flowing from a stone well-spout into a basin in a village, people far away, bright day.",
+   "s5": "Open books stacked on a wooden school desk in a sunny classroom with empty benches.",
+   "s6": "A small child's prayer mat with a little white prayer cap and a tiny Quran stand on it, soft morning light, nobody there.",
+   "s7": "A young tree sapling planted in rich soil, sunlight, new leaves."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.4,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

@@ -1,0 +1,81 @@
+{
+ "id": "81-sickness",
+ "v2": true,
+ "lines": [
+  "Your illness isn't wasted. Not even the prick of a thorn.",
+  "Abdullah ibn Mas'ud, may Allah be pleased with him, visited the Prophet, peace be upon him, burning with fever.",
+  "He said: Yes, my fever is like the fever of two men.",
+  "Then he said: No Muslim is struck by sickness or any harm, but Allah drops his sins, as a tree sheds its leaves.",
+  "And he said: even the prick of a thorn, Allah wipes away some of his sins for it.",
+  "So the pain you are carrying is not for nothing. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Your illness isn't wasted. Not even a thorn.",
+   "ur": "آپ کی بیماری ضائع نہیں، ایک کانٹا بھی نہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The Prophet ﷺ, burning with fever.",
+   "ur": "نبی ﷺ کو شدید بخار تھا",
+   "ref": "Sahih al-Bukhari 5660"
+  },
+  {
+   "text": "“Like the fever of two men.”",
+   "ur": "دو آدمیوں جتنا بخار"
+  },
+  {
+   "text": "Sins fall, as a tree sheds its leaves.",
+   "ur": "گناہ ایسے جھڑتے ہیں جیسے درخت کے پتے",
+   "ref": "Sahih al-Bukhari 5660",
+   "size": 92
+  },
+  {
+   "text": "Even the prick of a thorn.",
+   "ur": "کانٹا چبھنے پر بھی",
+   "ref": "Sahih al-Bukhari 5641"
+  },
+  {
+   "text": "Your pain is not for nothing.",
+   "ur": "آپ کا درد بے کار نہیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. No people except where the scene asks for one ordinary modern person.",
+  "dark_keys": [],
+  "dawn_keys": [
+   "s6"
+  ],
+  "scenes": {
+   "s1": "Close-up of a tired ordinary modern man lying ill in a hospital bed, pale face, eyes half open, a drip line beside him, soft window light.",
+   "s2": "An ancient mud-brick room in Madinah with a simple bed mat and a clay water jug, warm afternoon light, nobody there.",
+   "s3": "A damp cloth folded beside a clay bowl of cool water on a wooden floor, soft light.",
+   "s4": "A large autumn tree shedding golden leaves in the wind, leaves falling everywhere, bright sky.",
+   "s5": "Close-up of a single sharp thorn on a green branch with a tiny drop of dew, shallow depth of field.",
+   "s6": "Sunlight streaming through a hospital window onto a bedside table with a glass of water and a small plant, hopeful morning."
+  },
+  "face_keys": [
+   "s1"
+  ]
+ },
+ "pauses": {
+  "1": 0.2,
+  "3": 0.4,
+  "4": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}
