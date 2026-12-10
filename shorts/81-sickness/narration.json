@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Not one thorn of your pain is wasted.",
+  "Abdullah ibn Mas'ud, may Allah be pleased with him, visited the Prophet, peace be upon him, burning with fever.",
+  "He said: Yes, my fever is like the fever of two men.",
+  "Then he said: No Muslim is struck by sickness or any harm, but Allah drops his sins, as a tree sheds its leaves.",
+  "And he said: even the prick of a thorn, Allah wipes away some of his sins for it.",
+  "So the pain you are carrying is not for nothing. Send this to someone who needs it."
+ ]
+}

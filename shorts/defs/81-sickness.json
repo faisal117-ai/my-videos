@@ -2,7 +2,7 @@
  "id": "81-sickness",
  "v2": true,
  "lines": [
-  "Your illness isn't wasted. Not even the prick of a thorn.",
+  "Not one thorn of your pain is wasted.",
   "Abdullah ibn Mas'ud, may Allah be pleased with him, visited the Prophet, peace be upon him, burning with fever.",
   "He said: Yes, my fever is like the fever of two men.",
   "Then he said: No Muslim is struck by sickness or any harm, but Allah drops his sins, as a tree sheds its leaves.",
@@ -11,8 +11,8 @@
  ],
  "beats": [
   {
-   "text": "Your illness isn't wasted. Not even a thorn.",
-   "ur": "آپ کی بیماری ضائع نہیں، ایک کانٹا بھی نہیں",
+   "text": "Not one thorn of your pain is wasted.",
+   "ur": "آپ کے درد کا ایک کانٹا بھی ضائع نہیں",
    "hook": true,
    "reveal": false,
    "split_hook": true
@@ -54,7 +54,7 @@
  ],
  "scenes": {
   "look": "photoreal",
-  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. No people except where the scene asks for one ordinary modern person.",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
   "dark_keys": [],
   "dawn_keys": [
    "s6"
@@ -62,10 +62,10 @@
   "scenes": {
    "s1": "Close-up of a tired ordinary modern man lying ill in a hospital bed, pale face, eyes half open, a drip line beside him, soft window light.",
    "s2": "An ancient mud-brick room in Madinah with a simple bed mat and a clay water jug, warm afternoon light, nobody there.",
-   "s3": "A damp cloth folded beside a clay bowl of cool water on a wooden floor, soft light.",
-   "s4": "A large autumn tree shedding golden leaves in the wind, leaves falling everywhere, bright sky.",
+   "s3": "A damp folded cloth beside a clay bowl of cool water on a wooden floor in an empty ancient room, soft light, nobody there.",
+   "s4": "A large autumn tree shedding golden leaves in the wind, leaves falling everywhere, bright sky, empty field, nobody there.",
    "s5": "Close-up of a single sharp thorn on a green branch with a tiny drop of dew, shallow depth of field.",
-   "s6": "Sunlight streaming through a hospital window onto a bedside table with a glass of water and a small plant, hopeful morning."
+   "s6": "Sunlight streaming through a hospital window onto a bedside table with a glass of water and a small plant, hopeful morning, empty room."
   },
   "face_keys": [
    "s1"

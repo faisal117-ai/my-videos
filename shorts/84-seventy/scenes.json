@@ -1,0 +1,18 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [],
+ "dawn_keys": [
+  "s7"
+ ],
+ "scenes": {
+  "s1": "An immense crowd of tiny figures filling the whole horizon under a golden sky, seen from very far, no faces, nobody stands out.",
+  "s2": "A vast empty desert plain with a single faint path and no one on it, lonely, wide sky.",
+  "s3": "An endless multitude of tiny people stretching to the horizon at sunrise, seen from very far, no faces.",
+  "s4": "Radiant golden gates of light opening onto a lush green garden, glowing.",
+  "s5": "A black crow on a dry branch against a grey sky, symbolic of omens, moody.",
+  "s6": "A single strong tree standing firm in a storm on a hill, wind and rain, light breaking through.",
+  "s7": "A calm sunrise over the sea, golden light, peaceful."
+ },
+ "aspect": "9:16"
+}

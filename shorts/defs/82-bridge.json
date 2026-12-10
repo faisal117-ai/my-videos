@@ -2,14 +2,14 @@
  "id": "82-bridge",
  "v2": true,
  "lines": [
-  "A bridge over Hell. And we will have to cross it.",
+  "A bridge over Hell. We must cross it.",
   "The Companions asked: O Messenger of Allah, what is the bridge?",
   "He said: It is slippery, with hooks and thorns along it.",
-  "Some will cross in the blink of an eye. Some like lightning, like the wind, like fast horses.",
-  "Some will be scratched and saved. Some will fall. And the last will be dragged across.",
+  "Some cross in the blink of an eye. Some like lightning, some like the wind.",
+  "Some are scratched and saved. Some fall. The last is dragged across.",
   "That day, even the messengers will only say:",
   "اللَّهُمَّ سَلِّمْ سَلِّمْ",
-  "O Allah, grant safety, grant safety. Your crossing is being built today. Send this to someone who needs it."
+  "O Allah, grant safety. Your crossing is built today. Send this to someone who needs it."
  ],
  "beats": [
   {
@@ -48,7 +48,7 @@
    "ref": "Sahih Muslim 182"
   },
   {
-   "text": "Your crossing is being built today.",
+   "text": "Your crossing is built today.",
    "ur": "آپ کا پل آج بن رہا ہے",
    "follow": "Send this to someone who needs it",
    "stay": true
@@ -81,7 +81,7 @@
    "s1": "A long narrow stone bridge stretching over a vast glowing abyss of fire and smoke, dark red sky, dramatic.",
    "s2": "A dark stormy sky over an immense chasm, a thin bridge disappearing into mist, ominous.",
    "s3": "Close-up of iron hooks and long curved thorns along the edge of a narrow slippery bridge, firelight below.",
-   "s4": "A brilliant bolt of lightning striking across a dark sky above a narrow bridge, motion blur.",
+   "s4": "A brilliant bolt of lightning striking across a dark sky above a long narrow empty stone bridge, nobody on it.",
    "s5": "A torn piece of cloth caught on an iron hook at the edge of a narrow bridge over fire, smoke drifting.",
    "s6": "Dark clouds parting high above the abyss, a faint calm light breaking through.",
    "s7": "A narrow bridge seen from its far end, a calm bright light ahead, fire far below.",

@@ -1,0 +1,19 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [],
+ "dawn_keys": [
+  "s8"
+ ],
+ "scenes": {
+  "s1": "A colossal ancient tree in a lush green paradise garden, its canopy so wide it fills the whole sky, golden light rays through the leaves, a river below.",
+  "s2": "A single large oak tree in an open field on a sunny day, ordinary size, blue sky.",
+  "s3": "A riderless saddled horse galloping along an endless path under a vast canopy of giant leaves, dappled light; no rider, no person.",
+  "s4": "An open old Quran on a wooden stand in soft window light, pages blurred so no letters can be read.",
+  "s5": "Deep cool shade under endless green branches stretching to the horizon, soft light, a gentle stream.",
+  "s6": "Wide view of an endless canopy of trees seen from above, glowing in warm light, clouds below.",
+  "s7": "A wooden bow lying on lush green grass beside crystal water in a radiant garden, glowing light.",
+  "s8": "A peaceful bench-free garden path leading into vast shaded green trees, sunlight beyond, inviting."
+ },
+ "aspect": "9:16"
+}

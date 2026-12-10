@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "On Judgement Day, even a sheep gets its justice.",
+  "A hornless sheep is struck by a horned one. No court. No witness. It seems forgotten.",
+  "The Prophet, peace be upon him, said: Rights will certainly be paid back to their owners on the Day of Resurrection.",
+  "Even the hornless sheep will take its right from the horned one.",
+  "If Allah does not forget a sheep, He has not forgotten what was done to you.",
+  "And He has not forgotten what we did to others. Send this to someone who needs it."
+ ]
+}

@@ -2,7 +2,7 @@
  "id": "89-three-deeds",
  "v2": true,
  "lines": [
-  "When you die, every deed stops. Except three.",
+  "All deeds stop at death, except three.",
   "Your prayers, your fasts, your charity. The moment you die, the book is closed.",
   "The Prophet, peace be upon him, said: When a person dies, his deeds come to an end, except three.",
   "Charity that keeps flowing.",
@@ -12,8 +12,8 @@
  ],
  "beats": [
   {
-   "text": "When you die, every deed stops. Except 3.",
-   "ur": "موت کے بعد ہر عمل رک جاتا ہے، سوائے تین کے",
+   "text": "At death, every deed stops. Except 3.",
+   "ur": "موت پر ہر عمل رک جاتا ہے، سوائے تین کے",
    "hook": true,
    "reveal": false,
    "split_hook": true

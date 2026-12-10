@@ -1,0 +1,22 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [],
+ "dawn_keys": [
+  "s7"
+ ],
+ "scenes": {
+  "s1": "Close-up of an ordinary modern woman in a dark hijab, tearful eyes looking down, soft window light, grief.",
+  "s2": "An empty doorway of an ancient mud-brick house in Madinah at dusk, a lamp burning inside, nobody there.",
+  "s3": "An oil lamp burning on a low wooden shelf in an empty ancient mud-brick room at night, nobody there.",
+  "s4": "An empty prayer mat facing a window with soft dawn light, prayer beads resting on it, nobody there.",
+  "s5": "Rain drops on a window glass with blurred warm light behind, close-up, hope.",
+  "s6": "A tall palm tree against an orange and purple evening sky on a windy hilltop, palm fronds moving.",
+  "s7": "Bright sunrise over endless palm groves, golden light filling the sky, nobody there.",
+  "s8": "A modern bedroom window at night with a small lamp and an empty prayer mat, calm, nobody there."
+ },
+ "face_keys": [
+  "s1"
+ ],
+ "aspect": "9:16"
+}

@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Every night, Allah asks. Most of us sleep.",
+  "You think your dua is too small, or too late.",
+  "The Prophet, peace be upon him, said: Our Lord descends every night to the nearest heaven, when the last third of the night remains, and says:",
+  "مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ",
+  "Who is calling upon Me, that I may answer him? Who is asking Me, that I may give him? Who is seeking My forgiveness, that I may forgive him?",
+  "Tonight, wake before Fajr, and answer Him. Send this to someone who needs it."
+ ]
+}

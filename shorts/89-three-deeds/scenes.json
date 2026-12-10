@@ -1,0 +1,21 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s1",
+  "s2"
+ ],
+ "dawn_keys": [
+  "s7"
+ ],
+ "scenes": {
+  "s1": "An old wooden book closing slowly on a dark table, a candle going out beside it, smoke curling.",
+  "s2": "An empty prayer mat in a dim room with a pair of reading glasses and prayer beads left on it, nobody there.",
+  "s3": "A quiet graveyard with simple stone markers at sunset, long shadows, birds in the sky.",
+  "s4": "Clear water flowing from a stone well-spout into a basin in a village, people far away, bright day.",
+  "s5": "Open books stacked on a wooden school desk in a sunny classroom with empty benches.",
+  "s6": "A small child's prayer mat with a little white prayer cap and a tiny Quran stand on it, soft morning light, nobody there.",
+  "s7": "A young tree sapling planted in rich soil, sunlight, new leaves."
+ },
+ "aspect": "9:16"
+}
