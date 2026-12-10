@@ -1,0 +1,45 @@
+{
+ "look": "photoreal",
+ "style": "Photoreal historical drama film still, Arabia about 1,400 years ago: the plain below Mount Uhud near Madinah, a huge red-brown rocky mountain, a small rocky hill in front of it, dry ground, a few palm trees, desert hills. Full-frame 16:9, wide cinematic composition, keep the lower fifth simple (captions sit there). ABSOLUTELY NO PEOPLE unless the scene asks for a distant army (then many tiny figures far away, no single figure stands out, no faces). No prophet, no companion, no angel, no glowing being, no writing, no symbols, no flags with writing. Vivid rich colours, strong contrast.",
+ "aspect": "16:9",
+ "dark_keys": [
+  "a9",
+  "a14",
+  "b2",
+  "b3"
+ ],
+ "dawn_keys": [
+  "a0",
+  "a11",
+  "b0",
+  "b4",
+  "b5"
+ ],
+ "scenes": {
+  "a0": "A small rocky hill at the foot of a huge red-brown mountain, morning light; on the hilltop, bows and quivers of arrows lie on the rocks, nobody there; dust drifting over the plain below.",
+  "a1": "Wide view of the huge red-brown Mount Uhud, a tall cloud of battle dust in the plain below, two armies of tiny figures far away clashing, no faces.",
+  "a2": "Far away across a dusty plain, a large army of tiny figures breaking apart and running toward distant hills, plain banners without writing falling, dust everywhere; nobody stands out.",
+  "a3": "Close-up on a hilltop rock: a wooden bow and a leather quiver full of arrows resting against it, the plain and a cloud of dust far below, dramatic morning light.",
+  "a4": "Dark birds of prey circling high in the sky over a dusty battlefield, the red mountain behind, tense light.",
+  "a5": "A line of arrows stuck upright in the ground along the edge of a small rocky hill, looking down at the dusty plain, low sun.",
+  "a6": "An abandoned army camp on a plain: many tents, tethered camels, scattered sacks, chests and bundles of cloth, nobody there, dust blowing, the mountain far behind.",
+  "a7": "Close-up of scattered goods in the sand: bronze vessels, rolled cloth, a leather bag spilling silver coins, an overturned chest, dust in the air.",
+  "a8": "The top of a small rocky hill seen from behind, bows and quivers left lying on the rocks, a single spear standing, wind lifting dust, the plain below.",
+  "a9": "A huge wall of dark dust rising over an empty plain at the foot of the mountain, the sun dimmed behind it, ominous; no people anywhere, nobody in the foreground.",
+  "a10": "A dropped sword and a dented iron helmet lying in the dust of a battlefield, haze and smoke behind, nobody there.",
+  "a11": "The ridge of Mount Uhud in warm golden light, a soft glowing sky behind the peak, a gentle breeze moving dry grass in the foreground, peaceful.",
+  "a12": "A broken iron helmet and a round leather shield lying on rocks, a few drops of water on the shield, soft light, nobody there.",
+  "a13": "Many simple graves marked with plain stones at the foot of the red mountain, evening light, long shadows, quiet; the picture fills the whole frame edge to edge, sky at the top, no black bars.",
+  "a14": "Mount Uhud at night under a deep starry sky, the plain dark and silent.",
+  "a15": "An old leather-bound book on a wooden reading stand beside a small oil lamp in a dim mud-brick room, warm light, the book closed.",
+  "b0": "The desert town of Makkah 1,400 years ago in a valley between dark rocky hills at dusk, many flat-roofed houses, smoke from fires, nobody visible.",
+  "b1": "A huge army of thousands of tiny soldiers marching out of a desert valley in long columns, many camels and horses, plain banners without writing, a tall dust cloud, seen from very far away; nobody stands out.",
+  "b2": "A quiet room at night in a mud-brick house, a simple sleeping mat, a small oil lamp glowing, a window showing stars, nobody there.",
+  "b3": "A sword lying on a dark cloth, its blade broken in the middle, the two pieces apart, dramatic low light.",
+  "b4": "The two broken pieces of a sword blade lying on sand at sunset, long shadows, the red mountain far behind.",
+  "b5": "Madinah at first light: palm groves and mud-brick houses, a long column of tiny figures leaving the town on foot toward a far red mountain, seen from very far away; nobody stands out, no faces.",
+  "b6": "A dusty road between palm trees: far away a group of tiny figures walking back toward the town while the main column goes on toward the mountain, seen from very far; no faces.",
+  "b7": "Two small clusters of tents on a windswept plain under heavy clouds, then a shaft of sunlight breaking through the clouds onto them, hopeful.",
+  "b8": "Seen from very far and high: a small army of tiny figures at the foot of Mount Uhud, and across the plain a far bigger army of tiny figures with many horses and camels; nobody stands out, no faces."
+ }
+}
