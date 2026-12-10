@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "At night he recited the Quran, and his horse went wild.",
+  "He stopped, and it calmed. He recited again, and it jumped again.",
+  "His son lay near the horse. Afraid for him, he looked up.",
+  "Above him was something like a cloud, filled with lamps, rising until it was gone.",
+  "In the morning, Usayd ibn Hudayr, may Allah be pleased with him, told the Prophet, peace be upon him.",
+  "He said: Those were angels, who came close to hear your voice. Had you kept reciting, people would have seen them.",
+  "Recite one page tonight. Send this to someone who needs it."
+ ]
+}

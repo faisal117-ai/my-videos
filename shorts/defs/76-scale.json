@@ -1,0 +1,83 @@
+{
+ "id": "76-scale",
+ "v2": true,
+ "lines": [
+  "Your deeds feel light? Two phrases weigh heavy on the Scale.",
+  "On the Day of Judgement, every deed is placed on the Scale. Most of us fear ours will be light.",
+  "The Prophet, peace be upon him, said: two words are light on the tongue, heavy on the Scale, and beloved to the Most Merciful.",
+  "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+  "Glory be to Allah, and His is the praise. Glory be to Allah, the Most Great.",
+  "Say them now, before you scroll. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Your deeds feel light? *Two phrases* weigh heavy.",
+   "ur": "اعمال ہلکے لگتے ہیں؟ دو جملے میزان پر بھاری ہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Every deed, on the Scale.",
+   "ur": "ہر عمل، میزان پر"
+  },
+  {
+   "text": "“Light on the tongue, *heavy* on the Scale.”",
+   "ur": "زبان پر ہلکے، میزان پر بھاری",
+   "ref": "Sahih al-Bukhari 6406"
+  },
+  {
+   "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+   "translation": "Glory be to Allah and His is the praise; glory be to Allah, the Most Great",
+   "ref": "Sahih al-Bukhari 6406"
+  },
+  {
+   "text": "Seconds to say. *Heavy* on the Scale.",
+   "ur": "کہنے میں چند لمحے، میزان پر بھاری",
+   "size": 100
+  },
+  {
+   "text": "Say them now, before you scroll.",
+   "ur": "ابھی پڑھیں، آگے بڑھنے سے پہلے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "dark_keys": [
+   "s2"
+  ],
+  "dawn_keys": [
+   "s6"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary middle-aged man's face, worried, eyes lowered in thought, warm window light in a simple home.",
+   "s2": "A giant ancient golden balance scale standing alone on a vast plain under a dramatic stormy sky, both pans empty.",
+   "s3": "Wooden prayer beads (tasbih) resting on a small wooden table by a sunlit window.",
+   "s4": "A golden balance scale with one pan glowing with light and pressed far down, rays of light around it.",
+   "s5": "Close-up of prayer beads glowing softly in a beam of golden light, rich colours.",
+   "s6": "A bright sunrise over a calm green valley with a river."
+  }
+ },
+ "pauses": {
+  "2": 0.4,
+  "3": 0.6,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

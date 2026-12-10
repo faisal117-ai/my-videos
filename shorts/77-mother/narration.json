@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Would a mother ever throw her own baby into a fire?",
+  "Captives were brought to the Prophet, peace be upon him. Among them, a woman was searching desperately.",
+  "Whenever she found a child, she held it to her chest and fed it.",
+  "He asked: Do you think this woman would throw her child into the fire? They said: No, not if she can stop it.",
+  "He said: Allah is more merciful to His servants than this woman is to her child.",
+  "If you feel too far from His mercy, remember her. Send this to someone who needs it."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "77-mother",
+ "v2": true,
+ "lines": [
+  "Would a mother ever throw her own baby into a fire?",
+  "Captives were brought to the Prophet, peace be upon him. Among them, a woman was searching desperately.",
+  "Whenever she found a child, she held it to her chest and fed it.",
+  "He asked: Do you think this woman would throw her child into the fire? They said: No, not if she can stop it.",
+  "He said: Allah is more merciful to His servants than this woman is to her child.",
+  "If you feel too far from His mercy, remember her. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Would a mother throw her baby into a *fire*?",
+   "ur": "کیا کوئی ماں اپنے بچے کو آگ میں ڈال سکتی ہے؟",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "A mother, searching among the captives.",
+   "ur": "قیدیوں میں تلاش کرتی ایک ماں",
+   "ref": "Sahih al-Bukhari 5999"
+  },
+  {
+   "text": "Every child she found, she held close.",
+   "ur": "جو بچہ ملتا، اسے سینے سے لگا لیتی"
+  },
+  {
+   "text": "“Would she throw her child into the fire?”",
+   "ur": "کیا یہ اپنے بچے کو آگ میں ڈالے گی؟"
+  },
+  {
+   "text": "Allah is *more merciful* to His servants than she is to her child.",
+   "ur": "اللہ اپنے بندوں پر اس ماں سے زیادہ مہربان ہے",
+   "ref": "Sahih al-Bukhari 5999",
+   "size": 92
+  },
+  {
+   "text": "Too far from His mercy? Remember her.",
+   "ur": "رحمت سے دور لگتے ہیں؟ اس ماں کو یاد رکھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s1",
+   "s4"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "scenes": {
+   "s1": "An empty small baby blanket lying on the sand beside a glowing campfire at night in an ancient desert camp, sparks rising.",
+   "s2": "An ancient desert camp at dusk with tents and cooking smoke, a long line of camels, people only far away and tiny, no faces.",
+   "s3": "Inside a dark woven Bedouin goat-hair tent: a small empty wooden baby cradle with a soft blanket, warm oil-lamp light.",
+   "s4": "Close-up of campfire flames and embers rising into the dark.",
+   "s5": "Warm golden light pouring through clouds over a desert at sunrise.",
+   "s6": "A peaceful bright morning at a desert oasis: a black Bedouin goat-hair tent beside palm trees and a gentle stream."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "3": 0.5,
+  "4": 0.6,
+  "5": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}

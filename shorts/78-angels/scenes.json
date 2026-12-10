@@ -1,0 +1,25 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s6",
+  "s7"
+ ],
+ "dawn_keys": [
+  "s5"
+ ],
+ "scenes": {
+  "s1": "Night in a small mud-brick courtyard: a dark-brown horse tied to a wooden post rears up in fear, an oil lamp glowing on the ground, crescent moon and palm trees.",
+  "s2": "The same dark-brown horse standing calm beside a mud-brick wall at night, lit by a small oil lamp.",
+  "s3": "Close-up of a horse's hooves stamping beside an empty woven sleeping mat in a courtyard at night, lamp glow.",
+  "s4": "A luminous cloud filled with countless small glowing lamps hanging in a starry night sky above palm trees, soft rays of light.",
+  "s5": "A quiet ancient mud-brick town with palm trees at dawn, soft blue and gold light.",
+  "s6": "A vast soft cloud of countless tiny glowing lights drifting upward and spreading out among the stars over dark palm trees, no shapes, no structure.",
+  "s7": "An old handwritten Quran manuscript open on a wooden stand beside an oil lamp at night."
+ },
+ "aspect": "9:16"
+}

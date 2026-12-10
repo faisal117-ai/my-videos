@@ -1,0 +1,96 @@
+{
+ "id": "78-angels",
+ "v2": true,
+ "lines": [
+  "At night he recited the Quran, and his horse went wild.",
+  "He stopped, and it calmed. He recited again, and it jumped again.",
+  "His son lay near the horse. Afraid for him, he looked up.",
+  "Above him was something like a cloud, filled with lamps, rising until it was gone.",
+  "In the morning, Usayd ibn Hudayr, may Allah be pleased with him, told the Prophet, peace be upon him.",
+  "He said: Those were angels, who came close to hear your voice. Had you kept reciting, people would have seen them.",
+  "Recite one page tonight. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "His horse panicked… then the *sky lit up*.",
+   "ur": "گھوڑا بے قابو ہوا… پھر آسمان روشن ہو گیا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "He stopped: calm. He recited: it jumped.",
+   "ur": "رکے تو سکون، پڑھا تو پھر اچھلا"
+  },
+  {
+   "text": "His son lay near the horse.",
+   "ur": "بیٹا گھوڑے کے پاس لیٹا تھا"
+  },
+  {
+   "text": "A cloud, filled with *lamps*.",
+   "ur": "ایک بادل، چراغوں سے بھرا",
+   "size": 100
+  },
+  {
+   "text": "Usayd ibn Hudayr (RA)",
+   "ur": "اسید بن حضیر رضی اللہ عنہ",
+   "ref": "Sahih al-Bukhari 5018"
+  },
+  {
+   "text": "“Those were *angels*, who came close to hear your voice.”",
+   "ur": "وہ فرشتے تھے جو تمہاری آواز سننے قریب آئے",
+   "ref": "Sahih al-Bukhari 5018"
+  },
+  {
+   "text": "Recite one page tonight.",
+   "ur": "آج رات ایک صفحہ پڑھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "clips": {
+  "s1": "The horse rears up and stamps its hooves in fear, the oil lamp flame flickers, dust rises; camera holds still."
+ },
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "dark_keys": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s6",
+   "s7"
+  ],
+  "dawn_keys": [
+   "s5"
+  ],
+  "scenes": {
+   "s1": "Night in a small mud-brick courtyard: a dark-brown horse tied to a wooden post rears up in fear, an oil lamp glowing on the ground, crescent moon and palm trees.",
+   "s2": "The same dark-brown horse standing calm beside a mud-brick wall at night, lit by a small oil lamp.",
+   "s3": "Close-up of a horse's hooves stamping beside an empty woven sleeping mat in a courtyard at night, lamp glow.",
+   "s4": "A luminous cloud filled with countless small glowing lamps hanging in a starry night sky above palm trees, soft rays of light.",
+   "s5": "A quiet ancient mud-brick town with palm trees at dawn, soft blue and gold light.",
+   "s6": "A vast soft cloud of countless tiny glowing lights drifting upward and spreading out among the stars over dark palm trees, no shapes, no structure.",
+   "s7": "An old handwritten Quran manuscript open on a wooden stand beside an oil lamp at night."
+  }
+ },
+ "pauses": {
+  "1": 0.2,
+  "3": 0.3,
+  "4": 0.2,
+  "5": 0.3,
+  "6": 0.2
+ },
+ "turn": 5,
+ "hum": 5
+}

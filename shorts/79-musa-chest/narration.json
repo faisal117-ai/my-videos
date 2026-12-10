@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Even Musa, alayhis salaam, was afraid to speak.",
+  "Allah sent him to Pharaoh. He said: My Lord, I fear my breast will tighten, and my tongue will not be fluent.",
+  "So he asked his Lord:",
+  "رَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي",
+  "My Lord, expand for me my breast, ease for me my task, and untie the knot from my tongue.",
+  "And Allah said: You have been granted your request, O Musa.",
+  "Before an exam, an interview or a hard talk, say it. Send this to someone who needs it."
+ ]
+}

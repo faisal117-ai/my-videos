@@ -1,0 +1,102 @@
+{
+ "id": "79-musa-chest",
+ "v2": true,
+ "lines": [
+  "Even Musa, alayhis salaam, was afraid to speak.",
+  "Allah sent him to Pharaoh. He said: My Lord, I fear my breast will tighten, and my tongue will not be fluent.",
+  "So he asked his Lord:",
+  "رَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي، وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي",
+  "My Lord, expand for me my breast, ease for me my task, and untie the knot from my tongue.",
+  "And Allah said: You have been granted your request, O Musa.",
+  "Before an exam, an interview or a hard talk, say it. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Even Musa (AS) was *afraid to speak*.",
+   "ur": "حضرت موسیٰؑ بھی بولنے سے ڈرتے تھے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“My breast will tighten… my tongue will not be fluent.”",
+   "ur": "میرا سینہ تنگ ہو گا، زبان نہیں چلے گی",
+   "ref": "Ash-Shu'ara 26:12–13"
+  },
+  {
+   "text": "So he asked his Lord.",
+   "ur": "تو انہوں نے اپنے رب سے مانگا"
+  },
+  {
+   "q": "20:25",
+   "ar_words": [
+    2,
+    5
+   ],
+   "en": "My Lord, expand for me my breast [with assurance]",
+   "ref": "Ta-Ha 20:25",
+   "ur_a": [
+    "پروردگار،",
+    "کھول دے"
+   ]
+  },
+  {
+   "text": "Ease my task. Untie my tongue.",
+   "ur": "میرا کام آسان کر، میری زبان کی گرہ کھول",
+   "ref": "Ta-Ha 20:26–27"
+  },
+  {
+   "text": "“You have been granted your request, *O Musa*.”",
+   "ur": "تمہاری درخواست قبول ہوئی، اے موسیٰ",
+   "ref": "Ta-Ha 20:36",
+   "size": 92
+  },
+  {
+   "text": "Exam? Interview? Hard talk? Say it.",
+   "ur": "امتحان، انٹرویو یا مشکل بات؟ یہ دعا پڑھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "dark_keys": [
+   "s2",
+   "s3"
+  ],
+  "dawn_keys": [
+   "s6"
+  ],
+  "scenes": {
+   "s1": "Close-up of a nervous young man in a modern blue shirt in a modern office waiting room before a job interview, swallowing, eyes anxious, today's world, soft light.",
+   "s2": "A vast ancient Egyptian palace hall with giant statues and stone pillars lit by torches, empty and imposing.",
+   "s3": "A lone path across a desert at night under countless stars, leading toward distant city lights.",
+   "s4": "A rocky mountain at dawn with light breaking over the peak, wide desert below.",
+   "s5": "Golden light rays breaking through clouds over a desert valley.",
+   "s6": "Sunlight bursting through clouds over a wide open sea, bright and hopeful.",
+   "s7": "A desk with an exam paper and a pen in bright morning light, an empty chair."
+  }
+ },
+ "pauses": {
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.4,
+  "6": 0.3
+ },
+ "turn": 5,
+ "hum": 3
+}

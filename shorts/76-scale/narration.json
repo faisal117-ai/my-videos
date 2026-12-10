@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Your deeds feel light? Two phrases weigh heavy on the Scale.",
+  "On the Day of Judgement, every deed is placed on the Scale. Most of us fear ours will be light.",
+  "The Prophet, peace be upon him, said: two words are light on the tongue, heavy on the Scale, and beloved to the Most Merciful.",
+  "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+  "Glory be to Allah, and His is the praise. Glory be to Allah, the Most Great.",
+  "Say them now, before you scroll. Send this to someone who needs it."
+ ]
+}
