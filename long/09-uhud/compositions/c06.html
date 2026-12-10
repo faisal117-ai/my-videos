@@ -1,0 +1,112 @@
+<template>
+  <style>
+    #c06 { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    .c06-st { position: absolute; border-radius: 50%; background: #eef4ff; box-shadow: 0 0 6px rgba(220,235,255,0.9); }
+    .c06-mote { position: absolute; border-radius: 50%; }
+    .c06-full { position: absolute; inset: 0; }
+    .c06-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+    .c06-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    .c06-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 300px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.75), rgba(0,0,0,0)); }
+    .c06-cap { position: absolute; left: 210px; right: 210px; bottom: 64px; text-align: center;
+      font-family: "Cormorant Garamond"; font-weight: 600; font-size: 54px; line-height: 1.12; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c06-cardwrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 80%); }
+    .c06-card { max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+    .c06-ar { font-family: "Amiri Quran"; font-size: 70px; line-height: 1.8; color: #fff6e6; text-shadow: 0 0 30px rgba(215,236,255,0.4); }
+    .c06-en { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 50px; line-height: 1.18; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c06-ctext { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 76px; line-height: 1.1; color: #f5ead6;
+      text-shadow: 0 3px 22px rgba(0,0,0,0.9); }
+    .c06-hi { color: var(--accent); }
+    .c06-ref { font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 10px 24px; background: rgba(0,0,0,0.4); }
+    .c06-title { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 118px; line-height: 1.02; color: #f5ead6;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.8); }
+    .c06-tsub { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: var(--accent); }
+    .c06-mark { font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 0.32em; color: #f5ead6; }
+    .c06-mark span { color: var(--accent); }
+    .c06-endt { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: #f5ead6; }
+    .c06-btn { font-family: Inter, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; color: #120b08;
+      background: var(--accent); border-radius: 999px; padding: 18px 48px; }
+    .c06-label { position: absolute; left: 90px; top: 70px; }
+    .c06-label b { display: block; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.3em; color: var(--accent); }
+    .c06-label i { display: block; font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-size: 60px; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c06-brand { position: absolute; right: 80px; top: 70px; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px;
+      letter-spacing: 0.32em; color: rgba(245,234,214,0.7); }
+    .c06-brand span { color: var(--accent); }
+    .c06-fade { position: absolute; inset: 0; background: #000; }
+
+    .c06-ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
+    .c06-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #c06-phsc { position: absolute; inset: 0; }
+    .c06-phglow { position: absolute; inset: 0; opacity: 0; mix-blend-mode: screen; pointer-events: none;
+      background: radial-gradient(ellipse 60% 70% at 50% 55%, rgba(255,214,140,0.95) 0%, rgba(255,170,80,0.45) 40%, rgba(0,0,0,0) 75%); }
+  </style>
+  <div id="c06" data-composition-id="c06" data-width="1920" data-height="1080">
+    <div id="c06-scene" class="clip" data-start="0" data-duration="71.70" style="position:absolute;inset:0" data-layout-allow-overflow>
+      <div id="c06-cam" class="c06-cam"><div id="c06-phsc"><div id="c06-ph0" class="c06-ph"><img src="assets/gen/g0.jpg" alt=""></div><div id="c06-ph1" class="c06-ph"><img src="assets/gen/g1.jpg" alt=""></div><div id="c06-ph2" class="c06-ph"><img src="assets/gen/g2.jpg" alt=""></div><div id="c06-ph3" class="c06-ph"><img src="assets/gen/g3.jpg" alt=""></div><div id="c06-ph4" class="c06-ph"><img src="assets/gen/g4.jpg" alt=""></div><div id="c06-ph5" class="c06-ph"><img src="assets/gen/g5.jpg" alt=""></div><div id="c06-ph6" class="c06-ph"><img src="assets/gen/g6.jpg" alt=""></div><div id="c06-ph7" class="c06-ph"><img src="assets/gen/g7.jpg" alt=""></div></div>
+      </div>
+    </div>
+    <div id="c06-scr" class="c06-scrim clip" data-start="0" data-duration="71.70"></div>
+    <div id="c06-lab" class="c06-label clip" data-start="0.3" data-duration="4.6"><b>CHAPTER 6</b><i>The Wound</i></div>
+    <div id="c06-cp0" class="c06-cap clip" data-start="0.22" data-duration="2.30">Then the hardest moment came.</div>
+    <div id="c06-cp1" class="c06-cap clip" data-start="2.52" data-duration="3.44">The Prophet, peace be upon him, was wounded.</div>
+    <div id="c06-cp2" class="c06-cap clip" data-start="5.96" data-duration="3.62">His blessed face was cut, a tooth was broken,</div>
+    <div id="c06-cp3" class="c06-cap clip" data-start="9.58" data-duration="2.31">and the helmet broke on his head.</div>
+    <div id="c06-cp4" class="c06-cap clip" data-start="32.89" data-duration="4.60">and Ali, may Allah be pleased with him, poured the water.</div>
+    <div id="c06-cp5" class="c06-cap clip" data-start="37.49" data-duration="2.32">The blood would not stop.</div>
+    <div id="c06-cp6" class="c06-cap clip" data-start="39.81" data-duration="6.69">So she burnt a piece of a mat, and pressed its ash into the wound. And it stopped.</div>
+    <div id="c06-cp7" class="c06-cap clip" data-start="46.50" data-duration="3.90">Seerah books say a cry went up across the field,</div>
+    <div id="c06-cp8" class="c06-cap clip" data-start="50.40" data-duration="4.18">that the Prophet, peace be upon him, had been killed.</div>
+    <div id="c06-k0w" class="c06-cardwrap clip" data-start="11.93" data-duration="7.71"><div id="c06-k0" class="c06-card"><div class="c06-ctext">“How will a people succeed, who <span class="c06-hi">wounded</span> their Prophet?”</div><div class="c06-ref">Sahih Muslim 1791 (meaning)</div></div></div>
+    <div id="c06-k1w" class="c06-cardwrap clip" data-start="19.75" data-duration="8.00"><div id="c06-k1" class="c06-card"><div class="c06-ar" dir="rtl" lang="ar">لَيۡسَ لَكَ مِنَ ٱلۡأَمۡرِ شَيۡءٌ أَوۡ يَتُوبَ عَلَيۡهِمۡ أَوۡ يُعَذِّبَهُمۡ</div><div class="c06-en">“Not for you, [O Muhammad, but for Allah], is the decision whether He should [cut them down] or forgive them or punish them…”</div><div class="c06-ref">Ali &#x27;Imran 3:128</div></div></div>
+    <div id="c06-k2w" class="c06-cardwrap clip" data-start="54.62" data-duration="11.78"><div id="c06-k2" class="c06-card"><div class="c06-ar" dir="rtl" lang="ar">وَمَا مُحَمَّدٌ إِلَّا رَسُولࣱ قَدۡ خَلَتۡ مِن قَبۡلِهِ ٱلرُّسُلُۚ أَفَإِيْن مَّاتَ أَوۡ قُتِلَ ٱنقَلَبۡتُمۡ عَلَىٰٓ أَعۡقَٰبِكُمۡۚ</div><div class="c06-en">“Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels…”</div><div class="c06-ref">Ali &#x27;Imran 3:144</div></div></div>
+    <div id="c06-fadeIn" class="c06-fade clip" data-start="0" data-duration="0.55" style="opacity:1"></div>
+    <div id="c06-fadeOut" class="c06-fade clip" data-start="71.20" data-duration="0.50" style="opacity:0"></div>
+    <div id="c06-br" class="c06-brand clip" data-start="0" data-duration="71.70">HAQ <span>·</span> STORIES</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c06-phsc", {x: 0, y: 0}, {x: 5, y: 3.0, duration: 0.05, yoyo: true, repeat: 12, ease: "none", immediateRender: false}, 0.70);
+    tl.to("#c06-phsc", {x: 0, y: 0, duration: 0.08}, 1.45);
+    tl.set("#c06-ph0", {opacity: 1}, 0);
+    tl.fromTo("#c06-ph0", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 12.48, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#c06-ph0", {opacity: 0, duration: 0.3}, 12.53);
+    tl.fromTo("#c06-ph1", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 11.48);
+    tl.fromTo("#c06-ph1", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 8.81, ease: "none", immediateRender: false}, 11.48);
+    tl.to("#c06-ph1", {opacity: 0, duration: 0.3}, 20.35);
+    tl.fromTo("#c06-ph2", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 19.30);
+    tl.fromTo("#c06-ph2", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 8.28, ease: "none", immediateRender: false}, 19.30);
+    tl.to("#c06-ph2", {opacity: 0, duration: 0.3}, 27.63);
+    tl.fromTo("#c06-ph3", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 26.58);
+    tl.fromTo("#c06-ph3", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 11.39, ease: "none", immediateRender: false}, 26.58);
+    tl.to("#c06-ph3", {opacity: 0, duration: 0.3}, 38.02);
+    tl.fromTo("#c06-ph4", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 36.97);
+    tl.fromTo("#c06-ph4", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 10.01, ease: "none", immediateRender: false}, 36.97);
+    tl.to("#c06-ph4", {opacity: 0, duration: 0.3}, 47.03);
+    tl.fromTo("#c06-ph5", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 45.98);
+    tl.fromTo("#c06-ph5", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 9.20, ease: "none", immediateRender: false}, 45.98);
+    tl.to("#c06-ph5", {opacity: 0, duration: 0.3}, 55.22);
+    tl.fromTo("#c06-ph6", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 54.17);
+    tl.fromTo("#c06-ph6", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 12.15, ease: "none", immediateRender: false}, 54.17);
+    tl.to("#c06-ph6", {opacity: 0, duration: 0.3}, 66.37);
+    tl.fromTo("#c06-ph7", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 65.32);
+    tl.fromTo("#c06-ph7", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.38, ease: "none", immediateRender: false}, 65.32);
+    tl.fromTo("#c06-k0w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 11.93);
+    tl.fromTo("#c06-k0", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 11.93);
+    tl.fromTo("#c06-k1w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 19.75);
+    tl.fromTo("#c06-k1", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 19.75);
+    tl.fromTo("#c06-k2w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 54.62);
+    tl.fromTo("#c06-k2", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 54.62);
+    tl.fromTo("#c06-lab", {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.60, ease: "power2.out", immediateRender: false}, 0.30);
+    tl.fromTo("#c06-lab", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 4.40);
+    tl.fromTo("#c06-scene", {scale: 1.0, x: 0}, {scale: 1.06, x: 30, duration: 71.70, ease: "none", immediateRender: false}, 0.00);
+    tl.fromTo("#c06-fadeIn", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 0.00);
+    tl.fromTo("#c06-fadeOut", {opacity: 0}, {opacity: 1, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 71.20);
+    window.__timelines["c06"] = tl;
+  </script>
+</template>
