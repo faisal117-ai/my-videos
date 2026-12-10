@@ -2,7 +2,7 @@
  "id": "76-scale",
  "v2": true,
  "lines": [
-  "Your deeds feel light? Two phrases weigh heavy on the Scale.",
+  "Your deeds feel light? Two phrases weigh heavy.",
   "On the Day of Judgement, every deed is placed on the Scale. Most of us fear ours will be light.",
   "The Prophet, peace be upon him, said: two words are light on the tongue, heavy on the Scale, and beloved to the Most Merciful.",
   "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
@@ -11,7 +11,7 @@
  ],
  "beats": [
   {
-   "text": "Your deeds feel light? *Two phrases* weigh heavy.",
+   "text": "Your deeds feel light? Two phrases weigh heavy.",
    "ur": "اعمال ہلکے لگتے ہیں؟ دو جملے میزان پر بھاری ہیں",
    "hook": true,
    "reveal": false,
@@ -22,7 +22,7 @@
    "ur": "ہر عمل، میزان پر"
   },
   {
-   "text": "“Light on the tongue, *heavy* on the Scale.”",
+   "text": "“Light on the tongue, heavy on the Scale.”",
    "ur": "زبان پر ہلکے، میزان پر بھاری",
    "ref": "Sahih al-Bukhari 6406"
   },
@@ -32,7 +32,7 @@
    "ref": "Sahih al-Bukhari 6406"
   },
   {
-   "text": "Seconds to say. *Heavy* on the Scale.",
+   "text": "Seconds to say. Heavy on the Scale.",
    "ur": "کہنے میں چند لمحے، میزان پر بھاری",
    "size": 100
   },

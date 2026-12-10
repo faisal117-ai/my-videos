@@ -115,7 +115,7 @@
  ],
  "beats": [
   {
-   "text": "Your deeds feel light? *Two phrases* weigh heavy.",
+   "text": "Your deeds feel light? Two phrases weigh heavy.",
    "ur": "اعمال ہلکے لگتے ہیں؟ دو جملے میزان پر بھاری ہیں",
    "hook": true,
    "reveal": false,
@@ -126,7 +126,7 @@
    "ur": "ہر عمل، میزان پر"
   },
   {
-   "text": "“Light on the tongue, *heavy* on the Scale.”",
+   "text": "“Light on the tongue, heavy on the Scale.”",
    "ur": "زبان پر ہلکے، میزان پر بھاری",
    "ref": "Sahih al-Bukhari 6406"
   },
@@ -136,7 +136,7 @@
    "ref": "Sahih al-Bukhari 6406"
   },
   {
-   "text": "Seconds to say. *Heavy* on the Scale.",
+   "text": "Seconds to say. Heavy on the Scale.",
    "ur": "کہنے میں چند لمحے، میزان پر بھاری",
    "size": 100
   },

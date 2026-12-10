@@ -115,7 +115,7 @@
  ],
  "beats": [
   {
-   "text": "Would a mother throw her baby into a *fire*?",
+   "text": "Would a mother throw her baby into a fire?",
    "ur": "کیا کوئی ماں اپنے بچے کو آگ میں ڈال سکتی ہے؟",
    "hook": true,
    "reveal": false,
@@ -135,7 +135,7 @@
    "ur": "کیا یہ اپنے بچے کو آگ میں ڈالے گی؟"
   },
   {
-   "text": "Allah is *more merciful* to His servants than she is to her child.",
+   "text": "Allah is more merciful to His servants than she is to her child.",
    "ur": "اللہ اپنے بندوں پر اس ماں سے زیادہ مہربان ہے",
    "ref": "Sahih al-Bukhari 5999",
    "size": 92

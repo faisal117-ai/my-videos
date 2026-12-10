@@ -11,7 +11,7 @@
  "tr_size": 56,
  "scene": "photos",
  "photos": [
-  "assets/gen/s1.jpg",
+  "assets/gen/s1.mp4",
   "assets/gen/s2.jpg",
   "assets/gen/s3.jpg",
   "assets/gen/s4.jpg",
@@ -116,7 +116,7 @@
  ],
  "beats": [
   {
-   "text": "His horse panicked… then the *sky lit up*.",
+   "text": "His horse panicked… then the sky lit up.",
    "ur": "گھوڑا بے قابو ہوا… پھر آسمان روشن ہو گیا",
    "hook": true,
    "reveal": false,
@@ -131,7 +131,7 @@
    "ur": "بیٹا گھوڑے کے پاس لیٹا تھا"
   },
   {
-   "text": "A cloud, filled with *lamps*.",
+   "text": "A cloud, filled with lamps.",
    "ur": "ایک بادل، چراغوں سے بھرا",
    "size": 100
   },
@@ -141,7 +141,7 @@
    "ref": "Sahih al-Bukhari 5018"
   },
   {
-   "text": "“Those were *angels*, who came close to hear your voice.”",
+   "text": "“Those were angels, who came close to hear your voice.”",
    "ur": "وہ فرشتے تھے جو تمہاری آواز سننے قریب آئے",
    "ref": "Sahih al-Bukhari 5018"
   },
