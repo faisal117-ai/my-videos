@@ -79,7 +79,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    Apply to new videos as the data supports (8–13 Dec Shorts are already approved). Atlas balance: tell the user when under $5.
 28. DATA-LED, NOT FIXED PLANS (user, 1 Dec: "don't plan; we will plan as per analyses through the API and change as and when
    required… keep monitoring and recommend"): no long fixed plans. tools/channel_watch.py runs daily (scheduled task
-   "Daily channel watch", 13:23 PKT; snapshots in data/stats/); message the user ONLY when something is actionable (numbers →
+   "Daily channel watch", 13:23 PKT; snapshots in data/stats/); WATCH HOURS (user, 10 Dec: 'most watch hours came from Qasas ul Anbiya; watch YouTube analytics'): every daily watch/Friday review also reports long-form watch minutes per video (yt_analytics.py, estimatedMinutesWatched) — YPP needs 4,000 long-form hours, Shorts don't count; message the user ONLY when something is actionable (numbers →
    recommendation → what needs his OK), plus a short Friday summary. Rules and formats change whenever the data says so.
 29. SHORT OPENINGS (Studio data, 1 Dec, data/studio/2026-12-01-stayed-7d.md: stayed-to-watch 30 % and falling; best 36–40 %
    = fire / jinn-mystery openings with strong stakes and a striking first picture). The on-screen hooks were already sentences,
