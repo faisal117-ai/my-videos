@@ -168,8 +168,8 @@ and 3:128. Bukhari 4073/4074/4076 give "Allah's wrath is severe…". All numbers
 - Nobody named as the one who struck him (Ibn Qami'ah, Utbah ibn Abi Waqqas = sira). No "rings of the helmet in his cheek" / Abu
   Ubaydah pulling them out with his teeth (sira/other books). No falling into a pit. No Ubayy ibn Khalaf being killed by the
   Prophet ﷺ by name (4073/4074 say only "the man killed by the Prophet ﷺ").
-- RULE 1 / film rule: the Prophet ﷺ is never shown; the wound is told in voice only; show Fatimah (RA) only as hands? NO — she is a
-  righteous woman: never shown. Show water, a shield, a burning palm mat, ash — objects only.
+- Film rule: the Prophet ﷺ is never shown; the wound is told in voice only. Fatimah and Ali (RA) are never shown either (holy
+  figures). Show objects only: water, a shield, a burning palm mat, ash.
 
 ---
 
@@ -434,9 +434,9 @@ All confirmed. Add Muslim 1789 (seven Ansar killed one after another) — the st
 - Date (Shawwal 3 AH, a Saturday), army sizes (700 / 3,000), Ibn Ubayy and his 300, Khalid ibn al-Walid's cavalry, Hind and the liver,
   Hamzah as "Sayyid ash-Shuhada", the Prophet ﷺ weeping over Hamzah, Mus'ab carrying the flag, Hamra al-Asad by name: all sira /
   other books. The "do_not_state" file for Uhud should list these.
-- Whether 4041 ("This is Jibril holding his horse's head") is Uhud or Badr: the sunnah.com English reads "On the day of Uhud" but the
-  Arabic in this edition reads يَوْمَ أُحُدٍ only in the chapter context; our Badr notes cite the same wording as Bukhari 3995 (Badr). Not
-  used; flag if wanted.
+- Whether 4041 ("This is Jibril holding his horse's head") is about Uhud or Badr: this edition's English and Arabic both read
+  "on the day of Uhud" (يَوْمَ أُحُدٍ), yet the same wording is Bukhari 3995 for Badr, and some manuscripts of 4041 may read Badr (not
+  verified here). Don't use it for Uhud without checking on sunnah.com; it involves an angel anyway (voice only).
 - Muslim 1887 (souls of martyrs as green birds) not read in full.
 
 ### Inferences (for the script)
