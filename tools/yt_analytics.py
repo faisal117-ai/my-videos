@@ -6,8 +6,9 @@ sys.path.insert(0, __import__('os').path.dirname(__file__))
 import os
 
 def access():
-    """Permanent token (env YT_FULL_*, needs scopes youtube.force-ssl + yt-analytics.readonly); else the weekly yt_studio sign-in."""
-    if os.environ.get("YT_FULL_REFRESH_TOKEN", "").startswith("1//"):
+    """Device sign-in (yt_studio login) if present, else the permanent token (env YT_FULL_*, needs scopes youtube.force-ssl + yt-analytics.readonly); else the weekly yt_studio sign-in."""
+    if not os.path.exists(os.path.expanduser("~/.config/haq/yt_token.json")) and \
+            os.environ.get("YT_FULL_REFRESH_TOKEN", "").startswith("1//"):
         import yt_full
         return yt_full.token()
     import yt_studio as y
