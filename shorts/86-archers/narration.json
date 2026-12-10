@@ -1,23 +1,23 @@
 {
- "lead": 0.3,
- "eleven": {
-  "voice_id": "IRHApOXLvnW57QJPQH2P",
-  "model_id": "eleven_multilingual_v2",
-  "settings": {
-   "stability": 0.45,
-   "similarity_boost": 0.8,
-   "style": 0.35,
-   "use_speaker_boost": true
-  }
- },
- "lines": [
-  "They were winning. Then one hill was left empty.",
-  "Uhud. The Prophet, peace be upon him, placed fifty archers on a small hill, and said:",
-  "Do not leave your place, even if you see birds snatching us.",
-  "The enemy broke and ran. Some archers cried: The booty! They went down.",
-  "The battle turned. Seventy were martyred. And Allah said:",
-  "وَعَصَيْتُمْ مِنْ بَعْدِ مَا أَرَاكُمْ مَا تُحِبُّونَ",
-  "And you disobeyed, after He had shown you that which you love. And He has already forgiven you.",
-  "One glance at the world can cost the whole day. The full Uhud movie comes this Sunday."
- ]
+  "lead": 0.3,
+  "eleven": {
+    "voice_id": "IRHApOXLvnW57QJPQH2P",
+    "model_id": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.35,
+      "use_speaker_boost": true
+    }
+  },
+  "lines": [
+    "They were winning. Then one hill was left empty.",
+    "Uhud. The Prophet, peace be upon him, placed fifty archers on a small hill, and said:",
+    "Do not leave your place, even if you see birds snatching us.",
+    "The enemy broke and ran. Some archers cried: The booty! They went down.",
+    "The battle turned. Seventy were martyred. And Allah said:",
+    "وَعَصَيْتُمْ مِنْ بَعْدِ مَا أَرَاكُمْ مَا تُحِبُّونَ",
+    "And you disobeyed, after He had shown you that which you love. And He has already forgiven you.",
+    "One glance at the world can cost the whole day. The full Uhud movie comes tonight."
+  ]
 }
