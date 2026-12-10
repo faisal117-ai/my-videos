@@ -26,7 +26,7 @@ Niche research: 382 recent Islamic Shorts → 332 channels → 12,066 videos; 34
 (data/stats/niche-2026-12-10.json). Strongest themes by median multiple: Hell 402x, grave 247x, night/tahajjud 233x, Judgement Day 223x,
 prophet stories 171x; most frequent winner: dua. Not copied: Zakir Naik debates, naats, invented 'emotional' stories, nikah love stories,
 Karbala scenes (rule 20).
-If the week goes wrong, drop first: EN Uhud film, then the Sat archers test. Next week: 2–3 Shorts cut from the Uhud film (yt-shorts).
+EN Uhud film DROPPED (user, 10 Dec: Urdu long-form first). If the week goes wrong, drop the Sat archers test. Next week: 2–3 Shorts cut from the Uhud film (yt-shorts).
 
 ## Films
 - Sat 12 / Sun 13 Dec: Badr EN / UR (already scheduled).

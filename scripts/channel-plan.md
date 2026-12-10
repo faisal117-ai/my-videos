@@ -264,3 +264,22 @@ films, a thumbnail checked at feed size with yt-package. Only this lesson was ad
 6. Cross-post the same Shorts to Instagram Reels / Facebook through Metricool (check the networks are connected first).
 7. Every Friday: stayed-to-watch % per Short, Earn tab, film views → one change a week.
 4-week target (to 22 Dec): stayed-to-watch 50 %+, one Short > 10k, films ~500 organic views each, 10+ subs a day.
+
+## URDU LONG-FORM FIRST (user approved 10 Dec 2026, after the watch-time data)
+Data: Qasas ul Anbiya UR compilation (OhCW2RUwDHE) = top organic watch-time source (10 Dec: 116 views, 21 watch hours in one day;
+~11 min per view; 93 % suggested traffic; PK + IN). EN long-form weak (EN compilation 12 views, Isa EN 31). YPP needs 4,000 long-form hours.
+1. **EN Uhud film DROPPED.** New films are Urdu first; an EN version only if EN long-form data turns.
+2. **Ghazwat compilation (UR):** Badr + Uhud, 22:12, uploaded PRIVATE -xyc_1-1Xfg (long/10-ghazwat-ur/meta.json). On 21 Dec: replace
+   BADR_UR_LINK / UHUD_UR_LINK in its description with the live film links, then publish on the user's OK (suggest Tue 22 Dec 20:00 PKT).
+3. **Qasas ul Anbiya link everywhere:** first line of every Urdu film description; end screen of every Urdu film (user does it in Studio).
+4. **Qasas ul Anbiya Vol. 2 (5 new Urdu prophet films, Sundays 19:00 PKT), then the Vol. 2 compilation:**
+   | Sun | Film | Main sources |
+   |---|---|---|
+   | 27 Dec | Hazrat Nuh AS (950 years, the Ark, his son) | Hud 11:25–49, Nuh 71, Al-Mu'minun 23:23–30; Bukhari 3337, 4487 |
+   | 3 Jan | Hazrat Yunus AS (the whale, the dua) | As-Saffat 37:139–148, Al-Anbiya 21:87–88, Al-Qalam 68:48–50; Bukhari 3412 |
+   | 10 Jan | Hazrat Adam AS (creation, Iblees, the tree, tawbah) | Al-Baqarah 2:30–39, Al-A'raf 7:11–27, Ta-Ha 20:115–123; Bukhari 3326 |
+   | 17 Jan | Hazrat Dawud AS (Talut and Jalut, the iron, the Zabur) | Al-Baqarah 2:246–251, Saba 34:10–11, Sad 38:17–26; Bukhari 3417, 1131 |
+   | 24 Jan | Hazrat Ayyub AS (sabr) | Sad 38:41–44, Al-Anbiya 21:83–84; Bukhari 279, 3391 |
+   | ~27 Jan | **Qasas ul Anbiya Vol. 2 compilation** (≈ 55–60 min) | |
+   Battles EP 3 (Khandaq) moves after Vol. 2 unless the Badr/Uhud data says otherwise. Each film: film-guidelines v3, first 2 min to the user first (rule 16).
+   Check ElevenLabs credits before each film (the key can't read the quota: ask the user for the number on the ElevenLabs page).
