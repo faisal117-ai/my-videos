@@ -5,6 +5,8 @@ after every change.
 
 ## NEVER make the user repeat these (user, 25 Nov 2026: "always remember things I always have to remind you")
 Every new rule the user gives goes into THIS file the same turn (not only into scripts/*), so every session sees it.
+0. ONE MAIN SESSION (user, 12 Dec: "Stop other session and only you are the main session"): all channel work and both daily scheduled tasks
+   (channel watch 13:23 PKT, Shorts follow-up 20:47 PKT) run in session_019ZSVGRMo1ZBH4JzpYDkhVp; the old 'Cave short' session is archived and its tasks disabled. Never start parallel sessions for this channel.
 1. Score every Short/film with the skills' own tools (title.py, hookscore) before showing it; show the scorecard.
 2. Compare the rule version with the best version and recommend as the channel owner.
 3. Check length (Shorts 30–45 s; NO fixed target inside that (user, 1 Dec: "No fixed time"): the script decides; data guide only: 31–36 s Shorts had the best median views, ≤30 s the worst), honorifics, no holy figure in any image (Gemini prompts say NO PEOPLE for
