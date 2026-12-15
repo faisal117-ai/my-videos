@@ -635,3 +635,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 14 Dec 13:23 daily watch: subs 297 (+5), views +1,201. Badr UR after the retitle: 3 → 38 views (38/d, best long video now); Badr EN 18. 1st Question (Judgement Day, Tirmidhi 413) 847 views in <1 day (Hereafter = winner again); Trench 209, Shade 104 (weak). Sent the user a short update.
 - 14 Dec 20:47 follow-up: Scale bdx1ouXwtDE → here, Mercy-mother 8LRwFDgripo → csh. No film today. Checklist sent.
 - 15 Dec watch: 304 subs (+7), +851 views. Badr UR now 81 views (+43/d after the 13 Dec retitle, so Wed 16 Dec check already passed: it IS being pushed). Mercy-mother +547, Scale +175. Watch min/day (lag): 807 (7 Dec) → 685 → 229 → 170 → 143 (12 Dec). Nothing new to action under the HOLD; no message.
+- 15 Dec follow-up: Usayd aq9JxE_Yx18 → hsh, Rabbi Ishrah kEm0OvNWnYc → csh (both public). No film today; no errors. Checklist sent.
