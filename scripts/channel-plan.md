@@ -266,6 +266,7 @@ films, a thumbnail checked at feed size with yt-package. Only this lesson was ad
 4-week target (to 22 Dec): stayed-to-watch 50 %+, one Short > 10k, films ~500 organic views each, 10+ subs a day.
 
 ## URDU LONG-FORM FIRST (user approved 10 Dec 2026, after the watch-time data)
+- NO MORE ENGLISH FILMS after EN Uhud (Sat 19 Dec) (user, 16 Dec). Saturday slot → Urdu film/compilation from the post-Uhud review. Revisit only if EN Uhud > 100 views in week 1.
 **ON HOLD (user, 10 Dec): no new production until the analytics review; the plan below is a draft only.**
 Data: Qasas ul Anbiya UR compilation (OhCW2RUwDHE) = top organic watch-time source (10 Dec: 116 views, 21 watch hours in one day;
 ~11 min per view; 93 % suggested traffic; PK + IN). EN long-form weak (EN compilation 12 views, Isa EN 31). YPP needs 4,000 long-form hours.
