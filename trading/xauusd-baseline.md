@@ -72,3 +72,4 @@ My rules for the user:
 
 ## Update log
 - 17 Dec 2026: baseline set at ≈3,680 (charts IMG_4677–4680).
+- 17 Dec 2026: TradingView strategy of these rules: trading/haq-xauusd-ftm-strategy.pine (update its zone inputs when the baseline changes).

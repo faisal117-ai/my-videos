@@ -646,3 +646,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 17 Dec 16:10 check: Tahajjud Short published OK (dpbkprrjqZo).
 - 17 Dec follow-up: Tahajjud dpbkprrjqZo → csh; As-Sirat VZonxgbRUQE already in here. No film today.
 - 17 Dec: (side task) gold baseline for the user's FTM challenge saved in trading/xauusd-baseline.md; pointer added to CLAUDE.md.
+- 17 Dec: (side task) Pine strategy trading/haq-xauusd-ftm-strategy.pine from the gold baseline.

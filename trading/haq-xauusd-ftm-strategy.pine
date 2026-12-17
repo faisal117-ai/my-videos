@@ -1,0 +1,193 @@
+// Haq XAUUSD FTM Plan: the baseline rules from trading/xauusd-baseline.md (17 Dec 2026) as a TradingView strategy.
+// Use on XAUUSD 1H (entries); it reads the 4H, Daily and Weekly itself. Not financial advice.
+// Update the zone inputs whenever the baseline changes.
+//@version=5
+strategy("Haq XAUUSD FTM Plan", overlay = true, initial_capital = 5000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1, pyramiding = 0, slippage = 20,
+     max_labels_count = 200)
+
+// ───────── Baseline zones ─────────
+gZ = "Baseline zones (from the baseline file)"
+r1Top    = input.float(3725, "R1 sell zone top",          group = gZ)
+r1Bot    = input.float(3700, "R1 sell zone bottom",       group = gZ)
+s2Top    = input.float(3625, "S2 buy zone top",           group = gZ)
+s2Bot    = input.float(3610, "S2 buy zone bottom",        group = gZ)
+sellTP2  = input.float(3625, "Sell-at-R1 TP2",            group = gZ)
+buyTP2   = input.float(3700, "Buy-at-S2 TP2",             group = gZ)
+brkDn    = input.float(3610, "Breakdown level (4H close below)", group = gZ)
+brkDnTP2 = input.float(3540, "Breakdown TP2",             group = gZ)
+brkUp    = input.float(3730, "Breakout level (Daily close above)", group = gZ)
+brkUpTP2 = input.float(3845, "Breakout TP2",              group = gZ)
+slBuf    = input.float(10,   "SL buffer beyond a zone ($)", group = gZ)
+brkSL    = input.float(25,   "SL distance on break-and-retest trades ($)", group = gZ)
+
+// ───────── Setups on/off ─────────
+gS = "Setups"
+useSellR1 = input.bool(true, "1 Sell R1 rejection (with the trend)", group = gS)
+useBuyS2  = input.bool(true, "2 Buy S2 rejection (counter-trend, quick)", group = gS)
+useBrkDn  = input.bool(true, "3 Breakdown sell (4H close below, sell the retest)", group = gS)
+useBrkUp  = input.bool(true, "4 Breakout buy (Daily close above, buy the retest)", group = gS)
+useBias   = input.bool(true, "Breakout buys only when price is above the weekly 10-EMA", group = gS)
+
+// ───────── FTM risk rules ─────────
+gR = "FTM risk rules ($5,000 1-Step)"
+riskUsd    = input.float(20,  "Risk per trade ($)",           group = gR)
+rr1        = input.float(2.0, "TP1 reward:risk (half closes)", group = gR)
+maxStop    = input.float(30,  "Skip trades with a stop wider than ($)", group = gR)
+maxTrades  = input.int(2,     "Max trades a day",             group = gR)
+dayLoss    = input.float(40,  "Daily loss stop ($)",          group = gR)
+dayProfit  = input.float(200, "Daily profit stop ($, consistency rule)", group = gR)
+maxDD      = input.float(300, "FTM max loss, trailing ($)",   group = gR)
+lockAt     = input.float(300, "Trailing locks at start after profit of ($)", group = gR)
+target     = input.float(500, "Profit target ($)",            group = gR)
+
+// ───────── No-trade times (Pakistan time) ─────────
+gN = "No-trade times (PKT)"
+useNews  = input.bool(false, "Block a news window today (CPI / NFP / FOMC)", group = gN)
+newsSess = input.session("1800-1900", "News window (PKT)", group = gN)
+useHol   = input.bool(true, "Skip 24-26 Dec and 31 Dec-1 Jan", group = gN)
+tz = "Asia/Karachi"
+
+// ───────── Higher timeframes (confirmed bars only, no repainting) ─────────
+wEma  = request.security(syminfo.tickerid, "W",   ta.ema(close, 10)[1], lookahead = barmerge.lookahead_on)
+dPrev = request.security(syminfo.tickerid, "D",   close[1], lookahead = barmerge.lookahead_on)
+h4Prev = request.security(syminfo.tickerid, "240", close[1], lookahead = barmerge.lookahead_on)
+
+var bool brokeDn = false
+var bool brokeUp = false
+if h4Prev < brkDn
+    brokeDn := true
+if h4Prev > brkDn + 15
+    brokeDn := false
+if dPrev > brkUp
+    brokeUp := true
+if dPrev < brkUp - 15
+    brokeUp := false
+
+// ───────── Day accounting and the FTM guard ─────────
+newDay = ta.change(time("D", "", tz)) != 0
+var float dayStartNP = 0.0
+var int tradesToday = 0
+if newDay
+    dayStartNP := strategy.netprofit
+    tradesToday := 0
+dayPnL = strategy.netprofit - dayStartNP + strategy.openprofit
+
+var float peakEq = strategy.initial_capital
+peakEq := math.max(peakEq, strategy.equity)
+locked = peakEq >= strategy.initial_capital + lockAt
+floorEq = locked ? strategy.initial_capital : peakEq - maxDD
+var bool failed = false
+var bool passed = false
+if strategy.equity <= floorEq
+    failed := true
+if strategy.equity >= strategy.initial_capital + target
+    passed := true
+
+inNews = useNews and not na(time(timeframe.period, newsSess, tz))
+dom = dayofmonth(time, tz)
+mon = month(time, tz)
+holiday = useHol and ((mon == 12 and (dom >= 24 and dom <= 26 or dom == 31)) or (mon == 1 and dom == 1))
+
+flat = strategy.position_size == 0
+canTrade = flat and not failed and not passed and not inNews and not holiday and tradesToday < maxTrades and dayPnL > -dayLoss and dayPnL < dayProfit
+
+// Close everything if a daily stop or the challenge floor is hit
+if not flat and (dayPnL <= -dayLoss or failed or passed)
+    strategy.close_all(comment = "Day/FTM stop")
+
+// ───────── Candle triggers (use the 1H chart) ─────────
+body   = math.abs(close - open)
+upWick = high - math.max(close, open)
+dnWick = math.min(close, open) - low
+bearRej = close < open and upWick >= body
+bullRej = close > open and dnWick >= body
+
+sellR1 = useSellR1 and high >= r1Bot and high <= r1Top + slBuf and close <= r1Top and bearRej
+buyS2  = useBuyS2  and low <= s2Top and low >= s2Bot - slBuf and close >= s2Bot and bullRej
+sellBD = useBrkDn  and brokeDn and high >= brkDn - 2 and close < brkDn and close < open
+buyBU  = useBrkUp  and brokeUp and low <= brkUp + 2 and close > brkUp and close > open and (not useBias or close > wEma)
+
+// ───────── Orders ─────────
+var float sl = na
+var float tp1 = na
+var float tp2 = na
+var float entQty = na
+
+enter(isLong, stopPx, tp2Px, tag) =>
+    risk = math.abs(close - stopPx)
+    qty = math.floor(riskUsd / risk)          // 1 unit = 1 oz = 0.01 lot
+    ok = risk > 0 and risk <= maxStop and qty >= 1
+    t1 = isLong ? close + rr1 * risk : close - rr1 * risk
+    t2 = isLong ? math.max(tp2Px, close + 2 * rr1 * risk) : math.min(tp2Px, close - 2 * rr1 * risk)
+    [ok, qty, t1, t2]
+
+if canTrade
+    if sellR1 or sellBD
+        stopPx = sellR1 ? r1Top + slBuf : brkDn + brkSL
+        t2Px = sellR1 ? sellTP2 : brkDnTP2
+        tag = sellR1 ? "Sell R1" : "Sell breakdown"
+        [ok, qty, t1, t2] = enter(false, stopPx, t2Px, tag)
+        if ok
+            sl := stopPx
+            tp1 := t1
+            tp2 := t2
+            entQty := qty
+            strategy.entry("S", strategy.short, qty = qty, comment = tag)
+            tradesToday += 1
+            label.new(bar_index, high, tag + "\nLot " + str.tostring(qty / 100.0, "#.##") + "\nSL " + str.tostring(stopPx, "#.0") + "\nTP1 " + str.tostring(t1, "#.0") + "  TP2 " + str.tostring(t2, "#.0"), style = label.style_label_down, color = color.new(color.red, 10), textcolor = color.white, size = size.small)
+            alert("XAUUSD " + tag + " @ " + str.tostring(close, "#.00") + " | lot " + str.tostring(qty / 100.0, "#.##") + " | SL " + str.tostring(stopPx, "#.0") + " | TP1 " + str.tostring(t1, "#.0") + " | TP2 " + str.tostring(t2, "#.0"), alert.freq_once_per_bar_close)
+    else if buyS2 or buyBU
+        stopPx = buyS2 ? s2Bot - slBuf : brkUp - brkSL
+        t2Px = buyS2 ? buyTP2 : brkUpTP2
+        tag = buyS2 ? "Buy S2" : "Buy breakout"
+        [ok, qty, t1, t2] = enter(true, stopPx, t2Px, tag)
+        if ok
+            sl := stopPx
+            tp1 := t1
+            tp2 := t2
+            entQty := qty
+            strategy.entry("L", strategy.long, qty = qty, comment = tag)
+            tradesToday += 1
+            label.new(bar_index, low, tag + "\nLot " + str.tostring(qty / 100.0, "#.##") + "\nSL " + str.tostring(stopPx, "#.0") + "\nTP1 " + str.tostring(t1, "#.0") + "  TP2 " + str.tostring(t2, "#.0"), style = label.style_label_up, color = color.new(color.green, 10), textcolor = color.white, size = size.small)
+            alert("XAUUSD " + tag + " @ " + str.tostring(close, "#.00") + " | lot " + str.tostring(qty / 100.0, "#.##") + " | SL " + str.tostring(stopPx, "#.0") + " | TP1 " + str.tostring(t1, "#.0") + " | TP2 " + str.tostring(t2, "#.0"), alert.freq_once_per_bar_close)
+
+// Exits: half at TP1, the rest at TP2; after TP1 the stop moves to entry
+halfDone = not na(entQty) and math.abs(strategy.position_size) > 0 and math.abs(strategy.position_size) < entQty
+runStop = halfDone ? strategy.position_avg_price : sl
+if strategy.position_size < 0
+    strategy.exit("S1", "S", qty_percent = 50, limit = tp1, stop = sl, comment = "TP1/SL")
+    strategy.exit("S2", "S", qty_percent = 100, limit = tp2, stop = runStop, comment = "TP2/SL")
+if strategy.position_size > 0
+    strategy.exit("L1", "L", qty_percent = 50, limit = tp1, stop = sl, comment = "TP1/SL")
+    strategy.exit("L2", "L", qty_percent = 100, limit = tp2, stop = runStop, comment = "TP2/SL")
+
+// ───────── Drawing ─────────
+h1 = hline(r1Top, "R1 top", color = color.red)
+h2 = hline(r1Bot, "R1 bottom", color = color.red)
+fill(h1, h2, color = color.new(color.red, 85))
+h3 = hline(s2Top, "S2 top", color = color.green)
+h4 = hline(s2Bot, "S2 bottom", color = color.green)
+fill(h3, h4, color = color.new(color.green, 85))
+hline(brkUp, "Breakout level", color = color.orange, linestyle = hline.style_dashed)
+plot(wEma, "Weekly 10-EMA", color = color.new(color.orange, 0), linewidth = 2)
+plot(strategy.position_size != 0 ? sl : na, "SL", color = color.red, style = plot.style_linebr, linewidth = 2)
+plot(strategy.position_size != 0 ? tp1 : na, "TP1", color = color.lime, style = plot.style_linebr)
+plot(strategy.position_size != 0 ? tp2 : na, "TP2", color = color.green, style = plot.style_linebr, linewidth = 2)
+
+var table tb = table.new(position.top_right, 2, 7, bgcolor = color.new(color.black, 20), border_width = 1)
+if barstate.islast
+    table.cell(tb, 0, 0, "Weekly bias", text_color = color.white)
+    table.cell(tb, 1, 0, close < wEma ? "DOWN (below 10-EMA)" : "UP (above 10-EMA)", text_color = close < wEma ? color.red : color.lime)
+    table.cell(tb, 0, 1, "Trades today", text_color = color.white)
+    table.cell(tb, 1, 1, str.tostring(tradesToday) + " / " + str.tostring(maxTrades), text_color = color.white)
+    table.cell(tb, 0, 2, "Day P/L", text_color = color.white)
+    table.cell(tb, 1, 2, str.tostring(dayPnL, "#.00"), text_color = dayPnL >= 0 ? color.lime : color.red)
+    table.cell(tb, 0, 3, "Equity", text_color = color.white)
+    table.cell(tb, 1, 3, str.tostring(strategy.equity, "#.00"), text_color = color.white)
+    table.cell(tb, 0, 4, "FTM floor", text_color = color.white)
+    table.cell(tb, 1, 4, str.tostring(floorEq, "#.00") + (locked ? " (locked)" : " (trailing)"), text_color = color.orange)
+    table.cell(tb, 0, 5, "Target", text_color = color.white)
+    table.cell(tb, 1, 5, str.tostring(strategy.initial_capital + target, "#"), text_color = color.white)
+    table.cell(tb, 0, 6, "Status", text_color = color.white)
+    table.cell(tb, 1, 6, passed ? "PASSED - stop" : failed ? "FLOOR HIT - stop" : not canTrade and flat ? "No trades now" : "OK", text_color = passed ? color.lime : failed ? color.red : color.white)
