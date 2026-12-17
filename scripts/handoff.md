@@ -644,3 +644,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 17 Dec: confirmed everything scheduled to Sun 20 Dec (Tahajjud 16:00; 84–89; EN Uhud Sat 19:00; UR Uhud Sun 19:00). Added publish safety checks 10 min after: today 16:00 (trig_01BjAuYS6rD9AVrJKq1Q93to), EN Uhud (trig_01XAXxwr75AAHkXL6A6pY7Wr), UR Uhud (trig_013vnjUovj5uNASGeJ44irYZ); on ERROR → offer direct upload.
 - 17 Dec watch: 310 subs (+2), +522 views. Badr UR 108 (+16/d, still pushed). Usayd 665 (only story Short above median this week); Musa dua 49 (stalled), Jannah tree 135, Sickness 257 day 1. Watch min/day 13 Dec 359, 14 Dec 221. Nothing actionable under the HOLD; no message.
 - 17 Dec 16:10 check: Tahajjud Short published OK (dpbkprrjqZo).
+- 17 Dec follow-up: Tahajjud dpbkprrjqZo → csh; As-Sirat VZonxgbRUQE already in here. No film today.
