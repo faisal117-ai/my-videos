@@ -106,6 +106,9 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
+## Side task: the user's gold trading (not channel work)
+The user trades XAUUSD for a Funded Trader Markets 1-Step $5,000 challenge (17 Dec). Every chart they send: read `trading/xauusd-baseline.md` first, use it as the baseline (user, 17 Dec: "keep it as baseline… use this background to pass my funded challenge"), add a line to its Update log, push.
+
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.
 2. `scripts/checklist.md`: run it on EVERY Short and film before showing it to the user, and report each line.

@@ -645,3 +645,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 17 Dec watch: 310 subs (+2), +522 views. Badr UR 108 (+16/d, still pushed). Usayd 665 (only story Short above median this week); Musa dua 49 (stalled), Jannah tree 135, Sickness 257 day 1. Watch min/day 13 Dec 359, 14 Dec 221. Nothing actionable under the HOLD; no message.
 - 17 Dec 16:10 check: Tahajjud Short published OK (dpbkprrjqZo).
 - 17 Dec follow-up: Tahajjud dpbkprrjqZo → csh; As-Sirat VZonxgbRUQE already in here. No film today.
+- 17 Dec: (side task) gold baseline for the user's FTM challenge saved in trading/xauusd-baseline.md; pointer added to CLAUDE.md.
