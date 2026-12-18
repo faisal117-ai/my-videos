@@ -647,3 +647,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 17 Dec follow-up: Tahajjud dpbkprrjqZo → csh; As-Sirat VZonxgbRUQE already in here. No film today.
 - 17 Dec: (side task) gold baseline for the user's FTM challenge saved in trading/xauusd-baseline.md; pointer added to CLAUDE.md.
 - 17 Dec: (side task) Pine strategy trading/haq-xauusd-ftm-strategy.pine from the gold baseline.
+- 18 Dec: 10:00 Short 84 (Jannah without account) FAILED again on Metricool's shared YouTube upload quota (project 352613795929). Published directly at 12:4x PKT → pKnuN2GD2Yo (public, AI flag, here playlist); Metricool post now draft (id 474046796, uuid 9139778623594448084). User to pin 'Ya Allah, make us among them. Ameen 🤲'. Pattern: 10:00 PKT = end of Metricool's Pacific quota day; proposed to the user: schedule remaining 10:00 Shorts (86 Sat, 88 Sun) via our own API publishAt.
