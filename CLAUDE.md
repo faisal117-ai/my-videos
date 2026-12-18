@@ -103,6 +103,12 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    analysis of 2:186, 1 Dec: "the opening asks and answers in 3 s, so there's no reason to stay"): the hook withholds the answer
    until the verse card (~9–13 s), and with beat "split_hook" the words after the first sentence break appear only when the
    voice reaches them (never the whole hook readable in one second).
+33. ANALYSE YOURSELF AND NEVER SKIP ANYTHING (user, 18 Dec, after two morning Shorts failed): act on problems myself, don't just report or ask.
+   Metricool posts through ITS OWN shared Google project (352613795929), whose daily 'Video Uploads' limit resets at midnight Pacific = 13:00 PKT,
+   so 10:00 PKT posts fail (17 and 18 Dec); 16:00 and 19:00 posts go out after the reset. So: (a) every 10:00 Short is uploaded by me via tools/yt_studio.py
+   (private + publishAt 05:00Z, AI flag via PUT, same title/description/tags) and its Metricool post set to draft; (b) a safety check ~10 min after
+   every other post; on ERROR I publish the same approved file myself at once (public, AI flag, playlist), draft the Metricool post, then tell him
+   the link + the first comment to pin (our token cannot post comments). Never leave a slot empty.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
