@@ -109,6 +109,11 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    (private + publishAt 05:00Z, AI flag via PUT, same title/description/tags) and its Metricool post set to draft; (b) a safety check ~10 min after
    every other post; on ERROR I publish the same approved file myself at once (public, AI flag, playlist), draft the Metricool post, then tell him
    the link + the first comment to pin (our token cannot post comments). Never leave a slot empty.
+34. SHORTS' FILM LINK = URDU QASAS UL ANBIYA (user, 18 Dec: "Yes please do so"): description line 1 of every Short =
+   "🎥 Watch the full movie (Urdu/Hindi): Qasas ul Anbiya, 5 Anbiya ke waqiat 👉 https://youtu.be/OhCW2RUwDHE" (Seerah Shorts → Ghazwa e Badr UR
+   moDu9apbp_Y / Ghazwat), and Related video = the same film. The EN "Stories of the Prophets" link was replaced on all Shorts from 14 Dec.
+   LENGTH DATA (18 Dec analysis): 16:00 Shorts at 31–36 s got 600–1,040 views (avg viewed 56–78 %); every 16:00 Short at 37–43 s since 12 Dec
+   got 33–619 (Shade 37 s 106, Mother 41 s 619/46 %, Musa 43 s 51, Sickness 40 s 306, Tahajjud 37 s 38). Keep NEW Shorts at 31–35 s.
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 
