@@ -1,0 +1,25 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "dawn_keys": [
+  "s8"
+ ],
+ "scenes": {
+  "s1": "A long narrow stone bridge stretching over a vast glowing abyss of fire and smoke, dark red sky, dramatic.",
+  "s2": "A dark stormy sky over an immense chasm, a thin bridge disappearing into mist, ominous.",
+  "s3": "Close-up of iron hooks and long curved thorns along the edge of a narrow slippery bridge, firelight below.",
+  "s4": "A brilliant bolt of lightning striking across a dark sky above a long narrow empty stone bridge, nobody on it.",
+  "s5": "A torn piece of cloth caught on an iron hook at the edge of a narrow bridge over fire, smoke drifting.",
+  "s6": "Dark clouds parting high above the abyss, a faint calm light breaking through.",
+  "s7": "A narrow bridge seen from its far end, a calm bright light ahead, fire far below.",
+  "s8": "Sunrise over a quiet modern prayer mat by a window, warm light, peaceful."
+ },
+ "aspect": "9:16"
+}

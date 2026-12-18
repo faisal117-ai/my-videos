@@ -1,0 +1,113 @@
+<template>
+  <style>
+    #c07 { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    .c07-st { position: absolute; border-radius: 50%; background: #eef4ff; box-shadow: 0 0 6px rgba(220,235,255,0.9); }
+    .c07-mote { position: absolute; border-radius: 50%; }
+    .c07-full { position: absolute; inset: 0; }
+    .c07-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+    .c07-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    .c07-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 300px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.75), rgba(0,0,0,0)); }
+    .c07-cap { position: absolute; left: 210px; right: 210px; bottom: 64px; text-align: center;
+      font-family: "Cormorant Garamond"; font-weight: 600; font-size: 54px; line-height: 1.12; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c07-cardwrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 80%); }
+    .c07-card { max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+    .c07-ar { font-family: "Amiri Quran"; font-size: 70px; line-height: 1.8; color: #fff6e6; text-shadow: 0 0 30px rgba(215,236,255,0.4); }
+    .c07-en { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 50px; line-height: 1.18; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c07-ctext { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 76px; line-height: 1.1; color: #f5ead6;
+      text-shadow: 0 3px 22px rgba(0,0,0,0.9); }
+    .c07-hi { color: var(--accent); }
+    .c07-ref { font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 10px 24px; background: rgba(0,0,0,0.4); }
+    .c07-title { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 118px; line-height: 1.02; color: #f5ead6;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.8); }
+    .c07-tsub { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: var(--accent); }
+    .c07-mark { font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 0.32em; color: #f5ead6; }
+    .c07-mark span { color: var(--accent); }
+    .c07-endt { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: #f5ead6; }
+    .c07-btn { font-family: Inter, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; color: #120b08;
+      background: var(--accent); border-radius: 999px; padding: 18px 48px; }
+    .c07-label { position: absolute; left: 90px; top: 70px; }
+    .c07-label b { display: block; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.3em; color: var(--accent); }
+    .c07-label i { display: block; font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-size: 60px; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c07-brand { position: absolute; right: 80px; top: 70px; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px;
+      letter-spacing: 0.32em; color: rgba(245,234,214,0.7); }
+    .c07-brand span { color: var(--accent); }
+    .c07-fade { position: absolute; inset: 0; background: #000; }
+
+    .c07-ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
+    .c07-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #c07-phsc { position: absolute; inset: 0; }
+    .c07-phglow { position: absolute; inset: 0; opacity: 0; mix-blend-mode: screen; pointer-events: none;
+      background: radial-gradient(ellipse 60% 70% at 50% 55%, rgba(255,214,140,0.95) 0%, rgba(255,170,80,0.45) 40%, rgba(0,0,0,0) 75%); }
+  </style>
+  <div id="c07" data-composition-id="c07" data-width="1920" data-height="1080">
+    <div id="c07-scene" class="clip" data-start="0" data-duration="76.11" style="position:absolute;inset:0" data-layout-allow-overflow>
+      <div id="c07-cam" class="c07-cam"><div id="c07-phsc"><div id="c07-ph0" class="c07-ph"><img src="assets/gen/h0.jpg" alt=""></div><div id="c07-ph1" class="c07-ph"><img src="assets/gen/h1.jpg" alt=""></div><div id="c07-ph2" class="c07-ph"><img src="assets/gen/h2.jpg" alt=""></div><div id="c07-ph3" class="c07-ph"><img src="assets/gen/h3.jpg" alt=""></div><div id="c07-ph4" class="c07-ph"><img src="assets/gen/h4.jpg" alt=""></div><div id="c07-ph5" class="c07-ph"><img src="assets/gen/h5.jpg" alt=""></div><div id="c07-ph6" class="c07-ph"><img src="assets/gen/h6.jpg" alt=""></div><div id="c07-ph7" class="c07-ph"><img src="assets/gen/h7.jpg" alt=""></div></div><div id="c07-phg0" class="c07-phglow"></div>
+      </div>
+    </div>
+    <div id="c07-scr" class="c07-scrim clip" data-start="0" data-duration="76.11"></div>
+    <div id="c07-lab" class="c07-label clip" data-start="0.3" data-duration="4.6"><b>CHAPTER 7</b><i>A Voice from the Mountain</i></div>
+    <div id="c07-cp0" class="c07-cap clip" data-start="0.22" data-duration="3.91">Abu Talhah, may Allah be pleased with him, said:</div>
+    <div id="c07-cp1" class="c07-cap clip" data-start="4.13" data-duration="2.24">drowsiness came over us.</div>
+    <div id="c07-cp2" class="c07-cap clip" data-start="6.37" data-duration="4.29">My sword kept falling from my hand, and I kept picking it up.</div>
+    <div id="c07-cp3" class="c07-cap clip" data-start="24.81" data-duration="4.64">may Allah be pleased with him, who was not yet a Muslim, called out:</div>
+    <div id="c07-cp4" class="c07-cap clip" data-start="29.45" data-duration="4.84">Is Muhammad among you? Abu Bakr? Umar?</div>
+    <div id="c07-cp5" class="c07-cap clip" data-start="34.30" data-duration="1.64">The Prophet said:</div>
+    <div id="c07-cp6" class="c07-cap clip" data-start="35.93" data-duration="3.84">Do not answer him. Silence. He said:</div>
+    <div id="c07-cp7" class="c07-cap clip" data-start="39.78" data-duration="5.36">These are all dead. Umar, may Allah be pleased with him, could not hold back:</div>
+    <div id="c07-cp8" class="c07-cap clip" data-start="45.14" data-duration="2.30">You lied, enemy of Allah!</div>
+    <div id="c07-cp9" class="c07-cap clip" data-start="47.44" data-duration="2.38">Everyone you named is alive.</div>
+    <div id="c07-cp10" class="c07-cap clip" data-start="72.05" data-duration="3.46">And the believers went down, to find their dead.</div>
+    <div id="c07-k0w" class="c07-cardwrap clip" data-start="10.71" data-duration="9.76"><div id="c07-k0" class="c07-card"><div class="c07-ar" dir="rtl" lang="ar">ثُمَّ أَنزَلَ عَلَيۡكُم مِّنۢ بَعۡدِ ٱلۡغَمِّ أَمَنَةࣰ نُّعَاسࣰا يَغۡشَىٰ طَآئِفَةࣰ مِّنكُمۡۖ</div><div class="c07-en">“Then after distress, He sent down upon you security [in the form of] drowsiness, overcoming a faction of you…”</div><div class="c07-ref">Ali &#x27;Imran 3:154</div></div></div>
+    <div id="c07-k1w" class="c07-cardwrap clip" data-start="49.86" data-duration="9.32"><div id="c07-k1" class="c07-card"><div class="c07-ctext">“Allah is the <span class="c07-hi">Highest</span>, and the most Majestic.”</div><div class="c07-ref">Sahih al-Bukhari 3039 (meaning)</div></div></div>
+    <div id="c07-k2w" class="c07-cardwrap clip" data-start="59.28" data-duration="11.98"><div id="c07-k2" class="c07-card"><div class="c07-ar" dir="rtl" lang="ar">وَتِلۡكَ ٱلۡأَيَّامُ نُدَاوِلُهَا بَيۡنَ ٱلنَّاسِ</div><div class="c07-en">“…And these days [of varying conditions] We alternate among the people…”</div><div class="c07-ref">Ali &#x27;Imran 3:140</div></div></div>
+    <div id="c07-fadeIn" class="c07-fade clip" data-start="0" data-duration="0.55" style="opacity:1"></div>
+    <div id="c07-fadeOut" class="c07-fade clip" data-start="75.61" data-duration="0.50" style="opacity:0"></div>
+    <div id="c07-br" class="c07-brand clip" data-start="0" data-duration="76.11">HAQ <span>·</span> STORIES</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c07-phg0", {opacity: 0}, {keyframes: [{opacity: 0.35, duration: 1.05, ease: "power2.out"}, {opacity: 0, duration: 1.95, ease: "sine.in"}], immediateRender: false}, 11.37);
+    tl.set("#c07-ph0", {opacity: 1}, 0);
+    tl.fromTo("#c07-ph0", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 11.27, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#c07-ph0", {opacity: 0, duration: 0.3}, 11.32);
+    tl.fromTo("#c07-ph1", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 10.27);
+    tl.fromTo("#c07-ph1", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 10.13, ease: "none", immediateRender: false}, 10.27);
+    tl.to("#c07-ph1", {opacity: 0, duration: 0.3}, 20.44);
+    tl.fromTo("#c07-ph2", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 19.39);
+    tl.fromTo("#c07-ph2", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 15.38, ease: "none", immediateRender: false}, 19.39);
+    tl.to("#c07-ph2", {opacity: 0, duration: 0.3}, 34.83);
+    tl.fromTo("#c07-ph3", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 33.78);
+    tl.fromTo("#c07-ph3", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 7.92, ease: "none", immediateRender: false}, 33.78);
+    tl.to("#c07-ph3", {opacity: 0, duration: 0.3}, 41.74);
+    tl.fromTo("#c07-ph4", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 40.70);
+    tl.fromTo("#c07-ph4", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 9.72, ease: "none", immediateRender: false}, 40.70);
+    tl.to("#c07-ph4", {opacity: 0, duration: 0.3}, 50.46);
+    tl.fromTo("#c07-ph5", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 49.41);
+    tl.fromTo("#c07-ph5", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 10.42, ease: "none", immediateRender: false}, 49.41);
+    tl.to("#c07-ph5", {opacity: 0, duration: 0.3}, 59.88);
+    tl.fromTo("#c07-ph6", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 58.83);
+    tl.fromTo("#c07-ph6", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 12.09, ease: "none", immediateRender: false}, 58.83);
+    tl.to("#c07-ph6", {opacity: 0, duration: 0.3}, 70.97);
+    tl.fromTo("#c07-ph7", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 69.92);
+    tl.fromTo("#c07-ph7", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.19, ease: "none", immediateRender: false}, 69.92);
+    tl.fromTo("#c07-k0w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 10.71);
+    tl.fromTo("#c07-k0", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 10.71);
+    tl.fromTo("#c07-k1w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 49.86);
+    tl.fromTo("#c07-k1", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 49.86);
+    tl.fromTo("#c07-k2w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 59.28);
+    tl.fromTo("#c07-k2", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 59.28);
+    tl.fromTo("#c07-lab", {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.60, ease: "power2.out", immediateRender: false}, 0.30);
+    tl.fromTo("#c07-lab", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 4.40);
+    tl.fromTo("#c07-scene", {scale: 1.0, x: 0}, {scale: 1.06, x: -30, duration: 76.11, ease: "none", immediateRender: false}, 0.00);
+    tl.fromTo("#c07-fadeIn", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 0.00);
+    tl.fromTo("#c07-fadeOut", {opacity: 0}, {opacity: 1, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 75.61);
+    window.__timelines["c07"] = tl;
+  </script>
+</template>

@@ -1,0 +1,17 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [],
+ "dawn_keys": [
+  "s6"
+ ],
+ "scenes": {
+  "s1": "Close-up of a small hornless white sheep looking straight at the camera with sad eyes, dramatic sky behind.",
+  "s2": "A big horned ram butting a small hornless sheep on a dusty hillside, dust flying.",
+  "s3": "A vast plain under a huge glowing sky, golden light falling from the clouds, awe.",
+  "s4": "A small hornless sheep standing calmly beside a lowered-head horned ram in golden light.",
+  "s5": "Rain on a window at night, a single warm lamp inside, quiet.",
+  "s6": "Golden sunrise over a peaceful green valley with grazing sheep, calm."
+ },
+ "aspect": "9:16"
+}

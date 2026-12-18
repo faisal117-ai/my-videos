@@ -19,6 +19,7 @@ Prophet Ibrahim (AS) 👉 https://youtu.be/4FWmNlF2mn0
 Prophet Yusuf (AS) 👉 https://youtu.be/2l7eG427nRY
 Prophet Musa (AS) 👉 https://youtu.be/I9d00aHMQrQ
 Prophet Sulaiman (AS) 👉 https://youtu.be/rdLEJPHlQi8
+Prophet Isa (AS) 👉 https://youtu.be/rsYfG62LO0U
 
 Sources: the Quran (Sahih International) and sahih hadith, references on screen. No prophet is shown in any form. Scenes are AI-generated images.
 Subscribe to Haq Stories | حق کہانیاں: a new full movie every weekend.
@@ -44,6 +45,7 @@ Qasas ul Anbiya full movie in Urdu/Hindi: Hazrat Ibrahim AS, Hazrat Yusuf AS, Ha
 حضرت یوسفؑ 👉 https://youtu.be/DSOlTSSiRHs
 حضرت موسیٰؑ 👉 https://youtu.be/h59TV5hdSew
 حضرت سلیمانؑ 👉 https://youtu.be/s_Ja6UvoWRQ
+حضرت عیسیٰؑ 👉 https://youtu.be/i8tq7feBZ9I
 
 ماخذ: قرآن مجید (ترجمہ مولانا مودودی) اور صحیح احادیث۔ کسی نبی کو کسی بھی شکل میں نہیں دکھایا گیا۔ مناظر مصنوعی ذہانت سے بنائی گئی تصویریں ہیں۔
 حق کہانیاں | Haq Stories کو سبسکرائب کریں: ہر ہفتے ایک نئی مکمل فلم۔

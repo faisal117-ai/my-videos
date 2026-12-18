@@ -1,0 +1,24 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "The next morning, the Prophet, peace be upon him, asked: Who will go after them?",
+  "Seventy men volunteered, wounded from the day before. Abu Bakr and az-Zubayr, may Allah be pleased with them, were among them.",
+  "People told them: A great army has gathered against you, so fear them.",
+  "But it only increased their faith, and they said: حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+  "And they returned with favour from Allah. No harm touched them.",
+  "Years later, Wahshi, may Allah be pleased with him, came to the Prophet with the people of Ta'if. And the Prophet asked him only: Can you keep your face away from me?",
+  "And once, coming home from a journey, when Uhud came into view, the Prophet said: This is a mountain that loves us, and we love it.",
+  "When a hardship hits us, the first question is: is it from myself? And the door back is always open: Allah has already forgiven them."
+ ]
+}

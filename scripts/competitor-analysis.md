@@ -223,3 +223,13 @@ clips or audio). Stay sourced and never sensational: that is how we stand apart 
 question films people search ("Why…", "What does the Quran say about…") as Quran-wonders films. Build on films
 and series, not on Shorts alone.
 Full research: `scripts/miracle-of-islam-research.md`.
+
+## 10 Dec 2026: Qalamor "His Quran Recitation Attracted Angels!" (vRzY4ND7oXQ, 497k, 1,222x its channel median; first 12 s from the user's screen recording)
+- Narration in HINDI/URDU (fast, ~4.5 words/s, dramatic), small English subtitles at the bottom; no big hook text on screen.
+- COLD OPEN INSIDE THE WONDER: 1.6 s "When a Companion began reciting the Quran late at night, his tied horse suddenly went wild…
+  and at that very moment he saw a sight in the sky that turned his senses upside down." Then 11 s: "This was the time when…"
+  = backstory. The answer (angels / Bukhari 5018) is held to the end.
+- Pictures: night, crescent, oil-lamp glow; EVERY shot moves (AI video: horse rears, particles swirl in the sky); cuts ~2.5–4 s;
+  the payoff picture (a glowing swirling cloud of lights) held ~4 s. Dark palette with ONE bright focal point.
+- Breaks our rules: shows the Companion (RA) as a man (face half-covered); 2:32 long.
+- Take for us: cold open inside the strange moment (horse → sky), withhold the answer, one glowing focal point, motion on more shots.

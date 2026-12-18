@@ -16,6 +16,7 @@
 - Hope and mercy at the end of every story.
 
 ## Narrator voice (user's choice, 19 Nov 2026)
+- **4 Dec 2026 (user): NEW Shorts are narrated by ADAM DARK** (IRHApOXLvnW57QJPQH2P, eleven_multilingual_v2, stability 0.45, style 0.35; new_short.py default). English films: Adam Dark. Urdu films: Callum. Shorts scheduled up to 13 Dec keep Callum. The Callum lines below are history.
 - **Callum** stays the channel's voice, English and Urdu (user tested Adam, Brian, George, Daniel, David, Declan and the
   Urdu library voices Kamran, Amjid, Naqsh; results in scripts/voice-samples/RESULTS.md).
 - The default Callum (N2lVS1w4EtoT3dr4eOWO) stops working on **31 Dec 2026**. From then on use the Voice Library

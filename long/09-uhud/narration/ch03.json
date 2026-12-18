@@ -1,0 +1,24 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "The enemy camp lay open below, their goods scattered everywhere.",
+  "Some of the archers said: The booty! Our companions have won. What are we waiting for?",
+  "Abdullah ibn Jubayr, may Allah be pleased with him, said: Have you forgotten what the Messenger of Allah told you?",
+  "They said: By Allah, we will go down to the people, and take our share. And they went down.",
+  "Allah describes that moment: you lost courage, and disputed about the order, and disobeyed, after He had shown you what you love.",
+  "Among you were some who wanted this world, and some who wanted the Hereafter. And in the same verse, Allah says: He has already forgiven you.",
+  "Seerah books say Khalid ibn al-Walid, may Allah be pleased with him, who was not yet a Muslim, saw the empty hill, and led his horsemen around it.",
+  "Now the Muslims were caught from behind. And then a scream rang out across the field."
+ ]
+}

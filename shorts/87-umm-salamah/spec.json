@@ -1,0 +1,162 @@
+{
+ "accent": "#f2b04a",
+ "embers": false,
+ "motes": 0.18,
+ "mote": "#f6dcae",
+ "flash": 0.0,
+ "bed_volume": 1.0,
+ "hold_end": 0.3,
+ "text_top": 300,
+ "text_bottom": 780,
+ "tr_size": 56,
+ "scene": "photos",
+ "photos": [
+  "assets/gen/s1.jpg",
+  "assets/gen/s2.jpg",
+  "assets/gen/s3.jpg",
+  "assets/gen/s4.jpg",
+  "assets/gen/s5.jpg",
+  "assets/gen/s6.jpg",
+  "assets/gen/s7.jpg",
+  "assets/gen/s8.jpg"
+ ],
+ "push": 0.12,
+ "shot2": 4.5,
+ "transform": 6,
+ "bright": true,
+ "vivid": true,
+ "shakes": [
+  {
+   "beat": 0,
+   "at": 0.3,
+   "amp": 8,
+   "dur": 1.0
+  },
+  {
+   "beat": 6,
+   "at": 0.0,
+   "amp": 10,
+   "dur": 1.4
+  }
+ ],
+ "glows": [
+  {
+   "beat": 6,
+   "at": 0.1,
+   "dur": 3.0,
+   "peak": 0.6
+  },
+  {
+   "beat": 3,
+   "at": 0.2,
+   "dur": 3.5,
+   "peak": 0.25
+  }
+ ],
+ "sound": [
+  {
+   "prompt": "lib",
+   "src": "../../long/01-yusuf/assets/sfx/992f69b875be.mp3",
+   "beat": 0,
+   "offset": 0,
+   "dur": 100,
+   "gain": -17,
+   "fade_in": 0.5,
+   "fade_out": 1.5
+  },
+  {
+   "prompt": "lib",
+   "src": "../03-cave/assets/sfx/03b5f68efefc.mp3",
+   "beat": 0,
+   "offset": 0.2,
+   "dur": 3,
+   "gain": -13,
+   "fade_in": 0.02,
+   "fade_out": 1
+  },
+  {
+   "prompt": "lib",
+   "src": "../../long/04-sulaiman/assets/sfx/93fa1b20e45f.mp3",
+   "beat": 3,
+   "offset": 0,
+   "dur": 8,
+   "gain": -13,
+   "fade_in": 0.5,
+   "fade_out": 1.5
+  },
+  {
+   "prompt": "lib",
+   "src": "../../long/04-sulaiman/assets/sfx/72cc4baec592.mp3",
+   "beat": 6,
+   "offset": -3.6,
+   "dur": 3.8,
+   "gain": -8,
+   "fade_in": 0.4,
+   "fade_out": 0.3
+  },
+  {
+   "prompt": "lib",
+   "src": "../../long/04-sulaiman/assets/sfx/f0b78dedaad6.mp3",
+   "beat": 6,
+   "offset": 0,
+   "dur": 4,
+   "gain": -7,
+   "fade_in": 0.02,
+   "fade_out": 1.5
+  },
+  {
+   "prompt": "lib",
+   "src": "../06-ant/assets/sfx/cabf6e6577de.mp3",
+   "beat": 3,
+   "offset": 0,
+   "dur": 30,
+   "gain": -13,
+   "fade_in": 1.0,
+   "fade_out": 1.5
+  }
+ ],
+ "beats": [
+  {
+   "text": "She lost him. She still asked for better.",
+   "ur": "شوہر چلے گئے، پھر بھی بہتر مانگا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Umm Salamah (RA) lost her husband.",
+   "ur": "حضرت ام سلمہؓ کے شوہر فوت ہو گئے",
+   "ref": "Sahih Muslim 918"
+  },
+  {
+   "text": "“Whoever is struck by a loss, let him say…”",
+   "ur": "جس پر مصیبت آئے وہ کہے"
+  },
+  {
+   "arabic": "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+   "translation": "O Allah, reward me in my loss and give me better than it",
+   "ref": "Sahih Muslim 918"
+  },
+  {
+   "text": "Reward me. Give me better.",
+   "ur": "مجھے اجر دے، مجھے اس سے بہتر دے"
+  },
+  {
+   "text": "“Who is better than Abu Salamah?”",
+   "ur": "ابو سلمہ سے بہتر کون ہو گا؟",
+   "ref": "Sahih Muslim 918"
+  },
+  {
+   "text": "Allah gave her the Messenger of Allah ﷺ.",
+   "ur": "اللہ نے انہیں رسول اللہ ﷺ عطا فرمائے",
+   "ref": "Sahih Muslim 918",
+   "size": 92
+  },
+  {
+   "text": "Whatever you lost, say it tonight.",
+   "ur": "جو کھو گیا، آج رات یہ دعا پڑھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ]
+}

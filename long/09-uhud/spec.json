@@ -1,0 +1,684 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "text": "“Do not leave your place, even if you see birds snatching us.”",
+     "ref": "Sahih al-Bukhari 3039 (meaning)"
+    },
+    {
+     "line": 15,
+     "title": "Uhud",
+     "sub": "Where did this come from? · Haq Stories"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.mp4",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/a13.jpg",
+    "assets/gen/a14.jpg",
+    "assets/gen/a15.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "shakes": [
+    {
+     "line": 9,
+     "at": 0.3,
+     "amp": 6,
+     "dur": 0.8
+    }
+   ],
+   "glows": [
+    {
+     "line": 11,
+     "at": 0.3,
+     "dur": 2.5,
+     "peak": 0.4
+    }
+   ]
+  },
+  {
+   "title": "The Broken Sword",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "“I moved a sword, and its blade broke.”",
+     "ref": "Sahih al-Bukhari 4081 (meaning)"
+    },
+    {
+     "line": 5,
+     "q": "3:121",
+     "w": [
+      1,
+      8
+     ],
+     "en": "left your family in the morning to post the believers at their stations for the battle"
+    },
+    {
+     "line": 7,
+     "q": "3:122",
+     "w": [
+      7,
+      8
+     ],
+     "en": "but Allah was their ally"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "Fifty Archers",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "“Who will take it, and give it its *due*?”",
+     "ref": "Sahih Muslim 2470 (meaning)"
+    },
+    {
+     "line": 7,
+     "q": "3:152",
+     "w": [
+      1,
+      7
+     ],
+     "en": "And Allah had certainly fulfilled His promise to you when you were killing the enemy by His permission"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "The Booty",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "q": "3:152",
+     "w": [
+      8,
+      20
+     ],
+     "en": "you lost courage and fell to disputing about the order [given by the Prophet] and disobeyed after He had shown you that which you love"
+    },
+    {
+     "line": 5,
+     "q": "3:152",
+     "w": [
+      33,
+      35
+     ],
+     "en": "And He has already forgiven you"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/d3.mp4",
+    "assets/gen/d4.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.mp4",
+    "assets/gen/d7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [
+    {
+     "line": 7,
+     "at": 2.5,
+     "amp": 6,
+     "dur": 0.8
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "Behind You!",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "text": "“O servants of Allah, my *father*! My father!”",
+     "ref": "Sahih al-Bukhari 4065 (meaning)"
+    },
+    {
+     "line": 6,
+     "q": "3:153",
+     "w": [
+      1,
+      10
+     ],
+     "en": "when you [fled and] climbed [the mountain] without looking aside at anyone while the Messenger was calling you from behind"
+    },
+    {
+     "line": 7,
+     "q": "3:155",
+     "w": [
+      14,
+      17
+     ],
+     "en": "But Allah has already forgiven them"
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg",
+    "assets/gen/e6.jpg",
+    "assets/gen/e7.jpg",
+    "assets/gen/e8.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "shakes": [
+    {
+     "line": 0,
+     "at": 0.3,
+     "amp": 7,
+     "dur": 0.9
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "My Chest Before Yours",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "text": "“Do not raise your head. My *chest* before your chest.”",
+     "ref": "Sahih al-Bukhari 4064 (meaning)"
+    },
+    {
+     "line": 5,
+     "text": "“Paradise! I smell its *scent* beyond Uhud.”",
+     "ref": "Sahih al-Bukhari 2805 (meaning)"
+    }
+   ],
+   "photos": [
+    "assets/gen/f0.jpg",
+    "assets/gen/f1.jpg",
+    "assets/gen/f2.jpg",
+    "assets/gen/f3.jpg",
+    "assets/gen/f4.jpg",
+    "assets/gen/f5.jpg",
+    "assets/gen/f6.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 5,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.4
+    }
+   ]
+  },
+  {
+   "title": "The Wound",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "text": "“How will a people succeed, who *wounded* their Prophet?”",
+     "ref": "Sahih Muslim 1791 (meaning)"
+    },
+    {
+     "line": 2,
+     "q": "3:128",
+     "w": [
+      1,
+      10
+     ],
+     "en": "Not for you, [O Muhammad, but for Allah], is the decision whether He should [cut them down] or forgive them or punish them"
+    },
+    {
+     "line": 6,
+     "q": "3:144",
+     "w": [
+      1,
+      16
+     ],
+     "en": "Muhammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels"
+    }
+   ],
+   "photos": [
+    "assets/gen/g0.jpg",
+    "assets/gen/g1.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g3.jpg",
+    "assets/gen/g4.jpg",
+    "assets/gen/g5.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [
+    {
+     "line": 0,
+     "at": 0.4,
+     "amp": 5,
+     "dur": 0.7
+    }
+   ],
+   "glows": []
+  },
+  {
+   "title": "A Voice from the Mountain",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "3:154",
+     "w": [
+      1,
+      11
+     ],
+     "en": "Then after distress, He sent down upon you security [in the form of] drowsiness, overcoming a faction of you"
+    },
+    {
+     "line": 5,
+     "text": "“Allah is the *Highest*, and the most Majestic.”",
+     "ref": "Sahih al-Bukhari 3039 (meaning)"
+    },
+    {
+     "line": 6,
+     "q": "3:140",
+     "w": [
+      9,
+      13
+     ],
+     "en": "And these days [of varying conditions] We alternate among the people"
+    }
+   ],
+   "photos": [
+    "assets/gen/h0.jpg",
+    "assets/gen/h1.jpg",
+    "assets/gen/h2.jpg",
+    "assets/gen/h3.jpg",
+    "assets/gen/h4.jpg",
+    "assets/gen/h5.jpg",
+    "assets/gen/h6.jpg",
+    "assets/gen/h7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 1,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.35
+    }
+   ]
+  },
+  {
+   "title": "Seventy",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "text": "“Cover his head, and put grass over his feet.”",
+     "ref": "Sahih al-Bukhari 1276 (meaning)"
+    },
+    {
+     "line": 4,
+     "text": "“I will be a *witness* over these on the Day of Resurrection.”",
+     "ref": "Sahih al-Bukhari 1343 (meaning)"
+    },
+    {
+     "line": 5,
+     "q": "3:169",
+     "w": [
+      1,
+      13
+     ],
+     "en": "And never think of those who have been killed in the cause of Allah as dead. Rather, they are alive with their Lord, receiving provision"
+    }
+   ],
+   "photos": [
+    "assets/gen/i0.jpg",
+    "assets/gen/i1.jpg",
+    "assets/gen/i2.jpg",
+    "assets/gen/i3.jpg",
+    "assets/gen/i4.jpg",
+    "assets/gen/i5.jpg",
+    "assets/gen/i6.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 5,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.4
+    }
+   ]
+  },
+  {
+   "title": "From Yourselves",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "3:165",
+     "w": [
+      1,
+      9
+     ],
+     "en": "when a [single] disaster struck you [on the day of Uhud], although you had struck [the enemy in the battle of Badr] with one twice as great, you said, \"From where is this?\""
+    },
+    {
+     "line": 1,
+     "q": "3:165",
+     "w": [
+      10,
+      14
+     ],
+     "en": "Say, \"It is from yourselves.\""
+    },
+    {
+     "line": 4,
+     "q": "3:159",
+     "w": [
+      15,
+      21
+     ],
+     "en": "So pardon them and ask forgiveness for them and consult them in the matter"
+    },
+    {
+     "line": 5,
+     "q": "3:139",
+     "w": [
+      1,
+      9
+     ],
+     "en": "So do not weaken and do not grieve, and you will be superior if you are [true] believers"
+    }
+   ],
+   "photos": [
+    "assets/gen/j0.jpg",
+    "assets/gen/j1.jpg",
+    "assets/gen/j2.jpg",
+    "assets/gen/j3.jpg",
+    "assets/gen/j4.jpg",
+    "assets/gen/j5.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 1,
+     "at": 0.3,
+     "dur": 2.5,
+     "peak": 0.35
+    }
+   ]
+  },
+  {
+   "title": "The Next Morning",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "3:173",
+     "w": [
+      11,
+      17
+     ],
+     "en": "But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs"
+    },
+    {
+     "line": 6,
+     "text": "“This is a mountain that *loves* us, and we love it.”",
+     "ref": "Sahih al-Bukhari 4084 (meaning)"
+    },
+    {
+     "line": 7,
+     "end": true,
+     "sub": "True stories from the Quran and Sunnah"
+    }
+   ],
+   "photos": [
+    "assets/gen/k0.jpg",
+    "assets/gen/k1.jpg",
+    "assets/gen/k2.jpg",
+    "assets/gen/k3.jpg",
+    "assets/gen/k4.jpg",
+    "assets/gen/k5.jpg",
+    "assets/gen/k6.mp4",
+    "assets/gen/k7.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [],
+   "glows": [
+    {
+     "line": 3,
+     "at": 0.5,
+     "dur": 3.0,
+     "peak": 0.4
+    }
+   ]
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -16,
+   "prompt": "distant battle din far away across a plain, wind and dust, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "desert evening wind, distant camels, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -16,
+   "prompt": "the clash of a distant battle, swords and shouting far away, wind, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -16,
+   "prompt": "wind over an empty hilltop, distant shouting, then galloping hooves approaching, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -16,
+   "prompt": "chaotic distant battle din in thick dust, confused shouting, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "close fighting far off, arrows whistling, wind on rocks, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -16,
+   "prompt": "wind on a mountainside, distant shouting fading, heavy silence, no music",
+   "until_end": true
+  },
+  {
+   "ch": 7,
+   "gain": -16,
+   "prompt": "quiet wind on a mountain, a distant echo, then silence, no music",
+   "until_end": true
+  },
+  {
+   "ch": 8,
+   "gain": -16,
+   "prompt": "soft evening wind over a quiet plain, very still, no music",
+   "until_end": true
+  },
+  {
+   "ch": 9,
+   "gain": -16,
+   "prompt": "calm desert night wind, very quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 10,
+   "gain": -16,
+   "prompt": "desert dawn breeze, birds, calm, no music",
+   "until_end": true
+  }
+ ]
+}

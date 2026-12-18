@@ -1,0 +1,25 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "At the foot of the mountain, the Prophet, peace be upon him, chose fifty archers.",
+  "He put Abdullah ibn Jubayr, may Allah be pleased with him, in command, and placed them on a small hill.",
+  "The fighting began. He held up a sword: Who will take this from me? Every hand reached out.",
+  "He asked: Who will take it, and give it its due? The hands went back. And Abu Dujanah, may Allah be pleased with him, took it.",
+  "Behind a rock, a slave named Wahshi was hiding with a spear. Years later, he became a Muslim, may Allah be pleased with him.",
+  "His master had promised him freedom, if he killed Hamzah, may Allah be pleased with him, the uncle of the Prophet, peace be upon him.",
+  "When Hamzah, may Allah be pleased with him, came near, Wahshi threw. And Hamzah fell.",
+  "But the day was still the believers'. Allah says: Allah had fulfilled His promise to you, when you were killing them by His permission.",
+  "The enemy broke and ran. And on the little hill, the archers saw it all. Would they stay?"
+ ]
+}

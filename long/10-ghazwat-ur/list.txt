@@ -1,0 +1,2 @@
+file '../07-badr-ur/07-badr-ur.mp4'
+file '../09-uhud-ur/09-uhud-ur.mp4'

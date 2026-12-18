@@ -1,6 +1,6 @@
 """English + Hindi subtitles (.srt) for an Urdu long film, timed from the Urdu voice.
 
-Usage: python3 tools/srt_ur_film.py <urdu_project_dir> <english_project_dir>
+Usage: python3 tools/srt_ur_film.py <urdu_project_dir> <english_project_dir> [--en-only]
   e.g. python3 tools/srt_ur_film.py long/04-sulaiman-ur long/04-sulaiman
 
 The Urdu and English scripts have the same chapters and the same number of lines (one English line
@@ -27,7 +27,9 @@ def ts(t: float) -> str:
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def split(text: str) -> list[str]:
+def split(text) -> list[str]:
+    if isinstance(text, dict):  # second-voice line: {"text": ..., "voice": ...}
+        text = text["text"]
     parts = [p.strip() for p in re.split(r"(?<=[.?!۔؟।])\s+", text.strip()) if p.strip()]
     out = []
     for p in parts:  # merge short pieces, keep each cue under MAX where possible
@@ -65,6 +67,7 @@ def to_hindi(lines: list[str]) -> list[str]:
 
 def main() -> None:
     ur, en = Path(sys.argv[1]), Path(sys.argv[2])
+    en_only = "--en-only" in sys.argv[3:]
     idx = (ur / "index.html").read_text(encoding="utf-8")
     starts = {int(m.group(1)): float(m.group(2)) for m in re.finditer(
         r'id="c(\d\d)" data-composition-id="c\d\d".*?data-start="([\d.]+)"', idx, re.S)}
@@ -79,13 +82,17 @@ def main() -> None:
         if not (len(ul) == len(el) == len(tm)):
             raise SystemExit(f"ch{n:02d}: {len(ul)} Urdu, {len(el)} English, {len(tm)} timings")
         key = f"ch{n:02d}"
-        if key not in hi_all:
-            hi_all[key] = to_hindi(ul)
+        if en_only:
+            hi_all.setdefault(key, [""] * len(ul))
+        elif key not in hi_all:
+            hi_all[key] = to_hindi([x["text"] if isinstance(x, dict) else x for x in ul])
             cache.write_text(json.dumps(hi_all, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"{key}: Hindi done")
         for t, e, h in zip(tm, el, hi_all[key]):
             spans.append((starts[n] + t["start"], starts[n] + t["end"], e, h))
-    for lang, col in (("en", 2), ("hi", 3)):
+    if not en_only:
+        cache.write_text(json.dumps(hi_all, ensure_ascii=False, indent=1), encoding="utf-8")
+    for lang, col in ((("en", 2),) if en_only else (("en", 2), ("hi", 3))):
         cues = []
         for s in spans:
             a, b, pieces = s[0], s[1], split(s[col])

@@ -1,0 +1,22 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "face_keys": [
+  "s1"
+ ],
+ "dark_keys": [
+  "s2"
+ ],
+ "dawn_keys": [
+  "s6"
+ ],
+ "scenes": {
+  "s1": "Close-up of an ordinary middle-aged man's face, worried, eyes lowered in thought, warm window light in a simple home.",
+  "s2": "A giant ancient golden balance scale standing alone on a vast plain under a dramatic stormy sky, both pans empty.",
+  "s3": "Wooden prayer beads (tasbih) resting on a small wooden table by a sunlit window.",
+  "s4": "A golden balance scale with one pan glowing with light and pressed far down, rays of light around it.",
+  "s5": "Close-up of prayer beads glowing softly in a beam of golden light, rich colours.",
+  "s6": "A bright sunrise over a calm green valley with a river."
+ },
+ "aspect": "9:16"
+}

@@ -1,0 +1,25 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true,
+   "speed": 0.97
+  }
+ },
+ "lines": [
+  "It was Satan, shouting: O servants of Allah, behind you!",
+  "The front ranks turned, and fought the ranks behind them.",
+  "Among them, Hudhayfah, may Allah be pleased with him, saw his father, al-Yaman, may Allah be pleased with him.",
+  "He cried: O servants of Allah, my father! My father!",
+  "By Allah, they did not stop, until they had killed him, by mistake.",
+  "Hudhayfah, may Allah be pleased with him, only said: May Allah forgive you.",
+  "Allah says: when you were running up the mountain, not looking at anyone, and the Messenger was calling you from behind.",
+  "And of those who turned back that day, Allah says: Allah has already forgiven them.",
+  "Only twelve men stayed with the Prophet, peace be upon him. And the enemy was closing in. Who would protect him now?"
+ ]
+}

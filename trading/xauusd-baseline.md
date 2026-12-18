@@ -1,0 +1,75 @@
+# XAUUSD baseline (user's FTM 1-Step $5,000 challenge)
+
+Set 17 Dec 2026 from the user's Weekly, Daily, 4H and 1H TradingView screenshots (price ≈ 3,680).
+The user asked to keep this as the BASELINE for every future chart they send: compare new charts against it,
+update the "Update log" at the bottom, and plan trades with the FTM rules below. My own levels, not the user's drawn lines.
+Not financial advice.
+
+## 1. Structure, top down
+
+| Timeframe | Structure | Bias |
+|---|---|---|
+| Weekly | Rally from ~2,670 (Jan 2025) to the ATH 5,598.75 (Feb 2026), then lower highs (~5,380 Mar, ~4,880 May, ~4,700 Sep, ~4,150 Nov) and lower lows. Nov 2026 broke the Jun–Aug floor (~3,960–4,000) and fell to 3,426. Price is under the weekly 10-EMA (≈3,720). Long-term MA ≈3,067, far below. 3,427–3,560 = top of the 2025 base, where the Sep 2025 breakout started = big weekly demand. | DOWN, but sitting on weekly demand |
+| Daily | Lower highs on a falling trendline from the Mar 2026 high (now ≈4,200, far above). Nov breakdown 4,000 → 3,426, bounce to 3,850 (10 Dec) = a lower high, now fading. Looks like a bear-flag bounce inside the downtrend. Trend changes only with a daily close above 3,850, then 4,000. | DOWN |
+| 4H | Higher lows from 3,426 (3,570 on 2 Dec, 3,615 on 16 Dec) vs lower highs from 3,850 (3,760, 3,725, 3,699). A squeeze/triangle between 3,615 and 3,725, apex now. | RANGE, breakout due |
+| 1H | Range 3,649–3,699 on 17 Dec; price testing the falling line from 3,850. | Neutral |
+
+**Overall:** the higher timeframes are bearish and the lower ones are neutral. So: sell resistance first, buy only at strong support with
+smaller size and quick targets, and follow the break of the 3,615–3,725 range.
+
+## 2. Levels (mine)
+
+| Zone | Level | Why |
+|---|---|---|
+| R5 | 3,960–4,000 | Jun–Aug 2026 floor, broken in Nov → major resistance |
+| R4 | 3,865–3,905 | Nov breakdown shelf |
+| R3 | 3,834–3,850 | Dec 10 high; a daily close above = higher high, trend change |
+| R2 | 3,790–3,800 | mid-range, prior 4H supply |
+| **R1** | **3,700–3,725** | range top + weekly 10-EMA (3,720): the main SELL zone |
+| — | 3,680 | price on 17 Dec |
+| S1 | 3,640–3,655 | intraday shelf (16–17 Dec lows) |
+| **S2** | **3,610–3,625** | Dec 16 low + rising 4H line: the main BUY zone |
+| S3 | 3,565–3,578 | Dec 2 higher low |
+| S4 | 3,530–3,545 | 4H base |
+| **S5** | **3,427–3,460** | Nov 26 low = top of the 2025 base: WEEKLY DEMAND |
+| S6 | ~3,300 | middle of the 2025 base (only if S5 breaks) |
+
+Trendlines: daily falling line from the Mar 2026 high (≈4,200 now); 4H falling line from 3,850 (≈3,665–3,680 now, falling ~$12 a day);
+4H rising line from 3,426 through 3,615 (≈3,626 now, rising ~$7 a day).
+
+## 3. Scenarios
+
+- **A, bearish (favoured, ~55 %):** rejection at R1 3,700–3,725 → 3,640 → 3,615. A 4H close below 3,610 → 3,570 → 3,540 → 3,430–3,460.
+- **B, bullish:** a daily close above 3,725 → 3,795–3,800 → 3,834–3,850. Only a daily close above 3,850 turns the daily trend up (→ 3,900, 4,000).
+- **C, range:** until A or B triggers, trade the edges 3,615–3,725 and never the middle (3,650–3,690).
+
+## 4. Trade plans (FTM sizing; risk ≈ $20–25)
+
+| # | Setup | Entry | SL | TP1 / TP2 | R:R | Lot |
+|---|---|---|---|---|---|---|
+| 1 | Sell R1 (with the trend) | 3,712–3,720 after a 1H rejection | 3,738 | 3,670 / 3,625 | 1:2.2 / 1:4 | 0.01 |
+| 2 | Buy S2 (counter-trend, quick) | 3,620–3,625 after a 1H rejection | 3,603 | 3,665 / 3,700 | 1:2 / 1:3.5 | 0.01 |
+| 3 | Breakdown sell | 4H close < 3,610, sell the retest 3,612–3,618 | 3,635 | 3,575 / 3,540 | 1:2 / 1:4 | 0.01 |
+| 4 | Breakout buy | daily close > 3,730, buy the retest 3,725 | 3,700 | 3,795 / 3,845 | 1:2.8 / 1:4.8 | 0.01 |
+| 5 | Weekly demand buy (swing) | 3,440–3,460 with a 4H bullish close | 3,415 | 3,540 / 3,620 | 1:2 / 1:4 | 0.01 |
+
+Close half at TP1 and move the SL to entry. One trade open at a time. Weekly/Daily set the direction, 4H the zones, 1H/15m the trigger
+(rejection wick, engulfing, or the Target Trend indicator flipping the same way).
+
+## 5. FTM challenge rules (user's account: $5,000, 1-Step, bought 17 Dec)
+
+Per reviews (confirm on the dashboard: Nitro vs Infinity): target 10 % (+$500); daily loss 4 % ($200), Infinity 3 % ($150);
+max loss 6 % ($300) TRAILING from the highest balance until +6 % ($5,300), then locked at $5,000; consistency: no day > 50 % of the
+target ($250); no minimum days.
+
+My rules for the user:
+1. Risk $20 a trade until $5,300; $25–30 after the floor locks at $5,000.
+2. Daily stop: −$40 or 2 losses. Daily profit stop: +$200 (consistency rule).
+3. Minimum R:R 1:2. Max 2 trades a day. Stop loss on at entry, never widened.
+4. Gold lot = risk ÷ (stop in $ × 100): a $20 stop → 0.01; a $10 stop → 0.02; a $5 stop → 0.04.
+5. No trades 30 min either side of CPI, NFP, FOMC or Fed speakers. Holiday weeks (21 Dec–2 Jan): thin liquidity, spikes; trade less, or not on 24–26 Dec and 31 Dec–1 Jan.
+6. Down 3 % ($150): halve the risk until back above the start. Up 7 %: cut the risk to $15.
+
+## Update log
+- 17 Dec 2026: baseline set at ≈3,680 (charts IMG_4677–4680).
+- 17 Dec 2026: TradingView strategy of these rules: trading/haq-xauusd-ftm-strategy.pine (update its zone inputs when the baseline changes).

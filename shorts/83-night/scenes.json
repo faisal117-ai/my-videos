@@ -1,0 +1,23 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5"
+ ],
+ "dawn_keys": [
+  "s6"
+ ],
+ "scenes": {
+  "s1": "Close-up of a phone alarm glowing on a bedside table at 3 a.m. in a dark bedroom, moonlight through the curtain, a sleeping blanket shape, no visible person.",
+  "s2": "A single small candle-like lamp glowing in a dark quiet room, a folded prayer mat beside it.",
+  "s3": "A deep night sky full of stars over a silent city with only a few lit windows.",
+  "s4": "A prayer mat laid on the floor by a window at night, moonlight falling on it.",
+  "s5": "Moonlight and stars over a mosque dome and minaret, deep blue night, calm.",
+  "s6": "The first blue light of dawn rising over rooftops, a window with a prayer mat, hopeful."
+ },
+ "aspect": "9:16"
+}

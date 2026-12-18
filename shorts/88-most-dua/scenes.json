@@ -1,0 +1,24 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [
+  "s6",
+  "s7"
+ ],
+ "dawn_keys": [
+  "s4"
+ ],
+ "scenes": {
+  "s1": "Close-up of an ordinary modern young man with raised open palms in dua, eyes closed, warm light, emotional.",
+  "s2": "A cluttered desk with a long handwritten list, a phone, medicine bottle and family photo frame, soft lamp light, no people.",
+  "s3": "An ancient courtyard of a mud-brick mosque in Madinah at dusk, palm trunks and lamp light, nobody there.",
+  "s4": "A wide golden sunrise over the sea and green hills, rays across the sky, nobody there.",
+  "s5": "A lush green valley with a river under a bright sky, peaceful and rich, nobody there.",
+  "s6": "A single lit lantern on an empty prayer mat in a dark room, calm.",
+  "s7": "Night sky full of stars over a quiet modern home with one warm lit window, nobody visible."
+ },
+ "face_keys": [
+  "s1"
+ ],
+ "aspect": "9:16"
+}

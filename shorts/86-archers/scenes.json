@@ -1,0 +1,19 @@
+{
+ "look": "photoreal",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "dark_keys": [],
+ "dawn_keys": [
+  "s7"
+ ],
+ "scenes": {
+  "s1": "A small rocky hill at the foot of a huge red-brown mountain, bows and quivers of arrows lying abandoned on the rocks, nobody there, dust blowing.",
+  "s2": "A row of arrows stuck upright along the edge of a rocky hill overlooking a dusty plain at the foot of a red mountain.",
+  "s3": "Dark birds of prey circling high above a dusty battlefield, the red mountain behind.",
+  "s4": "An abandoned army camp on a plain: tents, camels, scattered chests and bundles, nobody there, dust in the air.",
+  "s5": "Many simple graves marked with plain stones at the foot of a red mountain, evening light, long shadows.",
+  "s6": "The red mountain at dusk under a darkening sky, wind over an empty plain.",
+  "s7": "Soft golden light breaking through clouds over the red mountain, calm after the storm.",
+  "s8": "Close-up of gold coins and silver vessels scattered in the sand, a dropped bow beside them, dust."
+ },
+ "aspect": "9:16"
+}

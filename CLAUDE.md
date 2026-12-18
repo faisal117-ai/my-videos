@@ -5,6 +5,8 @@ after every change.
 
 ## NEVER make the user repeat these (user, 25 Nov 2026: "always remember things I always have to remind you")
 Every new rule the user gives goes into THIS file the same turn (not only into scripts/*), so every session sees it.
+0. ONE MAIN SESSION (user, 12 Dec: "Stop other session and only you are the main session"): all channel work and both daily scheduled tasks
+   (channel watch 13:23 PKT, Shorts follow-up 20:47 PKT) run in session_019ZSVGRMo1ZBH4JzpYDkhVp; the old 'Cave short' session is archived and its tasks disabled. Never start parallel sessions for this channel.
 1. Score every Short/film with the skills' own tools (title.py, hookscore) before showing it; show the scorecard.
 2. Compare the rule version with the best version and recommend as the channel owner.
 3. Check length (Shorts 30–45 s; NO fixed target inside that (user, 1 Dec: "No fixed time"): the script decides; data guide only: 31–36 s Shorts had the best median views, ≤30 s the worst), honorifics, no holy figure in any image (Gemini prompts say NO PEOPLE for
@@ -14,7 +16,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    prayer, a dark trench). Bright daylight is just the default for neutral scenes (gen_scenes.py adds the daylight line unless
    the key is in "dark_keys"/"dawn_keys" or scenes.json "light": "free"). Earlier data (27–28 Nov) is a guide, not a ban.
 5. FORMAT v2 for every Short (shorts-plan.md); films follow scripts/film-guidelines.md (not the Shorts rules).
-6. Slots: 10:00 story → film, 16:00 comfort (≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 19:00 PKT from the Badr
+6. Slots: BOTH 10:00 and 16:00 = comfort / unseen / dua Shorts (user approved 10 Dec, from 14 Dec: plain story Shorts fell to 7–300 views since 2 Dec vs 690–1,020 for comfort/unseen in either slot); story Shorts only as tests, told through a feeling/dua; (older: 10:00 story → film, 16:00 comfort ≈4 comfort : 3 dua-with-answer); films Sat EN / Sun UR 19:00 PKT (user, 10 Dec: Urdu long-form first for watch hours, but ONE English film every Saturday continues for the UK audience, the English twin of the Urdu film with the same pictures; STOPPED (user, 16 Dec: "Yes, stop English films after Uhud"; data: 6 EN films since Sulaiman = 264 views / ~4 h vs Urdu ~40 h, no UK views seen, Musa EN views 98 % India): English Uhud 19 Dec is the LAST English film; from then the Saturday slot goes to Urdu films/compilations, decided at the post-Uhud review; revisit English only if EN Uhud beats 100 views in week 1) from the Badr
    film (12–13 Dec) on (user, 30 Nov: worldwide English audience: South Asia prime time, UK afternoon, US morning). No Hindustani twins.
 7. Every change: commit and push to the branch AND main; log it in scripts/handoff.md.
 8. Never publish or swap a video into Metricool without the user's approval of the finished video.
@@ -48,7 +50,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    (d) tests: one-word centre captions, longer story descriptions with search keywords + 10–15 hashtags, a long video at 20:00 PKT.
    Never: invented 'true' modern stories, fake news-style titles, unsourced details.
 22. VOICES (user, 30 Nov): FILMS and short movies are narrated by ADAM DARK ("Adam - American, Dark and Tough",
-   IRHApOXLvnW57QJPQH2P, eleven_multilingual_v2, stability 0.45, style 0.35); SHORTS stay CALLUM. Chosen after a head-to-head
+   IRHApOXLvnW57QJPQH2P, eleven_multilingual_v2, stability 0.45, style 0.35). SHORTS: ADAM DARK for every NEW Short (user, 4 Dec: "Adam Dark for new Shorts, leave scheduled ones"; test: Adam Shorts 1,035 views/7 subs and 684 vs Callum 848/3); the Shorts already scheduled to 13 Dec keep Callum. Chosen after a head-to-head
    with @miracleofislamm's narrator. Second voices must contrast with Adam (e.g. Bill for older men).
    TEST (user, 30 Nov): 2 Shorts THIS week in Adam Dark, both evening slots: Tue 1 Dec 16:00 (2:186, 50-near-comfort) and
    Wed 2 Dec 16:00 (93:3, 53-not-left); all others Callum. Compare stayed-to-watch / avg % viewed at the Friday review.
@@ -60,6 +62,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    "Hazrat X AS Ka Waqia Full Movie: <hook>", 45–60 chars, first description line = the search sentence. Every new film and
    Short goes into its playlist after it goes live (scripts/playlists.json; tools/yt_studio.py, owner sign-in via google.com/device,
    writes via youtube.googleapis.com). Edit published videos only for changes the user approved or asked for.
+   URDU WORDING (user, 7 Dec): never 'Maseeh'/'Masih' in Urdu titles or text for Hazrat Isa AS (reads as the Christian usage); use 'Hazrat Isa AS'. English 'Messiah' is fine.
    Shorts published up to 1 Dec keep their titles (user, 1 Dec: "Don't retitle"), but KEEP RECOMMENDING improvements
    as the owner (user: "I didn't ask to stop recommending").
 26. THE USER DOES (user, 1 Dec): Related video on Shorts, pinning the first comment, film end screens and 2-step verification
@@ -78,7 +81,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    Apply to new videos as the data supports (8–13 Dec Shorts are already approved). Atlas balance: tell the user when under $5.
 28. DATA-LED, NOT FIXED PLANS (user, 1 Dec: "don't plan; we will plan as per analyses through the API and change as and when
    required… keep monitoring and recommend"): no long fixed plans. tools/channel_watch.py runs daily (scheduled task
-   "Daily channel watch", 13:23 PKT; snapshots in data/stats/); message the user ONLY when something is actionable (numbers →
+   "Daily channel watch", 13:23 PKT; snapshots in data/stats/); WATCH HOURS (user, 10 Dec: 'most watch hours came from Qasas ul Anbiya; watch YouTube analytics'): every daily watch/Friday review also reports long-form watch minutes per video (yt_analytics.py, estimatedMinutesWatched) — YPP needs 4,000 long-form hours, Shorts don't count; message the user ONLY when something is actionable (numbers →
    recommendation → what needs his OK), plus a short Friday summary. Rules and formats change whenever the data says so.
 29. SHORT OPENINGS (Studio data, 1 Dec, data/studio/2026-12-01-stayed-7d.md: stayed-to-watch 30 % and falling; best 36–40 %
    = fire / jinn-mystery openings with strong stakes and a striking first picture). The on-screen hooks were already sentences,
@@ -102,6 +105,9 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    voice reaches them (never the whole hook readable in one second).
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
+
+## Side task: the user's gold trading (not channel work)
+The user trades XAUUSD for a Funded Trader Markets 1-Step $5,000 challenge (17 Dec). Every chart they send: read `trading/xauusd-baseline.md` first, use it as the baseline (user, 17 Dec: "keep it as baseline… use this background to pass my funded challenge"), add a line to its Update log, push.
 
 ## Read first, every session
 1. `scripts/handoff.md`: where things stand, open items, schedule, decisions.
@@ -132,7 +138,7 @@ Skills that have nothing to do with videos (keyboard shortcuts, config, code rev
 - Shorts 30–45 s, no fixed target inside (rule 3; never over 45 s; user 25 Nov, FORMAT v2 in shorts-plan.md). Hook in 5 s, a question held open, suspense, the core message (dua / mercy / gratitude), a real closing lesson,
   and the ending "Watch the full movie(s) of <named film(s)>, link(s) below" (story Shorts) or "Send this to someone who needs it" (comfort Shorts, film link in description/Related video).
 - House style = shorts/24-cave (20 Nov; see shorts-plan.md). Gemini scenes for every Short and film; captions in the top band. No instrumental music (voice-only humming is fine).
-- Arabic phrases in Arabic script in the TTS text, checked with speech-to-text. Callum narrates Shorts and Urdu films; Adam Dark narrates English films (rule 22; Urdu test 30 Nov: Callum 9.5 vs Adam 4–6).
+- Arabic phrases in Arabic script in the TTS text, checked with speech-to-text. Adam Dark narrates new Shorts (4 Dec) and English films; Callum narrates Urdu films (rule 22; Urdu test 30 Nov: Callum 9.5 vs Adam 4–6).
 - After render: `tools/mix.py`. AI-content box ticked. Shorts 10:00 / 16:00, films 19:00 PKT (rule 6).
 - **Every Short and film is scored before it reaches the user (user's rule, 23 Nov 2026; details in checklist.md):**
   Short scorecard /100 (Hook 40 · Payoff/lesson 25 · Retention/pacing 20 · Packaging 5 · Accuracy 10), with the hook rule:

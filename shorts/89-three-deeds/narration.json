@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "All deeds stop at death, except three.",
+  "Your prayers, your fasts, your charity. The moment you die, the book is closed.",
+  "The Prophet, peace be upon him, said: When a person dies, his deeds come to an end, except three.",
+  "Charity that keeps flowing.",
+  "Knowledge that people keep benefiting from.",
+  "And a righteous child who prays for him.",
+  "Start one of the three today. Send this to someone who needs it."
+ ]
+}

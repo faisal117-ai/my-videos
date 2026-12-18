@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Seventy thousand skip the reckoning. Why?",
+  "The nations were shown to the Prophet, peace be upon him. One prophet came with no one.",
+  "Then he saw a multitude filling the horizon. It was said: This is your nation.",
+  "Seventy thousand of them will enter Paradise without reckoning.",
+  "Who are they? He said: They do not ask for ruqyah, they do not believe in bad omens, and they do not get themselves branded.",
+  "But upon their Lord they rely.",
+  "Trust Him fully, even in small things. Send this to someone who needs it."
+ ]
+}

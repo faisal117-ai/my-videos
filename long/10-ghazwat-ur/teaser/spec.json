@@ -1,0 +1,42 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "lang": "ur",
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [],
+   "photos": [
+    "assets/gen/badr-a13.jpg",
+    "assets/gen/badr-d3.jpg",
+    "assets/gen/badr-h1.jpg",
+    "assets/gen/uhud-b1.jpg",
+    "assets/gen/uhud-d2.jpg",
+    "assets/gen/uhud-f3.jpg",
+    "assets/gen/uhud-i0.jpg",
+    "assets/gen/uhud-a14.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -16,
+   "prompt": "distant battle din far away across a plain, wind and dust, no music",
+   "until_end": true
+  }
+ ]
+}

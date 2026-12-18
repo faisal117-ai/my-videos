@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "A bridge over Hell. We must cross it.",
+  "The Companions asked: O Messenger of Allah, what is the bridge?",
+  "He said: It is slippery, with hooks and thorns along it.",
+  "Some cross in the blink of an eye. Some like lightning, some like the wind.",
+  "Some are scratched and saved. Some fall. The last is dragged across.",
+  "That day, even the messengers will only say:",
+  "اللَّهُمَّ سَلِّمْ سَلِّمْ",
+  "O Allah, grant safety. Your crossing is built today. Send this to someone who needs it."
+ ]
+}
