@@ -146,3 +146,8 @@ Skills that have nothing to do with videos (keyboard shortcuts, config, code rev
   Always compare the rule-following version with the best version and say which one I'd choose as the channel owner, and why.
   Speak up whenever a rule doesn't fit a particular Short or film.
 - Never publish without the user's approval of the finished video.
+
+## Gold trading (separate project, /home/user/gold-research, pushed to its main)
+Before reading any short-timeframe gold screenshot (1m–1H), read `/home/user/gold-research/journal/htf/HTF_CONTEXT.md`
+and its latest 1W/1D/4H/1H charts, and fit the short chart into that picture (user, 18 Dec 2026). Full trading rules:
+`/home/user/gold-research/CLAUDE.md`.
