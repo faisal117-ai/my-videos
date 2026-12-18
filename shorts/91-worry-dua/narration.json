@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Worry and grief? One dua covers both.",
+  "Anas, may Allah be pleased with him, often heard the Prophet, peace be upon him, say:",
+  "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ",
+  "O Allah, I seek refuge in You from worry and grief.",
+  "Scholars explain: worry looks ahead, grief looks back.",
+  "He asked protection from both.",
+  "Say it tonight. Send this to someone who needs it."
+ ]
+}

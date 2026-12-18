@@ -1,0 +1,88 @@
+{
+ "id": "91-worry-dua",
+ "v2": true,
+ "lines": [
+  "Worry and grief? One dua covers both.",
+  "Anas, may Allah be pleased with him, often heard the Prophet, peace be upon him, say:",
+  "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ",
+  "O Allah, I seek refuge in You from worry and grief.",
+  "Scholars explain: worry looks ahead, grief looks back.",
+  "He asked protection from both.",
+  "Say it tonight. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Worry AND grief. ONE dua for both.",
+   "ur": "فکر بھی، غم بھی، دونوں کی ایک دعا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“I often heard him say…”",
+   "ur": "میں اکثر آپ ﷺ کو یہ کہتے سنتا",
+   "ref": "Sahih al-Bukhari 6369"
+  },
+  {
+   "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ",
+   "translation": "O Allah, I seek refuge in You from worry and grief",
+   "ref": "Sahih al-Bukhari 6369"
+  },
+  {
+   "text": "Refuge from worry. Refuge from grief.",
+   "ur": "فکر سے پناہ، غم سے پناہ"
+  },
+  {
+   "text": "Worry looks ahead. Grief looks back.",
+   "ur": "فکر آگے دیکھتی ہے، غم پیچھے",
+   "size": 92
+  },
+  {
+   "text": "He ﷺ sought refuge from both.",
+   "ur": "آپ ﷺ نے دونوں سے پناہ مانگی",
+   "size": 92
+  },
+  {
+   "text": "Say it tonight.",
+   "ur": "آج رات یہ دعا پڑھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary modern young man sitting on the edge of his bed at night, worried tired eyes, the blue light of a phone on his face, emotional.",
+   "s2": "A bedside table at 3 a.m.: a phone glowing, an untouched glass of water, crumpled bills, a dim lamp, nobody there.",
+   "s3": "An ancient mud-brick courtyard in Madinah at dawn, a clay water jug beside a wooden doorway, nobody there.",
+   "s4": "An empty prayer mat beside a window at night, soft lamp light, prayer beads resting on it, nobody there.",
+   "s5": "Heavy storm clouds over a city at night breaking apart, moonlight pouring through the gap.",
+   "s6": "A road disappearing into thick morning fog ahead, old footprints in the sand behind, nobody there.",
+   "s7": "A calm lake at sunrise, still water reflecting a golden sky, mist rising, peaceful, nobody there.",
+   "s8": "A modern bedroom window at dawn, curtains glowing with first light, an empty prayer mat below it, calm, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.2,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "6": 0.3
+ },
+ "turn": 2,
+ "hum": 2
+}

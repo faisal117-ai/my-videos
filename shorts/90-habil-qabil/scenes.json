@@ -1,0 +1,16 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A large black crow on cracked dry earth, digging the soil with its beak and claws, dust flying, dramatic dusk sky, low angle, close.",
+  "s2": "Two small offerings on two simple stone altars side by side on a bare hilltop in the ancient world, golden morning light, nobody there.",
+  "s3": "A sharp jagged rock lying on bare ground under a dark stormy sky, ominous, nobody there.",
+  "s4": "A wooden shepherd's staff lying on green grass beside a quiet stream, soft morning light, peaceful, nobody there.",
+  "s5": "A glossy jet-black common crow (corvid, black beak, black feathers, NOT a hawk or eagle) flying low over an empty barren valley at dusk, wings spread wide.",
+  "s6": "A lone black crow on a dead tree branch against a dark stormy sky over a barren plain.",
+  "s7": "A small fresh mound of earth on a barren plain at dusk, a single black feather lying on it, nobody there.",
+  "s8": "Long shadows across an empty desert at sunset, wind blowing dust, a lonely feeling, nobody there."
+ },
+ "aspect": "9:16"
+}

@@ -1,0 +1,19 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of an ordinary modern young man sitting on the edge of his bed at night, worried tired eyes, the blue light of a phone on his face, emotional.",
+  "s2": "A bedside table at 3 a.m.: a phone glowing, an untouched glass of water, crumpled bills, a dim lamp, nobody there.",
+  "s3": "An ancient mud-brick courtyard in Madinah at dawn, a clay water jug beside a wooden doorway, nobody there.",
+  "s4": "An empty prayer mat beside a window at night, soft lamp light, prayer beads resting on it, nobody there.",
+  "s5": "Heavy storm clouds over a city at night breaking apart, moonlight pouring through the gap.",
+  "s6": "A road disappearing into thick morning fog ahead, old footprints in the sand behind, nobody there.",
+  "s7": "A calm lake at sunrise, still water reflecting a golden sky, mist rising, peaceful, nobody there.",
+  "s8": "A modern bedroom window at dawn, curtains glowing with first light, an empty prayer mat below it, calm, nobody there."
+ },
+ "aspect": "9:16"
+}

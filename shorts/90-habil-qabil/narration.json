@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "The first killer on earth was taught by a bird.",
+  "Two sons of Adam, peace be upon him. One said to the other: I will kill you.",
+  "He answered: I will not raise my hand against you. I fear Allah.",
+  "He killed him. Then Allah sent a crow.",
+  "يَا وَيْلَتَىٰ أَعَجَزْتُ أَنْ أَكُونَ مِثْلَ هَٰذَا الْغُرَابِ",
+  "Woe to me! Have I failed to be like this crow?",
+  "Regret came too late. Watch the full movie, link below."
+ ]
+}
