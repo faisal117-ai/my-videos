@@ -106,3 +106,4 @@ My rules for the user:
 - 2026-12-20 Saved 'Willy Range Alerts (paper) v1' to TradingView (range 02-09 PKT, stop entries, SL 1%, exit 22:00 PKT); verified on Fri 18 Dec (SELL 3676.46, SL 3713.22). User adds one 'Any alert() function call' alert on the 15m chart. Paper only.
 - 2026-12-20 Willy Alerts v2.0: SL on chart labels/lines/panel, TP none (close 22:00 PKT) stated.
 - 2026-12-20 Willy + 2R TP test: PASS (A +0.140R, B +0.031R, DD $597) but same as no-TP (diff +0.002R, CI spans 0); TP reached in 3% of trades. Alerts stay no-TP per pre-registered rule.
+- 20 Dec 2026: TV mass screen of 133 public gold strategies (89 backtested). 3 passed the screen. On HistData 2019-26: #54 Asia Range BO FAIL, #15 MACD Volume not validatable (needs volume), #56 Aurum Meridian PASS only through its Williams daily-range engine (same idea as Willy). No new strategy for the demo; Willy paper alerts continue. gold-research/research/2026-12-20-tv-mass-screen/RESULT.md
