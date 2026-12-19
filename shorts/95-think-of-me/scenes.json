@@ -1,0 +1,18 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of an ordinary modern young woman in a dark hijab, eyes closed in quiet dua, a single tear on her cheek, soft lamp light at night, emotional.",
+  "s2": "A desk at night with a phone face down, a calendar with many days crossed out, a cold cup of tea, dim lamp, nobody there.",
+  "s3": "An empty mosque interior at dawn, soft light streaming through high windows onto the carpet, peaceful, nobody there.",
+  "s4": "A vast starry night sky over a calm sea, the Milky Way bright, peaceful.",
+  "s5": "A sunlit forest path opening toward bright golden light at its end, nobody there.",
+  "s6": "Footprints in wet sand that change from walking steps into long running strides toward a bright sunrise over the sea, nobody there.",
+  "s7": "An open Quran on a wooden stand by a window at sunrise, a cup of tea beside it, warm light, nobody there."
+ },
+ "aspect": "9:16"
+}

@@ -1,0 +1,98 @@
+{
+ "id": "94-talut-river",
+ "v2": true,
+ "lines": [
+  "Most of an army failed a test of just water.",
+  "Talut led his army out and said: Allah will test you with a river.",
+  "Whoever drinks from it is not with me, except a single handful.",
+  "They drank, except a few. And those sure of meeting Allah said:",
+  "كَم مِّن فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ",
+  "How many a small company has overcome a large company, by permission of Allah.",
+  "The real test was the river. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "Most of an army FAILED a test of just water.",
+   "ur": "ایک لشکر کی اکثریت صرف پانی کی آزمائش میں ناکام ہو گئی",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“Allah will test you with a river.”",
+   "ur": "اللہ ایک دریا سے تمہاری آزمائش کرے گا",
+   "ref": "Al-Baqarah 2:249",
+   "size": 96
+  },
+  {
+   "text": "Drink, and you are not with me.",
+   "ur": "جس نے پیا، وہ میرا ساتھی نہیں",
+   "ref": "Al-Baqarah 2:249"
+  },
+  {
+   "text": "They drank. Except a few.",
+   "ur": "سب نے پیا، سوائے چند کے",
+   "ref": "Al-Baqarah 2:249",
+   "size": 104
+  },
+  {
+   "q": "2:249",
+   "ar_words": [
+    49,
+    57
+   ],
+   "en": "How many a small company has overcome a large company by permission of Allah",
+   "ref": "Al-Baqarah 2:249",
+   "ur_a": [
+    "بارہا",
+    "غالب آگیا ہے"
+   ]
+  },
+  {
+   "text": "The few crossed. The few won.",
+   "ur": "تھوڑے پار گئے، تھوڑے جیت گئے",
+   "ref": "Al-Baqarah 2:249-251"
+  },
+  {
+   "text": "The real test was the river.",
+   "ur": "اصل آزمائش دریا تھا",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Any soldiers are ONLY tiny distant figures in a long row, no single figure standing out, no faces, nobody close to the camera.",
+  "scenes": {
+   "s1": "A wide sparkling river in a dry valley under hot sun, along its far bank a long row of tiny distant soldiers with banners bending to drink, no single figure standing out.",
+   "s2": "A desert plain at sunrise crossed by thousands of fresh footprints and hoof tracks all heading toward the horizon, a dropped banner on a spear lying in the sand, dust hanging in the air. ABSOLUTELY NO PEOPLE, nobody there.",
+   "s3": "Close-up of clear cool river water rushing over smooth stones in bright sunlight, very inviting. Nobody there.",
+   "s4": "Extreme wide view of a river at dawn: on the far bank a large crowd of tiny specks resting, and in the middle of the river a thin line of tiny specks crossing, all very far away; no figure larger than a speck.",
+   "s5": "Dramatic sunrise light breaking through dark clouds over an empty plain, rays of light on the ground. Nobody there.",
+   "s6": "A huge enemy army on a distant plain, thousands of tiny soldiers with banners under a dusty sky, facing a small row of tiny soldiers in the foreground, wide shot.",
+   "s7": "A calm river at sunset reflecting a golden sky, reeds on the bank. Nobody there."
+  }
+ },
+ "clips": {
+  "s1": "The river water flows and glitters in the sun; slow push-in; the distant figures stay tiny and still; no one comes close."
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.2,
+  "3": 0.3,
+  "4": 0.3,
+  "6": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}
