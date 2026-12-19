@@ -1,0 +1,81 @@
+{
+ "id": "97-intended-good",
+ "v2": true,
+ "lines": [
+  "Allah rewards good deeds you never even did.",
+  "You meant to give charity. You meant to pray at night. Then life got in the way.",
+  "The Prophet, peace be upon him, said:",
+  "Whoever intends a good deed and does not do it, Allah writes it for him as a complete good deed.",
+  "And if he does it: ten, up to seven hundred times, or more.",
+  "So intend good tonight. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Allah rewards a good deed you NEVER did.",
+   "ur": "اللہ اس نیکی کا اجر بھی دیتا ہے جو آپ نے کی ہی نہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "You meant to… then life got in the way.",
+   "ur": "ارادہ تھا… پھر زندگی آڑے آ گئی"
+  },
+  {
+   "text": "The Prophet ﷺ said:",
+   "ur": "نبی کریم ﷺ نے فرمایا",
+   "ref": "Sahih al-Bukhari 6491",
+   "size": 104
+  },
+  {
+   "arabic": "فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ لَهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
+   "translation": "Whoever intends a good deed and does not do it, Allah writes it with Him as a complete good deed",
+   "ref": "Sahih al-Bukhari 6491"
+  },
+  {
+   "text": "Do it: 10 to 700 times, or more.",
+   "ur": "کر لیں تو دس سے سات سو گنا، بلکہ اس سے بھی زیادہ",
+   "ref": "Sahih al-Bukhari 6491",
+   "size": 96
+  },
+  {
+   "text": "Intend good tonight.",
+   "ur": "آج رات نیکی کا ارادہ کریں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary modern middle-aged man looking down, thoughtful and regretful, soft evening light on his face, emotional.",
+   "s2": "A wooden table with a wallet, some coins and a small charity box beside an alarm clock showing 3 o'clock, dim lamp, nobody there.",
+   "s3": "An empty prayer mat in a dark room at night, an alarm clock beside it, moonlight through the window, nobody there.",
+   "s4": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+   "s5": "Hundreds of glowing lanterns rising into a deep blue night sky over a calm lake, more and more of them, magical.",
+   "s6": "A window at dawn with first light pouring into a quiet room, a cup of tea on the sill, calm, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

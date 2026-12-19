@@ -1,0 +1,17 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "face_keys": [
+  "s1"
+ ],
+ "scenes": {
+  "s1": "Close-up of an ordinary modern middle-aged man looking down, thoughtful and regretful, soft evening light on his face, emotional.",
+  "s2": "A wooden table with a wallet, some coins and a small charity box beside an alarm clock showing 3 o'clock, dim lamp, nobody there.",
+  "s3": "An empty prayer mat in a dark room at night, an alarm clock beside it, moonlight through the window, nobody there.",
+  "s4": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+  "s5": "Hundreds of glowing lanterns rising into a deep blue night sky over a calm lake, more and more of them, magical.",
+  "s6": "A window at dawn with first light pouring into a quiet room, a cup of tea on the sill, calm, nobody there."
+ },
+ "aspect": "9:16"
+}

@@ -1,0 +1,16 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A huge dark cloud rolling toward a dry desert valley, under it a great ancient city of tall carved stone pillars, golden light on the pillars, the cloud dark and towering. Nobody there.",
+  "s2": "A great ancient city of lofty carved stone pillars and towers in the desert under bright sun, mighty and proud. Nobody there.",
+  "s3": "Dry cracked fields and empty water channels in a desert valley, a big dark cloud approaching on the horizon. Nobody there.",
+  "s4": "A violent roaring sandstorm tearing through palm trees and stone pillars, sand flying sideways, dark orange sky. Nobody there.",
+  "s5": "A desert storm at night, sand whirling under a black sky, the moon hidden, fallen palm trunks on the ground. Nobody there.",
+  "s6": "Ancient stone ruins half buried in sand dunes under a grey sky. Nobody there.",
+  "s7": "The broken tops of a few carved stone pillars sticking out of endless sand dunes, calm empty sky. Nobody there.",
+  "s8": "Sunset over silent sand dunes, long shadows, wind lifting a thin veil of sand. Nobody there."
+ },
+ "aspect": "9:16"
+}
