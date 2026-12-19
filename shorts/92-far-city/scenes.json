@@ -1,0 +1,16 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A dusty dirt road leading out from the far edge of an ancient walled city, fresh footprints of someone running, dust still hanging in the air, golden late afternoon light, nobody there.",
+  "s2": "An ancient walled town of mud-brick and stone with its heavy wooden gates shut, dark clouds gathering above, dusk.",
+  "s3": "A narrow ancient stone street with dust swirling as if someone just ran past, a dropped cloth on the ground, warm light, nobody there.",
+  "s4": "An empty ancient town square at sunset with a stone well in the middle, long shadows, nobody there.",
+  "s5": "A great garden gate of light opening onto green gardens and flowing rivers, radiant golden light pouring out, nobody there.",
+  "s6": "Lush green gardens of Paradise at dawn, clear rivers, fruit trees, soft mist, nobody there.",
+  "s7": "An ancient town at night seen from a distant hill, small lamps glowing in the windows, a quiet starry sky.",
+  "s8": "Sunrise over an ancient town and its fields, warm light spreading over the rooftops, nobody there."
+ },
+ "aspect": "9:16"
+}

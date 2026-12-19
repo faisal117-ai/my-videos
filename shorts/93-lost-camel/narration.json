@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Allah is more glad at your return than you can imagine.",
+  "A man in the desert loses his camel, with all his food and water.",
+  "He gives up, and lies down in the shade of a tree to die.",
+  "He wakes, and the camel is standing beside him.",
+  "The Prophet, peace be upon him, said: Allah is more glad at His servant's repentance than this man.",
+  "Come back to Him tonight. Send this to someone who needs it."
+ ]
+}

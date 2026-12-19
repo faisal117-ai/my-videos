@@ -1,0 +1,108 @@
+{
+ "id": "92-far-city",
+ "v2": true,
+ "lines": [
+  "His first words in Jannah were about the people who rejected him.",
+  "A town rejected Allah's messengers.",
+  "Then a man came running from the far end of the city: O my people, follow the messengers!",
+  "I have believed in your Lord, so listen to me.",
+  "It was said: Enter Paradise.",
+  "يَا لَيْتَ قَوْمِي يَعْلَمُونَ",
+  "I wish my people could know how my Lord has forgiven me.",
+  "Even in Paradise, he wished them guided. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "His first words in Jannah were for those who REJECTED him.",
+   "ur": "جنت میں اس کے پہلے الفاظ ان کے لیے تھے جنہوں نے اسے ٹھکرایا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "A town rejected the messengers.",
+   "ur": "ایک بستی نے رسولوں کو جھٹلا دیا",
+   "ref": "Ya-Sin 36:13-19"
+  },
+  {
+   "text": "A man came running from the far end of the city.",
+   "ur": "شہر کے پرلے سرے سے ایک آدمی دوڑتا آیا",
+   "ref": "Ya-Sin 36:20",
+   "size": 92
+  },
+  {
+   "text": "“I have believed in your Lord.”",
+   "ur": "میں تمہارے رب پر ایمان لے آیا",
+   "ref": "Ya-Sin 36:25"
+  },
+  {
+   "text": "“Enter Paradise.”",
+   "ur": "داخل ہو جا جنت میں",
+   "ref": "Ya-Sin 36:26",
+   "size": 110
+  },
+  {
+   "q": "36:26",
+   "ar_words": [
+    5,
+    7
+   ],
+   "en": "I wish my people could know",
+   "ref": "Ya-Sin 36:26",
+   "ur_a": [
+    "کاش",
+    "معلوم ہوتا"
+   ]
+  },
+  {
+   "text": "“…how my Lord has forgiven me.”",
+   "ur": "میرے رب نے میری مغفرت فرما دی",
+   "ref": "Ya-Sin 36:27",
+   "size": 96
+  },
+  {
+   "text": "Even in Paradise, he wished them guided.",
+   "ur": "جنت میں بھی، وہ ان کی ہدایت چاہتا رہا",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A dusty dirt road leading out from the far edge of an ancient walled city, fresh footprints of someone running, dust still hanging in the air, golden late afternoon light, nobody there.",
+   "s2": "An ancient walled town of mud-brick and stone with its heavy wooden gates shut, dark clouds gathering above, dusk.",
+   "s3": "A narrow ancient stone street with dust swirling as if someone just ran past, a dropped cloth on the ground, warm light, nobody there.",
+   "s4": "An empty ancient town square at sunset with a stone well in the middle, long shadows, nobody there.",
+   "s5": "A great garden gate of light opening onto green gardens and flowing rivers, radiant golden light pouring out, nobody there.",
+   "s6": "Lush green gardens of Paradise at dawn, clear rivers, fruit trees, soft mist, nobody there.",
+   "s7": "An ancient town at night seen from a distant hill, small lamps glowing in the windows, a quiet starry sky.",
+   "s8": "Sunrise over an ancient town and its fields, warm light spreading over the rooftops, nobody there."
+  }
+ },
+ "clips": {
+  "s1": "Dust drifts slowly along the empty road toward the city; slow push-in; no people appear."
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.4,
+  "5": 0.3,
+  "7": 0.3
+ },
+ "turn": 5,
+ "hum": 5
+}

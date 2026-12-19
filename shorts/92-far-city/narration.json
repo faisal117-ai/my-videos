@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "His first words in Jannah were about the people who rejected him.",
+  "A town rejected Allah's messengers.",
+  "Then a man came running from the far end of the city: O my people, follow the messengers!",
+  "I have believed in your Lord, so listen to me.",
+  "It was said: Enter Paradise.",
+  "يَا لَيْتَ قَوْمِي يَعْلَمُونَ",
+  "I wish my people could know how my Lord has forgiven me.",
+  "Even in Paradise, he wished them guided. Full movie, link below."
+ ]
+}

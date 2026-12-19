@@ -1,0 +1,81 @@
+{
+ "id": "93-lost-camel",
+ "v2": true,
+ "lines": [
+  "Allah is more glad at your return than you can imagine.",
+  "A man in the desert loses his camel, with all his food and water.",
+  "He gives up, and lies down in the shade of a tree to die.",
+  "He wakes, and the camel is standing beside him.",
+  "The Prophet, peace be upon him, said: Allah is more glad at His servant's repentance than this man.",
+  "Come back to Him tonight. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Allah is MORE glad at your return than you think.",
+   "ur": "آپ کے لوٹنے پر اللہ آپ کی سوچ سے زیادہ خوش ہوتا ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Lost camel. No food. No water.",
+   "ur": "اونٹ گم، نہ کھانا نہ پانی",
+   "ref": "Sahih Muslim 2747"
+  },
+  {
+   "text": "He lay down to die.",
+   "ur": "وہ مرنے کے لیے لیٹ گیا",
+   "ref": "Sahih Muslim 2747",
+   "size": 100
+  },
+  {
+   "text": "The camel was standing beside him.",
+   "ur": "اونٹ اس کے پاس کھڑا تھا",
+   "ref": "Sahih Muslim 2747"
+  },
+  {
+   "arabic": "لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ",
+   "translation": "Allah is more delighted with the repentance of His servant",
+   "ref": "Sahih Muslim 2747"
+  },
+  {
+   "text": "Come back to Him tonight.",
+   "ur": "آج رات اس کی طرف لوٹ آئیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary modern young man with tears in his eyes looking up in hope, soft warm light on his face at night, emotional.",
+   "s2": "A camel carrying water skins and food bags running away across vast empty desert dunes under a harsh midday sun, nobody there.",
+   "s3": "A lone acacia tree in an endless empty desert, its thin shade on the hot sand, heat haze, nobody there.",
+   "s4": "A camel standing calmly beside a lone acacia tree in the desert, its rein hanging down, food bags still on its back, golden light, nobody there.",
+   "s5": "A vast starry night sky over silent desert dunes, the Milky Way bright, calm.",
+   "s6": "An empty prayer mat by an open window at dawn, soft first light coming in, prayer beads on it, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.4,
+  "4": 0.4,
+  "5": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}
