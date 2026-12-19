@@ -105,3 +105,4 @@ My rules for the user:
 - 2026-12-20 Willy Gold BO 15M Python test (HistData 2019-Nov 2026, pre-registered): PASS but small. A +0.124R, B +0.033R, CI [+0.022,+0.087]; $3,507 at 0.01 lot, 62% of it in 2026; 2019 and 2023 flat or losing; max DD $625 per 0.01 lot (Nov 25-Jan 26), above FTM's $300 limit. Asian Range BO FAIL. Demo only, not for the challenge. gold-research research/2026-12-20-willy-bo/RESULT.md
 - 2026-12-20 Saved 'Willy Range Alerts (paper) v1' to TradingView (range 02-09 PKT, stop entries, SL 1%, exit 22:00 PKT); verified on Fri 18 Dec (SELL 3676.46, SL 3713.22). User adds one 'Any alert() function call' alert on the 15m chart. Paper only.
 - 2026-12-20 Willy Alerts v2.0: SL on chart labels/lines/panel, TP none (close 22:00 PKT) stated.
+- 2026-12-20 Willy + 2R TP test: PASS (A +0.140R, B +0.031R, DD $597) but same as no-TP (diff +0.002R, CI spans 0); TP reached in 3% of trades. Alerts stay no-TP per pre-registered rule.
