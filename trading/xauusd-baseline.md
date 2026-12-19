@@ -97,3 +97,4 @@ My rules for the user:
 - 2026-12-20 Bounce v16 TV test: 15m = 0 trades (script trades only on 5m, so the 15m alert never fires); 5m 26 Oct-18 Dec at 0.02: default -$72.9 PF 0.82, alert settings (all day) +$45.6 PF 1.08 DD $96.
 - 2026-12-20 Williams v1.1 1H 2y (OANDA, 0.01): NY 390 tr +$1,896 PF 1.34 DD $475 (> $300 FTM limit); 9am PKT 338 tr +$1,275 PF 1.34 DD $335.
 - 2026-12-20 Williams NY + $45 hard stop: 15m Jul-Dec +$841 PF 1.73 DD $169 (vs +$787/1.65/$220); 1H 2y +$1,561 PF 1.29 DD $498 (vs +$1,896/1.34/$475). Cap kills big single losses, not losing streaks. v1.2 file in gold-research pine/.
+- 2026-12-20 Williams 9am PKT + $45 hard stop: 15m Jul-Dec +$45 PF 1.05 DD $254 (vs +$33/1.03/$250); 1H 2y +$991 PF 1.26 DD $346 (vs +$1,275/1.34/$335). Cap = safety only; 9am mode still ~flat recently.
