@@ -101,3 +101,4 @@ My rules for the user:
 - 2026-12-20 Williams v1.2 updated: alerts show the capped SL ($45 hard stop); TV compile OK, results = cap test. File sent; user uploads/creates alerts.
 - 2026-12-20 Williams v1.1 alerts (NY 15m, 9am 15m) deleted (user); v1.2 alerts still to be made; 9 alerts left.
 - 2026-12-20 Williams v1.2 alerts verified (NY 15m + 9am PKT 15m, OANDA, hard stop 45). 11 alerts.
+- 2026-12-20 TV scalping screen (20 strategies, pre-registered): no scalping edge on gold, spread ($0.30/oz) beats every fast system. Only screen pass is Willy Gold BO 15M, a 00-07 GMT Asian-range breakout (+$1,024 after spread, PF 1.76, 6 mo, 1 oz); Asian Range Breakout is similar (PF 1.54). INFINITYTRADER rejected (repaint). Needs a HistData 2019-26 check before any use. gold-research research/2026-12-20-tv-scalp-screen/RESULT.md
