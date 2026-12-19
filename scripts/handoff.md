@@ -664,3 +664,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 19 Dec 16:10 check: 86 Archers yq7FNIx9fpY public → hsh; 87 Umm Salamah posted by Metricool 16:05 as 33mrEVUB0fw → csh; AI flag PUT true on 33mrEVUB0fw and kfm-pgqJgkQ. Note: GET videos?part=status never returns containsSyntheticMedia for our videos (even after PUT true), so it can't be audited by API.
 - 20 Dec 2026: gold side task: Williams breakout chart logged in trading/xauusd-baseline.md (research in gold-research).
 - 19 Dec 19:10 check: EN Uhud film published by Metricool 19:02 as T_nsiHeohh4; AI flag PUT true; thumbnail-en.jpg set via thumbnails.set. 20:47 follow-up does playlists (en+seerah), channel description, link in Short 86.
+- 20 Dec 2026: gold baseline: Plan 6 (Williams 9 am PKT) + 0.02 lot added.
