@@ -57,11 +57,11 @@ Close half at TP1 and move the SL to entry. One trade open at a time. Weekly/Dai
 (rejection wick, engulfing, or the Target Trend indicator flipping the same way).
 
 **Plan 6 – Williams 9 am PKT breakout (daily, any direction; tested 2025–26: 3.3 trades/week, +0.11R, win 52 %, max DD 10R).**
-Script: gold-research `pine/gold_williams_vb_v1.pine` v1.1, Mode = "9 am PKT", 15m chart, Risk per trade = $44.
+Script: gold-research `pine/gold_williams_vb_v1.pine` v1.1, Mode = "9 am PKT", 15m chart, Risk per trade = $20 (= 0.01 lot).
 1. 09:00 PKT: anchor = price then; range = yesterday's gold-day high − low (alert gives the numbers).
 2. Buy stop = anchor + ½ range; sell stop = anchor − ½ range; SL for both = the anchor; no TP. Expiry 01:00 PKT.
 3. First one filled is the day's only trade: delete the other order. Close at 01:00 PKT if still open.
-4. Lot (user's 0.02-lot cap, 20 Dec): SL distance ≤ $22 → 0.02; above $22 → 0.01 (keeps risk ≈ $20–44).
+4. Lot: always 0.01 on FTM (TradingView backtest 20 Dec: max DD $247 at 0.01 lot fits the $300 limit; 0.02 ≈ $495 does not).
 5. Counts toward the daily limit: no other trade after a −$90 day.
 
 **Lot size from 20 Dec (user): 0.02 lot (≈ $44 risk on a $22 stop); 0.01 when the stop is wider than $22.**
@@ -88,3 +88,4 @@ My rules for the user:
 - 20 Dec 2026: added Plan 6 (Williams 9 am PKT breakout) and the user's 0.02-lot size; FTM account FTM-374855 at +$154.60 after a 0.05-lot R1 sell (3,702.16 → 3,671.17, SL 3,724).
 - 20 Dec 2026 (TradingView backtest, Gold BO 4H v1 = 1H 8-candle breakout + 4H EMA200, 2 Jan 2025 – 19 Dec 2026, $5K, default settings): +$2,542.81, 379 trades (3.7/wk), win 48.6 %, PF 1.38, max DD $646.77 (9.2 %). Matches my Python test (1H8: 4.1/wk, win 50 %, PF 1.44) and stays positive through 14 Nov – 19 Dec, which my data did not cover. Lot size: the $20 risk rounds to 1 oz (0.01 lot) on nearly every trade. Note: $647 DD is bigger than FTM's $300 trailing limit at 0.01 lot, so this plan needs the lock at $5,000 (balance $5,300) or a smaller lot before it is safe on the challenge.
 - 20 Dec 2026 (TradingView backtest, Williams VB v1.1 New York mode, 2 Jan 2025 – 19 Dec 2026, $5K, default $20 risk ≈ 0.01 lot): +$2,262.64, 387 trades (3.8/wk), win 47.0 %, PF 1.43, max DD $404.16 (7.3 %). Matches my Python test (win 47 %, 3.8/wk). Better than Gold BO 4H (PF 1.38, DD $647), but its DD is still over FTM's $300 at 0.01 lot. Advice: on FTM, Plan 6 at 0.01 lot only (not 0.02) until the balance passes $5,300; the user should also backtest the 9 am PKT mode.
+- 20 Dec 2026 (TradingView backtest, Williams VB v1.1 9 am PKT mode, same period, 0.01 lot): +$1,417.95, 329 trades (3.2/wk), win 51.4 %, max DD $247.38 (4.2 %). Matches my test (3.3/wk, win 52 %). Only version whose DD fits FTM's $300 → Plan 6 lot changed to 0.01 always (≈ $14/week expected; slow but safe). 0.02 lot stays for the user's manual R1/S1 trades only.
