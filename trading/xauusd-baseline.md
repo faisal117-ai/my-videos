@@ -93,3 +93,4 @@ My rules for the user:
 - 2026-12-19/20 TradingView review via connector: Williams 9am PKT (Plan 6) 15m Jul-Dec 2026 = 77 trades +$32.7 PF 1.03 (nearly flat) vs NY mode +$787 PF 1.65; 8 of the user's strategies flagged for removal; ~80 dead alerts; Key Levels v1.1 validated. Details: gold-research journal/tv/2026-12-19-tv-review.md
 - 2026-12-20 TradingView: 87 alerts deleted with the user's OK (kept VSA, Body Band, SMC 4H, Gold BO, RSI35 5m); user to add strategy alerts RSI35 15m, Williams 15m, Bounce v16 5m, FTM v2.5 (the connector can't create strategy alerts).
 - 2026-12-20 TV alerts check: user's 4 replacements correct (RSI35 15m, Williams 9am 15m, Bounce 5m, FTM v2.5 1H); old 3 deleted; extra Bounce 15m + Williams NY 15m flagged. Log: SMC 4H SELLs 3674.76/3655.73 (risk $87-96 at 0.01), Body Band 11 fires in 3 days.
+- 2026-12-20 TV: BTC x2, NASDAQ x2, US500 alerts deleted (user); 11 gold alerts left.
