@@ -74,3 +74,4 @@ My rules for the user:
 - 17 Dec 2026: baseline set at ≈3,680 (charts IMG_4677–4680).
 - 17 Dec 2026: TradingView strategy of these rules: trading/haq-xauusd-ftm-strategy.pine (update its zone inputs when the baseline changes).
 - 18 Dec 2026 11:35 PKT (30m, IMG_4696): low 3,627.6 (dip under S1, $2.6 above S2, briefly under the 4H rising line), bounce to 3,660; price 3,656.6 at the 4H triangle apex (falling line ≈3,678, rising line ≈3,655). Middle of the range = no trade (scenario C). Levels/plans unchanged. Script panel (FTM plan v2.5, gold-research) shows 22 skipped signals: zone-edge stops too wide for $20 risk.
+- 20 Dec 2026 03:43 PKT (1H, IMG_4703, Williams Breakout v1 from gold-research): Fri 19 Dec gold day open 3,696.5, SELL STOP 3,663.16 triggered, low 3,627.6 (again $2.6 above S2), closed 17:00 NY ≈3,657 (≈ +$5.7/oz, +0.17R). Week closed 3,657.45 inside the Dec range 3,613–3,737; triangle unresolved. Levels/plans unchanged.
