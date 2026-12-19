@@ -95,3 +95,4 @@ My rules for the user:
 - 2026-12-20 TV alerts check: user's 4 replacements correct (RSI35 15m, Williams 9am 15m, Bounce 5m, FTM v2.5 1H); old 3 deleted; extra Bounce 15m + Williams NY 15m flagged. Log: SMC 4H SELLs 3674.76/3655.73 (risk $87-96 at 0.01), Body Band 11 fires in 3 days.
 - 2026-12-20 TV: BTC x2, NASDAQ x2, US500 alerts deleted (user); 11 gold alerts left.
 - 2026-12-20 Bounce v16 TV test: 15m = 0 trades (script trades only on 5m, so the 15m alert never fires); 5m 26 Oct-18 Dec at 0.02: default -$72.9 PF 0.82, alert settings (all day) +$45.6 PF 1.08 DD $96.
+- 2026-12-20 Williams v1.1 1H 2y (OANDA, 0.01): NY 390 tr +$1,896 PF 1.34 DD $475 (> $300 FTM limit); 9am PKT 338 tr +$1,275 PF 1.34 DD $335.
