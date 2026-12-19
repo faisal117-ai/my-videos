@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "They cheered when they saw the cloud. It wasn't rain.",
+  "The people of 'Ad said: Who is greater than us in strength?",
+  "Then a cloud came toward their valleys. They said: This cloud will bring us rain!",
+  "It was a wind, with a painful punishment inside it.",
+  "Seven nights and eight days, without a break.",
+  "فَهَلْ تَرَىٰ لَهُم مِّن بَاقِيَةٍ",
+  "Then do you see of them any remains?",
+  "Their strength didn't save them. Watch the full movie, link below."
+ ]
+}

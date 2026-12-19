@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Most of an army failed a test of just water.",
+  "Talut led his army out and said: Allah will test you with a river.",
+  "Whoever drinks from it is not with me, except a single handful.",
+  "They drank, except a few. And those sure of meeting Allah said:",
+  "كَم مِّن فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ",
+  "How many a small company has overcome a large company, by permission of Allah.",
+  "The real test was the river. Watch the full movie, link below."
+ ]
+}

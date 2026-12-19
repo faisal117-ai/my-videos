@@ -109,6 +109,9 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    (private + publishAt 05:00Z, AI flag via PUT, same title/description/tags) and its Metricool post set to draft; (b) a safety check ~10 min after
    every other post; on ERROR I publish the same approved file myself at once (public, AI flag, playlist), draft the Metricool post, then tell him
    the link + the first comment to pin (our token cannot post comments). Never leave a slot empty.
+   AUDIO LANGUAGE (found 19 Dec): Metricool-posted Shorts got defaultAudioLanguage hi/ur (Tahajjud ur 72 views, Animals hi 43, Umm Salamah hi 9,
+   EN Uhud film hi) while self-uploads are en (500–700) → YouTube offered English audio to Hindi/Urdu viewers. So from 20 Dec EVERY Short (10:00 AND 16:00)
+   is self-uploaded with tools/yt_studio.py (lang en; Urdu videos ur) and its Metricool post kept as a draft; check defaultAudioLanguage after every post.
 34. SHORTS' FILM LINK = URDU QASAS UL ANBIYA (user, 18 Dec: "Yes please do so"): description line 1 of every Short =
    "🎥 Watch the full movie (Urdu/Hindi): Qasas ul Anbiya, 5 Anbiya ke waqiat 👉 https://youtu.be/OhCW2RUwDHE" (Seerah Shorts → Ghazwa e Badr UR
    moDu9apbp_Y / Ghazwat), and Related video = the same film. The EN "Stories of the Prophets" link was replaced on all Shorts from 14 Dec.

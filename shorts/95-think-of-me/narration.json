@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "What you expect from Allah matters more than you think.",
+  "You pray, but deep down, you expect nothing to change.",
+  "The Prophet, peace be upon him, said: Allah says:",
+  "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي",
+  "I am as My servant thinks of Me.",
+  "If he comes to Me walking, I come to him running.",
+  "So expect good from Him tonight. Send this to someone who needs it."
+ ]
+}

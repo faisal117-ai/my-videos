@@ -1,0 +1,108 @@
+{
+ "id": "96-people-of-ad",
+ "v2": true,
+ "lines": [
+  "They cheered when they saw the cloud. It wasn't rain.",
+  "The people of 'Ad said: Who is greater than us in strength?",
+  "Then a cloud came toward their valleys. They said: This cloud will bring us rain!",
+  "It was a wind, with a painful punishment inside it.",
+  "Seven nights and eight days, without a break.",
+  "فَهَلْ تَرَىٰ لَهُم مِّن بَاقِيَةٍ",
+  "Then do you see of them any remains?",
+  "Their strength didn't save them. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "They CHEERED the cloud. It wasn't rain.",
+   "ur": "انہوں نے بادل دیکھ کر خوشی منائی، وہ بارش نہیں تھی",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“Who is greater than us in strength?”",
+   "ur": "ہم سے زیادہ طاقتور کون ہے؟",
+   "ref": "Fussilat 41:15",
+   "size": 96
+  },
+  {
+   "text": "“This cloud will bring us rain!”",
+   "ur": "یہ بادل ہم پر بارش برسائے گا",
+   "ref": "Al-Ahqaf 46:24",
+   "size": 96
+  },
+  {
+   "text": "A wind. A painful punishment inside.",
+   "ur": "ایک آندھی، اس میں دردناک عذاب",
+   "ref": "Al-Ahqaf 46:24"
+  },
+  {
+   "text": "7 nights. 8 days.",
+   "ur": "سات راتیں، آٹھ دن",
+   "ref": "Al-Haqqah 69:7",
+   "size": 110
+  },
+  {
+   "q": "69:8",
+   "ar_words": [
+    1,
+    5
+   ],
+   "en": "Then do you see of them any remains",
+   "ref": "Al-Haqqah 69:8",
+   "ur_a": [
+    "اب کیا",
+    "نظر آتا ہے؟"
+   ]
+  },
+  {
+   "text": "Nothing was left.",
+   "ur": "کچھ بھی باقی نہ رہا",
+   "size": 104
+  },
+  {
+   "text": "Their strength didn't save them.",
+   "ur": "ان کی طاقت انہیں نہ بچا سکی",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A huge dark cloud rolling toward a dry desert valley, under it a great ancient city of tall carved stone pillars, golden light on the pillars, the cloud dark and towering. Nobody there.",
+   "s2": "A great ancient city of lofty carved stone pillars and towers in the desert under bright sun, mighty and proud. Nobody there.",
+   "s3": "Dry cracked fields and empty water channels in a desert valley, a big dark cloud approaching on the horizon. Nobody there.",
+   "s4": "A violent roaring sandstorm tearing through palm trees and stone pillars, sand flying sideways, dark orange sky. Nobody there.",
+   "s5": "A desert storm at night, sand whirling under a black sky, the moon hidden, fallen palm trunks on the ground. Nobody there.",
+   "s6": "Ancient stone ruins half buried in sand dunes under a grey sky. Nobody there.",
+   "s7": "The broken tops of a few carved stone pillars sticking out of endless sand dunes, calm empty sky. Nobody there.",
+   "s8": "Sunset over silent sand dunes, long shadows, wind lifting a thin veil of sand. Nobody there."
+  }
+ },
+ "clips": {
+  "s1": "The dark cloud rolls slowly toward the city, dust starts to lift; slow push-in; no people appear."
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "7": 0.3
+ },
+ "turn": 5,
+ "hum": 5
+}

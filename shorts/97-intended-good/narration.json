@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Allah rewards good deeds you never even did.",
+  "You meant to give charity. You meant to pray at night. Then life got in the way.",
+  "The Prophet, peace be upon him, said:",
+  "Whoever intends a good deed and does not do it, Allah writes it for him as a complete good deed.",
+  "And if he does it: ten, up to seven hundred times, or more.",
+  "So intend good tonight. Send this to someone who needs it."
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "95-think-of-me",
+ "v2": true,
+ "lines": [
+  "What you expect from Allah matters more than you think.",
+  "You pray, but deep down, you expect nothing to change.",
+  "The Prophet, peace be upon him, said: Allah says:",
+  "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي",
+  "I am as My servant thinks of Me.",
+  "If he comes to Me walking, I come to him running.",
+  "So expect good from Him tonight. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "What you EXPECT from Allah matters more than you think.",
+   "ur": "اللہ سے آپ کیا امید رکھتے ہیں، یہ آپ کی سوچ سے زیادہ اہم ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "You pray… and expect nothing.",
+   "ur": "دعا کرتے ہیں… اور امید کچھ نہیں"
+  },
+  {
+   "text": "Allah says:",
+   "ur": "اللہ فرماتا ہے",
+   "ref": "Sahih al-Bukhari 7405",
+   "size": 110
+  },
+  {
+   "arabic": "أَنَا عِنْدَ ظَنِّ عَبْدِي بِي",
+   "translation": "I am as My servant thinks of Me",
+   "ref": "Sahih al-Bukhari 7405"
+  },
+  {
+   "text": "As you think of Him.",
+   "ur": "جیسا آپ اس سے گمان رکھیں",
+   "size": 104
+  },
+  {
+   "text": "“…I come to him running.”",
+   "ur": "میں اس کی طرف دوڑ کر آتا ہوں",
+   "ref": "Sahih al-Bukhari 7405",
+   "size": 100
+  },
+  {
+   "text": "Expect good from Him tonight.",
+   "ur": "آج رات اس سے اچھا گمان رکھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary modern young woman in a dark hijab, eyes closed in quiet dua, a single tear on her cheek, soft lamp light at night, emotional.",
+   "s2": "A desk at night with a phone face down, a calendar with many days crossed out, a cold cup of tea, dim lamp, nobody there.",
+   "s3": "An empty mosque interior at dawn, soft light streaming through high windows onto the carpet, peaceful, nobody there.",
+   "s4": "A vast starry night sky over a calm sea, the Milky Way bright, peaceful.",
+   "s5": "A sunlit forest path opening toward bright golden light at its end, nobody there.",
+   "s6": "Footprints in wet sand that change from walking steps into long running strides toward a bright sunrise over the sea, nobody there.",
+   "s7": "An open Quran on a wooden stand by a window at sunrise, a cup of tea beside it, warm light, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}
