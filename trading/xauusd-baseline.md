@@ -100,3 +100,4 @@ My rules for the user:
 - 2026-12-20 Williams 9am PKT + $45 hard stop: 15m Jul-Dec +$45 PF 1.05 DD $254 (vs +$33/1.03/$250); 1H 2y +$991 PF 1.26 DD $346 (vs +$1,275/1.34/$335). Cap = safety only; 9am mode still ~flat recently.
 - 2026-12-20 Williams v1.2 updated: alerts show the capped SL ($45 hard stop); TV compile OK, results = cap test. File sent; user uploads/creates alerts.
 - 2026-12-20 Williams v1.1 alerts (NY 15m, 9am 15m) deleted (user); v1.2 alerts still to be made; 9 alerts left.
+- 2026-12-20 Williams v1.2 alerts verified (NY 15m + 9am PKT 15m, OANDA, hard stop 45). 11 alerts.
