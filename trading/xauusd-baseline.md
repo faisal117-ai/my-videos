@@ -129,3 +129,4 @@ My rules for the user:
 - 21 Dec: Saved 'Willy Alerts Lite' on TradingView (same rules as Willy Range Alerts, no settings box) so the iPhone app may offer 'Any alert() function call'.
 - 21 Dec: Willy Lite alert verified working (Any alert() function call, 15m).
 - 20 Dec 23:25 PKT: crypto test retry: Dukascopy connection still fails (tunnel closed; earlier 429). Test not run. Fallback offered: TradingView daily BTC/ETH data for S2 (Donchian) and S4 (RSI2) only.
+- 20 Dec: CRYPTO test on TradingView daily BTC/ETH 2017–Nov 2026 (run once): S2 Donchian 20/10 trend PASS (180 trades, +1.08R, 8/10 years, 100th pct random) but profit comes from a few giant trends (2020), weak since 2025 (+0.10R), ~10% stop, ~24-day holds, swap costs not included. S4 RSI2 FAIL. S1/S3 untested (no hourly data). Not for FTM.
