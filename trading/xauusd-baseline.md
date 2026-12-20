@@ -111,3 +111,4 @@ My rules for the user:
 - 19 Dec: Blueprint v7 rebuilt from the author's description (user's screenshots), M5 2019–2026: 9,962 trades, −$0.30/oz per trade, lost every year (−3,258 oz); grade-A-only also loses. FAIL. Willy stays the only candidate (gold-research).
 - 20 Dec weekly read (connector data): red week C 3,657.9, daily lower highs 3,748→3,713, lows 3,613.6/3,627.8; triangle 3,613–3,713; bias down, sells at 3,700–3,720 favoured; break below 3,613 (4H close) → 3,571/3,540; daily close > 3,750 needed for bulls. Christmas week thin, 25 Dec closed.
 - 20 Dec: saved 'Gold Weekly Plan 21-25 Dec' indicator to TradingView (zones, triangle lines, panel); user adds it from My scripts.
+- 20 Dec: Weekly Plan indicator v2: trend lines thick + labelled; 4H uptrend from 3,426.8 added. Mon values: triangle top ~3,684, bottom ~3,647, uptrend ~3,654; apex ~Wed 23 Dec -> breakout due early in the week.
