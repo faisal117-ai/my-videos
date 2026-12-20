@@ -128,3 +128,4 @@ My rules for the user:
 - 21 Dec: Deleted 3 alerts (2 broken Willy Range Alerts, Bounce v16 15m). Kept RSI35 on Bybit. 16 left.
 - 21 Dec: Saved 'Willy Alerts Lite' on TradingView (same rules as Willy Range Alerts, no settings box) so the iPhone app may offer 'Any alert() function call'.
 - 21 Dec: Willy Lite alert verified working (Any alert() function call, 15m).
+- 20 Dec 23:25 PKT: crypto test retry: Dukascopy connection still fails (tunnel closed; earlier 429). Test not run. Fallback offered: TradingView daily BTC/ETH data for S2 (Donchian) and S4 (RSI2) only.
