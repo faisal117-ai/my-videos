@@ -112,3 +112,4 @@ My rules for the user:
 - 20 Dec weekly read (connector data): red week C 3,657.9, daily lower highs 3,748→3,713, lows 3,613.6/3,627.8; triangle 3,613–3,713; bias down, sells at 3,700–3,720 favoured; break below 3,613 (4H close) → 3,571/3,540; daily close > 3,750 needed for bulls. Christmas week thin, 25 Dec closed.
 - 20 Dec: saved 'Gold Weekly Plan 21-25 Dec' indicator to TradingView (zones, triangle lines, panel); user adds it from My scripts.
 - 20 Dec: Weekly Plan indicator v2: trend lines thick + labelled; 4H uptrend from 3,426.8 added. Mon values: triangle top ~3,684, bottom ~3,647, uptrend ~3,654; apex ~Wed 23 Dec -> breakout due early in the week.
+- 20 Dec: Willy + top-down SMC filter (prereg, 2019-26): PRIMARY (daily direction + skip breakouts into 4H S/D zones) FAIL, worse than random; zones hurt. Hint (info only): Daily+4H direction agree: +0.08R, DD $197/0.01 lot (random $307), 1.5 trades/wk; not above chance on profit -> track forward.
