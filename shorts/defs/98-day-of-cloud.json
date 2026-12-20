@@ -1,0 +1,99 @@
+{
+ "id": "98-day-of-cloud",
+ "v2": true,
+ "lines": [
+  "They cheated the scales. Then dared the sky to fall.",
+  "Shu'ayb, peace be upon him, told them: Give full measure.",
+  "Do not cheat people of their things.",
+  "They said: Make pieces of the sky fall on us, if you are truthful.",
+  "فَأَخَذَهُمْ عَذَابُ يَوْمِ الظُّلَّةِ",
+  "The punishment of the day of the black cloud seized them.",
+  "A few grams cost them everything. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "They CHEATED the scales. Then dared the sky to fall.",
+   "ur": "وہ ناپ تول میں کمی کرتے تھے، پھر آسمان گرانے کا چیلنج دیا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“Give full measure.”",
+   "ur": "ناپ پورا دو",
+   "ref": "Ash-Shu'ara 26:181",
+   "size": 104
+  },
+  {
+   "text": "Don't cheat people of their things.",
+   "ur": "لوگوں کو ان کی چیزیں کم نہ دو",
+   "ref": "Ash-Shu'ara 26:183"
+  },
+  {
+   "text": "“Make pieces of the sky fall on us!”",
+   "ur": "ہم پر آسمان کے ٹکڑے گرا دو",
+   "ref": "Ash-Shu'ara 26:187",
+   "size": 96
+  },
+  {
+   "q": "26:189",
+   "ar_words": [
+    2,
+    5
+   ],
+   "en": "the punishment of the day of the black cloud seized them",
+   "ref": "Ash-Shu'ara 26:189",
+   "ur_a": [
+    "چھتری",
+    "آ گیا"
+   ]
+  },
+  {
+   "text": "The day of the black cloud.",
+   "ur": "چھتری والے دن کا عذاب",
+   "size": 104
+  },
+  {
+   "text": "A few grams cost them everything.",
+   "ur": "چند گرام نے ان سے سب کچھ چھین لیا",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Close-up of an ancient brass balance scale on a market stall table, one pan tipped low with a small hidden stone weight under it, grain spilling, a huge dark cloud filling the sky behind. Nobody there.",
+   "s2": "An ancient desert market street with stalls of grain sacks, dates and cloth, brass scales on every stall, bright sun, a thick green wood of trees beyond the town. Nobody there.",
+   "s3": "Close-up of a wooden measuring bowl of wheat filled only half way, a sack of grain beside it, warm light. Nobody there.",
+   "s4": "A calm bright blue sky over an ancient town of mud brick houses and dense trees, one dark cloud far away. Nobody there.",
+   "s5": "A vast black cloud spreading low like a giant shade over an ancient desert town of mud brick houses and dense palm groves, eerie dark light underneath, heat haze, dry Arabian landscape. Nobody there.",
+   "s6": "Abandoned ancient market stalls under a dark sky, an overturned brass scale in the dust, scattered grain. Nobody there.",
+   "s7": "An ancient brass balance scale standing perfectly level on a stone table at sunset, warm golden light. Nobody there."
+  }
+ },
+ "clips": {
+  "s1": "The dark cloud slowly grows and moves in behind the scale, a few grains slide off the low pan; slow push-in; no people appear."
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.7,
+  "5": 0.6,
+  "6": 0.4
+ },
+ "turn": 4,
+ "hum": 4
+}

@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Close-up of an ancient brass balance scale on a market stall table, one pan tipped low with a small hidden stone weight under it, grain spilling, a huge dark cloud filling the sky behind. Nobody there.",
+  "s2": "An ancient desert market street with stalls of grain sacks, dates and cloth, brass scales on every stall, bright sun, a thick green wood of trees beyond the town. Nobody there.",
+  "s3": "Close-up of a wooden measuring bowl of wheat filled only half way, a sack of grain beside it, warm light. Nobody there.",
+  "s4": "A calm bright blue sky over an ancient town of mud brick houses and dense trees, one dark cloud far away. Nobody there.",
+  "s5": "A vast black cloud spreading low like a giant shade over an ancient desert town of mud brick houses and dense palm groves, eerie dark light underneath, heat haze, dry Arabian landscape. Nobody there.",
+  "s6": "Abandoned ancient market stalls under a dark sky, an overturned brass scale in the dust, scattered grain. Nobody there.",
+  "s7": "An ancient brass balance scale standing perfectly level on a stone table at sunset, warm golden light. Nobody there."
+ },
+ "aspect": "9:16"
+}

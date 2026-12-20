@@ -1,0 +1,86 @@
+{
+ "id": "99-allah-with-us",
+ "v2": true,
+ "lines": [
+  "Two were hiding in a cave. Yet he counted three.",
+  "The enemy stood right outside. Abu Bakr, may Allah be pleased with him, said: If one of them looks under his feet, he will see us.",
+  "The Prophet, peace be upon him, said: What do you think of two, the third of whom is Allah?",
+  "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+  "Do not grieve; indeed Allah is with us.",
+  "You are never alone in it. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Two hid in a cave. He counted THREE.",
+   "ur": "غار میں دو تھے، آپ ﷺ نے تین گنے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“If one looks under his feet, he will see us.”",
+   "ur": "اگر کوئی اپنے پاؤں کی طرف دیکھے تو ہمیں دیکھ لے گا",
+   "ref": "Sahih al-Bukhari 3653",
+   "size": 92
+  },
+  {
+   "text": "“Two, the third of whom is Allah?”",
+   "ur": "ان دو کا کیا خیال ہے جن کا تیسرا اللہ ہے؟",
+   "ref": "Sahih al-Bukhari 3653",
+   "size": 96
+  },
+  {
+   "q": "9:40",
+   "ar_words": [
+    19,
+    23
+   ],
+   "en": "Do not grieve; indeed Allah is with us.",
+   "ref": "At-Tawbah 9:40",
+   "ur_a": [
+    "غم نہ کر",
+    "ساتھ ہے"
+   ]
+  },
+  {
+   "text": "Allah is with us.",
+   "ur": "اللہ ہمارے ساتھ ہے",
+   "size": 110
+  },
+  {
+   "text": "You are never alone in it.",
+   "ur": "آپ اس میں کبھی اکیلے نہیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "The dark narrow entrance of a small rocky cave high on a desert mountain at night, seen from outside, moonlight on the rocks, deep shadow inside. Nobody there.",
+   "s2": "Fresh sandal footprints in the dust and a burning torch dropped on the rocks right at the mouth of a small mountain cave at night, orange torchlight. Nobody there.",
+   "s3": "Inside a small dark rocky cave looking out through its narrow opening at a starry night sky, a sliver of moonlight on the floor. Nobody there.",
+   "s4": "A vast starry night sky over rugged empty desert mountains, the Milky Way bright, peaceful and calm. No animals, no camels, no people, no tents, no lights.",
+   "s5": "First light of dawn breaking over desert mountains, a quiet path leading away into golden light. Nobody there.",
+   "s6": "A warm lamp-lit room at night, a prayer mat laid out by a window, a cup of tea, peaceful. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

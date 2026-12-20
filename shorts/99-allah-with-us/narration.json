@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Two were hiding in a cave. Yet he counted three.",
+  "The enemy stood right outside. Abu Bakr, may Allah be pleased with him, said: If one of them looks under his feet, he will see us.",
+  "The Prophet, peace be upon him, said: What do you think of two, the third of whom is Allah?",
+  "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+  "Do not grieve; indeed Allah is with us.",
+  "You are never alone in it. Send this to someone who needs it."
+ ]
+}

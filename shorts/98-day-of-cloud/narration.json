@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "They cheated the scales. Then dared the sky to fall.",
+  "Shu'ayb, peace be upon him, told them: Give full measure.",
+  "Do not cheat people of their things.",
+  "They said: Make pieces of the sky fall on us, if you are truthful.",
+  "فَأَخَذَهُمْ عَذَابُ يَوْمِ الظُّلَّةِ",
+  "The punishment of the day of the black cloud seized them.",
+  "A few grams cost them everything. Watch the full movie, link below."
+ ]
+}

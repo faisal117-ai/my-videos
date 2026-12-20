@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "The dark narrow entrance of a small rocky cave high on a desert mountain at night, seen from outside, moonlight on the rocks, deep shadow inside. Nobody there.",
+  "s2": "Fresh sandal footprints in the dust and a burning torch dropped on the rocks right at the mouth of a small mountain cave at night, orange torchlight. Nobody there.",
+  "s3": "Inside a small dark rocky cave looking out through its narrow opening at a starry night sky, a sliver of moonlight on the floor. Nobody there.",
+  "s4": "A vast starry night sky over rugged empty desert mountains, the Milky Way bright, peaceful and calm. No animals, no camels, no people, no tents, no lights.",
+  "s5": "First light of dawn breaking over desert mountains, a quiet path leading away into golden light. Nobody there.",
+  "s6": "A warm lamp-lit room at night, a prayer mat laid out by a window, a cup of tea, peaceful. Nobody there."
+ },
+ "aspect": "9:16"
+}
