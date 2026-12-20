@@ -113,3 +113,4 @@ My rules for the user:
 - 20 Dec: saved 'Gold Weekly Plan 21-25 Dec' indicator to TradingView (zones, triangle lines, panel); user adds it from My scripts.
 - 20 Dec: Weekly Plan indicator v2: trend lines thick + labelled; 4H uptrend from 3,426.8 added. Mon values: triangle top ~3,684, bottom ~3,647, uptrend ~3,654; apex ~Wed 23 Dec -> breakout due early in the week.
 - 20 Dec: Willy + top-down SMC filter (prereg, 2019-26): PRIMARY (daily direction + skip breakouts into 4H S/D zones) FAIL, worse than random; zones hurt. Hint (info only): Daily+4H direction agree: +0.08R, DD $197/0.01 lot (random $307), 1.5 trades/wk; not above chance on profit -> track forward.
+- 20 Dec: Willy Range Alerts v3.0 saved in TV: every alert/label shows 'D+4H AGREE: YES/NO (Daily x, 4H y)' for forward tracking of the D+H4 hint; no trade filtered. User must re-create the Willy alert (old one keeps v2). Track YES vs NO results in the log.
