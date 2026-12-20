@@ -126,3 +126,4 @@ My rules for the user:
 - 21 Dec: 20-DAY LOW BREAK test (user asked): sell 4 h passed 2024–Nov 2026 (39 trades, +$259, 99th pct random) but lost 2019–23 (−$84) → watch only, not traded. Buying a fresh 20-day low lost −$385 over 2019–26: never do it.
 - 21 Dec: Ranked all 19 TradingView alerts by evidence (gold-research journal/tv). Trust: Willy strategy alert, 20D High Break. Both Willy Range paper alerts are MISCONFIGURED (plot-cross, not 'Any alert() function call') and won't fire correctly. Nothing deleted.
 - 21 Dec: Deleted 3 alerts (2 broken Willy Range Alerts, Bounce v16 15m). Kept RSI35 on Bybit. 16 left.
+- 21 Dec: Saved 'Willy Alerts Lite' on TradingView (same rules as Willy Range Alerts, no settings box) so the iPhone app may offer 'Any alert() function call'.
