@@ -127,3 +127,4 @@ My rules for the user:
 - 21 Dec: Ranked all 19 TradingView alerts by evidence (gold-research journal/tv). Trust: Willy strategy alert, 20D High Break. Both Willy Range paper alerts are MISCONFIGURED (plot-cross, not 'Any alert() function call') and won't fire correctly. Nothing deleted.
 - 21 Dec: Deleted 3 alerts (2 broken Willy Range Alerts, Bounce v16 15m). Kept RSI35 on Bybit. 16 left.
 - 21 Dec: Saved 'Willy Alerts Lite' on TradingView (same rules as Willy Range Alerts, no settings box) so the iPhone app may offer 'Any alert() function call'.
+- 21 Dec: Willy Lite alert verified working (Any alert() function call, 15m).
