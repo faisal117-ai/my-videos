@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Two simple wooden walking sticks, one long and worn, one small and new, leaning side by side against an old stone wall in warm golden evening light, ancient Middle Eastern courtyard. Nobody there.",
+  "s2": "A quiet ancient courtyard at golden hour, a low stone bench under an olive tree, a clay water jug, peaceful. Nobody there.",
+  "s3": "Extreme close-up of a single tiny mustard seed resting in a crack of a huge grey rock, dramatic side light.",
+  "s4": "A clean prayer rug laid on a stone floor of a simple ancient house at dawn, soft light through a small window. Nobody there.",
+  "s5": "A lone young tree standing firm on a windswept hill under a stormy sky, a ray of sunlight breaking through. Nobody there.",
+  "s6": "A gentle quiet path through green hills at sunrise, soft mist, calm and humble. Nobody there.",
+  "s7": "An open Quran on a wooden stand by a window at sunrise, a cup of tea beside it, warm light, nobody there."
+ },
+ "aspect": "9:16"
+}

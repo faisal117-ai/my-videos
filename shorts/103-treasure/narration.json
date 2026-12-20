@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Your weakness can open a treasure of Jannah.",
+  "When you can't carry it anymore.",
+  "The Prophet, peace be upon him, told Abu Musa, may Allah be pleased with him: Shall I not tell you of a treasure from the treasures of Paradise?",
+  "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "There is no power and no strength except with Allah.",
+  "Your weakness, handed to His strength.",
+  "Say it now. Send this to someone who needs it."
+ ]
+}

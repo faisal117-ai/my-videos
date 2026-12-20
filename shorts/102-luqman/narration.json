@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "A father's advice so good, it's in the Quran.",
+  "Luqman, peace be upon him, told his son: Do not associate anything with Allah.",
+  "Even a mustard seed's weight, hidden in a rock, Allah will bring it forth.",
+  "يَا بُنَيَّ أَقِمِ الصَّلَاةَ",
+  "O my son, establish prayer, and be patient over what befalls you.",
+  "Advice worth passing on. Watch the full movie, link below."
+ ]
+}

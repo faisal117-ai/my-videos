@@ -1,0 +1,88 @@
+{
+ "id": "103-treasure",
+ "v2": true,
+ "lines": [
+  "Your weakness can open a treasure of Jannah.",
+  "When you can't carry it anymore.",
+  "The Prophet, peace be upon him, told Abu Musa, may Allah be pleased with him: Shall I not tell you of a treasure from the treasures of Paradise?",
+  "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "There is no power and no strength except with Allah.",
+  "Your weakness, handed to His strength.",
+  "Say it now. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Your WEAKNESS can open a treasure of Jannah.",
+   "ur": "آپ کی کمزوری جنت کا ایک خزانہ کھول سکتی ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "When you can't carry it anymore…",
+   "ur": "جب آپ مزید بوجھ نہ اٹھا سکیں"
+  },
+  {
+   "text": "“A treasure from the treasures of Paradise?”",
+   "ur": "جنت کے خزانوں میں سے ایک خزانہ؟",
+   "ref": "Sahih al-Bukhari 6384",
+   "size": 92
+  },
+  {
+   "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+   "translation": "There is no power and no strength except with Allah",
+   "ref": "Sahih al-Bukhari 6384"
+  },
+  {
+   "text": "No power. No strength. Except with ALLAH.",
+   "ur": "کوئی طاقت نہیں، کوئی قوت نہیں، سوائے اللہ کے",
+   "size": 100
+  },
+  {
+   "text": "Your weakness, handed to His strength.",
+   "ur": "آپ کی کمزوری، اس کی قوت کے سپرد"
+  },
+  {
+   "text": "Say it now.",
+   "ur": "ابھی کہیے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary exhausted modern woman in her thirties in a simple headscarf, eyes closed, head resting against a wall, tired but calm, soft evening window light, emotional.",
+   "s2": "A heavy old leather bag dropped on a wooden floor by a door at night, keys beside it, dim light. Nobody there.",
+   "s3": "A small ornate wooden chest slightly open with warm golden light glowing from inside, resting on a stone floor in a dark room. Nobody there.",
+   "s4": "A vast starry night sky over calm empty desert dunes, the Milky Way bright, peaceful. No objects, no furniture, nobody there.",
+   "s5": "A huge mountain range glowing in golden sunrise light, clouds below the peaks, majestic and strong. Nobody there.",
+   "s6": "A small boat resting calmly on a still lake at sunrise, mist on the water, peaceful. Nobody there.",
+   "s7": "A warm lamp-lit room at night, a prayer mat laid out by a window, a cup of tea, peaceful. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}
