@@ -125,3 +125,4 @@ My rules for the user:
 - 21 Dec: Saved TradingView indicator 'Gold 20D High Break' (USER;addf5542…, v1.0; pine/gold_20d_high_break.pine): BUY label+alert on first 5m close above 20-day high, SL = 10-day median range, EXIT alert after 4 h. OANDA 20-day high now 3,854.38. User creates the 'Any alert() function call' alert on the 5m chart.
 - 21 Dec: 20-DAY LOW BREAK test (user asked): sell 4 h passed 2024–Nov 2026 (39 trades, +$259, 99th pct random) but lost 2019–23 (−$84) → watch only, not traded. Buying a fresh 20-day low lost −$385 over 2019–26: never do it.
 - 21 Dec: Ranked all 19 TradingView alerts by evidence (gold-research journal/tv). Trust: Willy strategy alert, 20D High Break. Both Willy Range paper alerts are MISCONFIGURED (plot-cross, not 'Any alert() function call') and won't fire correctly. Nothing deleted.
+- 21 Dec: Deleted 3 alerts (2 broken Willy Range Alerts, Bounce v16 15m). Kept RSI35 on Bybit. 16 left.
