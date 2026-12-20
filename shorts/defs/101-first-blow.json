@@ -1,0 +1,102 @@
+{
+ "id": "101-first-blow",
+ "v2": true,
+ "lines": [
+  "Patience counts in one moment. Most of us miss it.",
+  "A woman was weeping at a grave.",
+  "The Prophet, peace be upon him, said: Fear Allah and be patient.",
+  "Not knowing him, she said: You have not been struck like me.",
+  "Later she came: I did not recognise you. He said:",
+  "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+  "Patience is at the first strike.",
+  "Hold on in that first moment. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Patience counts in ONE moment. Most of us miss it.",
+   "ur": "صبر سب سے زیادہ ایک ہی لمحے میں گنا جاتا ہے، اکثر ہم اسے کھو دیتے ہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Weeping at a grave.",
+   "ur": "ایک قبر پر روتی ہوئی",
+   "ref": "Sahih al-Bukhari 1283",
+   "size": 104
+  },
+  {
+   "text": "“Fear Allah and be patient.”",
+   "ur": "اللہ سے ڈرو اور صبر کرو",
+   "ref": "Sahih al-Bukhari 1283",
+   "size": 100
+  },
+  {
+   "text": "“You have not been struck like me.”",
+   "ur": "آپ پر میری جیسی مصیبت نہیں آئی",
+   "ref": "Sahih al-Bukhari 1283",
+   "size": 96
+  },
+  {
+   "text": "“I did not recognise you.”",
+   "ur": "میں نے آپ کو پہچانا نہیں",
+   "ref": "Sahih al-Bukhari 1283",
+   "size": 100
+  },
+  {
+   "arabic": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+   "translation": "Patience is at the first strike",
+   "ref": "Sahih al-Bukhari 1283"
+  },
+  {
+   "text": "The FIRST strike.",
+   "ur": "پہلی چوٹ پر",
+   "size": 110
+  },
+  {
+   "text": "Hold on in that first moment.",
+   "ur": "اس پہلے لمحے میں ڈٹے رہیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "face_keys": [
+   "s1"
+  ],
+  "scenes": {
+   "s1": "Close-up of an ordinary modern young man in his twenties, eyes red and wet, a tear running down, staring at a phone with bad news, dim evening light, emotional.",
+   "s2": "A simple old desert graveyard of plain earth mounds marked only by small rough stones, no symbols, late afternoon light, dusty and quiet. Nobody there.",
+   "s3": "A single fresh plain earth grave mound marked by a small stone, dry ground, soft warm light. No crosses, no symbols, nobody there.",
+   "s4": "A dusty empty path leading away from an old desert graveyard of plain low earth mounds marked by small rough stones toward a distant small town of mud brick houses, warm light. No headstones, no crosses, no symbols, nobody there.",
+   "s5": "A simple wooden door of an old mud brick house in soft daylight, no guard, nobody there.",
+   "s6": "A single raindrop striking the surface of still water, the first ripple spreading, dramatic close-up, dark background.",
+   "s7": "A small green plant standing firm in cracked dry earth while dust blows past, strong light. Nobody there.",
+   "s8": "An open Quran on a wooden stand by a window at sunrise, a cup of tea beside it, warm light, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.25,
+  "4": 0.25,
+  "5": 0.25,
+  "6": 0.25,
+  "7": 0.25
+ },
+ "turn": 5,
+ "hum": 5
+}

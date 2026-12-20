@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "He went to fetch a little fire. He found his Lord.",
+  "A dark night. Musa, peace be upon him, saw a fire.",
+  "He told his family: Stay here. Perhaps I can bring a torch, or find guidance.",
+  "And when he came to it, he was called: O Musa!",
+  "إِنِّي أَنَا رَبُّكَ فَاخْلَعْ نَعْلَيْكَ",
+  "Indeed, I am your Lord, so remove your sandals.",
+  "He went for a torch. He found guidance. Watch the full movie, link below."
+ ]
+}

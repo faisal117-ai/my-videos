@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Patience counts in one moment. Most of us miss it.",
+  "A woman was weeping at a grave.",
+  "The Prophet, peace be upon him, said: Fear Allah and be patient.",
+  "Not knowing him, she said: You have not been struck like me.",
+  "Later she came: I did not recognise you. He said:",
+  "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الْأُولَى",
+  "Patience is at the first strike.",
+  "Hold on in that first moment. Send this to someone who needs it."
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes, no animals anywhere.",
+ "scenes": {
+  "s1": "A small warm fire glowing far away on the dark slope of a rugged desert mountain at night, deep blue starry sky, the rest of the landscape cold and dark. Nobody there.",
+  "s2": "A lonely rocky desert road at night under a cold blue moonlit sky, a tiny orange glow of fire far up on a mountain. Nobody there.",
+  "s3": "A small dark tent pitched among rocks at night in a cold desert, a faint light inside, a distant fire glowing on the mountain behind. Nobody there.",
+  "s4": "A rocky path climbing a dark mountainside at night toward a warm glowing light at the top, stars above. Nobody there.",
+  "s5": "A quiet empty sacred valley at dawn between tall desert mountains, soft golden light pouring in, mist on the sandy ground, no buildings, no ruins, no river. Nobody there.",
+  "s6": "Smooth sand and stones on the floor of a silent valley in soft golden light, long morning shadows, mountains rising on both sides. Nobody there.",
+  "s7": "Sunrise over a rugged desert mountain range, warm light flooding the peaks and the empty valley below. No objects, no staff, no footprints, nobody there."
+ },
+ "aspect": "9:16"
+}
