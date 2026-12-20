@@ -1,0 +1,92 @@
+{
+ "id": "102-luqman",
+ "v2": true,
+ "lines": [
+  "A father's advice so good, it's in the Quran.",
+  "Luqman, peace be upon him, told his son: Do not associate anything with Allah.",
+  "Even a mustard seed's weight, hidden in a rock, Allah will bring it forth.",
+  "يَا بُنَيَّ أَقِمِ الصَّلَاةَ",
+  "O my son, establish prayer, and be patient over what befalls you.",
+  "Advice worth passing on. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "A father's advice so good, it's in the QURAN.",
+   "ur": "ایک باپ کی نصیحت، اتنی اچھی کہ قرآن میں ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“My son, do not associate anything with Allah.”",
+   "ur": "بیٹا! خدا کے ساتھ کسی کو شریک نہ کرنا",
+   "ref": "Luqman 31:13",
+   "size": 92
+  },
+  {
+   "text": "A mustard seed, inside a rock: Allah will bring it forth.",
+   "ur": "رائی کا دانہ، چٹان میں چھپا ہو، اللہ اسے نکال لائے گا",
+   "ref": "Luqman 31:16",
+   "size": 92
+  },
+  {
+   "q": "31:17",
+   "ar_words": [
+    1,
+    3
+   ],
+   "en": "O my son, establish prayer",
+   "ref": "Luqman 31:17",
+   "ur_a": [
+    "بیٹا،",
+    "قائم کرنے"
+   ]
+  },
+  {
+   "text": "…and be patient over what befalls you.",
+   "ur": "اور جو مصیبت بھی پڑے اس پر صبر کر",
+   "ref": "Luqman 31:17",
+   "size": 96
+  },
+  {
+   "text": "Advice worth passing on.",
+   "ur": "آگے پہنچانے کے لائق نصیحت",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Two simple wooden walking sticks, one long and worn, one small and new, leaning side by side against an old stone wall in warm golden evening light, ancient Middle Eastern courtyard. Nobody there.",
+   "s2": "A quiet ancient courtyard at golden hour, a low stone bench under an olive tree, a clay water jug, peaceful. Nobody there.",
+   "s3": "Extreme close-up of a single tiny mustard seed resting in a crack of a huge grey rock, dramatic side light.",
+   "s4": "A clean prayer rug laid on a stone floor of a simple ancient house at dawn, soft light through a small window. Nobody there.",
+   "s5": "A lone young tree standing firm on a windswept hill under a stormy sky, a ray of sunlight breaking through. Nobody there.",
+   "s6": "A gentle quiet path through green hills at sunrise, soft mist, calm and humble. Nobody there.",
+   "s7": "An open Quran on a wooden stand by a window at sunrise, a cup of tea beside it, warm light, nobody there."
+  }
+ },
+ "clips": {
+  "s1": "Warm evening light slowly shifts across the two walking sticks and the stone wall, olive leaves sway; slow push-in; no people appear."
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.25,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}
