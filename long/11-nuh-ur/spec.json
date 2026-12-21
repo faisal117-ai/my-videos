@@ -1,0 +1,164 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "lang": "ur",
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "11:42",
+     "w": [
+      13,
+      19
+     ],
+     "en": "O my son, come aboard with us and be not with the disbelievers",
+     "ur": "بیٹا، ہمارے ساتھ سوار ہو جا، کافروں کے ساتھ نہ رہ"
+    },
+    {
+     "line": 14,
+     "q": "11:46",
+     "w": [
+      2,
+      6
+     ],
+     "en": "O Noah, indeed he is not of your family",
+     "ur": "اے نوحؑ، وہ تیرے گھر والوں میں سے نہیں ہے"
+    },
+    {
+     "line": 15,
+     "title": "حضرت نوح علیہ السلام",
+     "sub": "وہ تیرے گھر والوں میں سے نہیں؟ · حق کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.mp4",
+    "assets/gen/a1.mp4",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/a13.jpg",
+    "assets/gen/a14.jpg",
+    "assets/gen/a15.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "پہلا رسول",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 7,
+     "text": "یہ قومِ نوحؑ کے نیک لوگوں کے نام تھے… جب وہ لوگ بھی چلے گئے اور علم مٹ گیا، تو ان کی پوجا ہونے لگی",
+     "ref": "صحیح بخاری 4920 (حضرت ابن عباس رضی اللہ عنہما کا قول، مفہوم)"
+    },
+    {
+     "line": 10,
+     "text": "آپ زمین والوں کی طرف (بھیجے گئے) پہلے رسول ہیں",
+     "ref": "صحیح بخاری 4712 (مفہوم)"
+    },
+    {
+     "line": 11,
+     "q": "7:59",
+     "w": [
+      7,
+      14
+     ],
+     "en": "O my people, worship Allah; you have no deity other than Him",
+     "ur": "اللہ کی بندگی کرو، اُس کے سوا تمہارا کوئی خدا نہیں ہے"
+    },
+    {
+     "line": 13,
+     "q": "71:10",
+     "w": [
+      2,
+      6
+     ],
+     "en": "Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver",
+     "ur": "اپنے رب سے معافی مانگو، بے شک وہ بڑا معاف کرنے والا ہے"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/b10.jpg",
+    "assets/gen/b11.jpg",
+    "assets/gen/b12.jpg",
+    "assets/gen/b13.jpg",
+    "assets/gen/b14.jpg",
+    "assets/gen/b15.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ],
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -16,
+   "prompt": "a violent storm at sea, heavy rain, roaring waves and distant thunder, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -16,
+   "prompt": "a calm ancient river valley, gentle wind, distant birds and a flowing river, no music",
+   "until_end": true
+  }
+ ]
+}
