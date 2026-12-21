@@ -138,3 +138,4 @@ My rules for the user:
 - 21 Dec: confirmed: Exness real account, SL 3,740 set on sell limit 0.01 @3,708 TP 3,660 (risk $32 / 6% of $531). Exness balance now $531.41 (was ~$908).
 - 21 Dec: Exness balance drop $908 → $531.41 was a WITHDRAWAL (user), not losses. Exness sizing now on $531: 0.01 lot max per trade (1% ≈ $5; a 0.01 gold trade with a $30 stop = $30).
 - 21 Dec 09:03 PKT: Williams v1.2 9am panel showed NaN: normal, levels are set when the 09:00 15m bar CLOSES (09:15 PKT). Expected ≈ anchor 3,657 ± 42.4 (yesterday range 84.85): BUY STOP ≈3,700, SELL STOP ≈3,615, SL = anchor. Day so far H 3,690.2 L 3,643.6; Exness sell limit 3,708 not filled.
+- 21 Dec: HARRY SHARP strategy tested on gold 2019–Nov 2026 (run once): A) D+4H candle-colour session bias FAIL (1,972 sessions, −$0.19/trade, 3/8 years); B) full mechanical entry FAIL (344 trades, 45% win at 1:1 not 70%, −0.16R, −$407 at 0.01 lot, worse than random). Not used.
