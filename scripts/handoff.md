@@ -692,3 +692,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 21 Dec 10:10 PKT: Short 90 Habil and Qabil FZHnXU9C1KM public, en, added to hsh.
 - 21 Dec 12:10 PKT: Ghazwat UR ueSaIGwFXow description: UHUD_UR_LINK → HWpSZ5sl558 (also meta.json); Badr UR moDu9apbp_Y line 2 now links Uhud UR; Uhud UR already links Badr. publishAt 2026-12-22T15:00Z (Tue 20:00 PKT) confirmed.
 - 21 Dec 13:23 PKT watch: 322 subs (+1), +489 views/day; 'Your Reward After You Die' 222 vs 'Rabbana Atina' 28 (20 Dec pair); EN Uhud film 21/d, UR Uhud 6/d; long-form minutes still low (analytics to 18 Dec: 0–24 min/day after 14 Dec). Nothing new actionable; Nuh UR film awaiting approval for Sun 27 Dec.
+- 21 Dec PKT: Nuh UR film APPROVED (user 'Approve') and self-uploaded: 2Ti7gNNC2iM, private, publishAt 2026-12-27T14:00Z (Sun 19:00 PKT), lang ur, AI flag True, thumbnail, playlist ur. Live check scheduled 27 Dec 14:10Z. Next: Yunus AS (Sat 2 Jan).

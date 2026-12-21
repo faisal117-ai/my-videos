@@ -35,6 +35,7 @@ Hazrat Nuh AS ka waqia full movie Urdu/Hindi: Quran se Toofan e Nuh, 950 saal ki
 hazrat nuh ka waqia, hazrat nuh story in urdu, hazrat nuh story in hindi, toofan e nuh, nuh ki kashti, prophet nuh full movie, qasas ul anbiya urdu, anbiya ke waqiat, full movie in urdu, हज़रत नूह, नूह की कश्ती, haq stories
 
 ## Upload
+DONE 21 Dec: https://youtu.be/2Ti7gNNC2iM (scheduled 27 Dec 14:00Z)
 Self-upload via tools/yt_studio.py (rule 33): lang ur, private + publishAt 2026-12-27T14:00:00Z, AI flag via PUT, thumbnail, playlist ur (PLE4_WrFOWFso). Category 27 (Education) as before.
 
 ## First comment (pin)
