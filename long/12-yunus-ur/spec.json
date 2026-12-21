@@ -1,0 +1,141 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "lang": "ur",
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -17,
+   "prompt": "deep underwater ambience, muffled low rumble, slow distant whale calls, bubbles, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -18,
+   "prompt": "an ancient town at dawn by a river, gentle wind, distant birds, faint market murmur, no music",
+   "until_end": true
+  }
+ ],
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "q": "37:144",
+     "w": [
+      1,
+      6
+     ],
+     "en": "He would have remained inside its belly until the Day they are resurrected",
+     "ur": "روز قیامت تک اسی مچھلی کے پیٹ میں رہتا"
+    },
+    {
+     "line": 12,
+     "q": "21:88",
+     "w": [
+      6,
+      8
+     ],
+     "en": "And thus do We save the believers",
+     "ur": "اور اِسی طرح ہم مومنوں کو بچا لیا کرتے ہیں"
+    },
+    {
+     "line": 13,
+     "title": "حضرت یونس علیہ السلام",
+     "sub": "اندھیرے میں کون سے الفاظ؟ · حق کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.mp4",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/a13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "ایک بستی",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "37:139",
+     "w": [
+      1,
+      4
+     ],
+     "en": "And indeed, Jonah was among the messengers",
+     "ur": "اور یقیناً یونسؑ بھی رسولوں میں سے تھا"
+    },
+    {
+     "line": 3,
+     "text": "کسی بندے کے لیے مناسب نہیں کہ وہ کہے: میں یونس بن متّیٰ سے بہتر ہوں",
+     "ref": "صحیح بخاری 3413، صحیح مسلم 2377 (مفہوم)"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/b10.jpg",
+    "assets/gen/b11.jpg",
+    "assets/gen/b12.jpg",
+    "assets/gen/b13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ]
+}
