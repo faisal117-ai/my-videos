@@ -14,6 +14,36 @@
    "gain": -18,
    "prompt": "an ancient town at dawn by a river, gentle wind, distant birds, faint market murmur, no music",
    "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -18,
+   "prompt": "open sea, a creaking wooden sailing ship, wind in the sails, rolling waves, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -17,
+   "prompt": "deep underwater ambience, muffled heartbeat-slow low hum, faint bubbles, very quiet, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -18,
+   "prompt": "calm empty seashore, gentle waves washing on sand, soft wind, distant seagulls, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -18,
+   "prompt": "an ancient town at sunrise, morning birds, gentle wind, faint distant voices, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -19,
+   "prompt": "calm sea at night, slow gentle waves, soft wind, crickets far away, no music",
+   "until_end": true
   }
  ],
  "chapters": [
@@ -133,6 +163,320 @@
     11,
     12,
     13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "قرعہ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "q": "37:141",
+     "w": [
+      1,
+      4
+     ],
+     "en": "And he drew lots and was among the losers",
+     "ur": "پھر قرعہ اندازی میں شریک ہوا اور اس میں مات کھائی"
+    },
+    {
+     "line": 9,
+     "q": "37:142",
+     "w": [
+      1,
+      2
+     ],
+     "en": "Then the fish swallowed him",
+     "ur": "آخرکار مچھلی نے اسے نگل لیا"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.mp4",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/c10.jpg",
+    "assets/gen/c11.jpg",
+    "assets/gen/c12.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "اندھیروں میں پکار",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "21:87",
+     "w": [
+      15,
+      23
+     ],
+     "en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers",
+     "ur": "نہیں ہے کوئی خدا مگر تُو، پاک ہے تیری ذات، بے شک میں نے قصور کیا"
+    },
+    {
+     "line": 9,
+     "q": "37:143",
+     "w": [
+      1,
+      5
+     ],
+     "en": "And had he not been of those who exalt Allah",
+     "ur": "اب اگر وہ تسبیح کرنے والوں میں سے نہ ہوتا"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/d3.jpg",
+    "assets/gen/d4.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d7.jpg",
+    "assets/gen/d8.jpg",
+    "assets/gen/d9.jpg",
+    "assets/gen/d10.jpg",
+    "assets/gen/d11.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "ساحل اور بیل",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "21:88",
+     "w": [
+      1,
+      5
+     ],
+     "en": "So We responded to him and saved him from the distress",
+     "ur": "تب ہم نے اس کی دُعا قبول کی اور غم سے اس کو نجات بخشی"
+    },
+    {
+     "line": 6,
+     "q": "37:146",
+     "w": [
+      1,
+      5
+     ],
+     "en": "And We caused to grow over him a gourd vine",
+     "ur": "اور اُس پر ایک بیل دار درخت اگا دیا"
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg",
+    "assets/gen/e6.jpg",
+    "assets/gen/e7.jpg",
+    "assets/gen/e8.mp4",
+    "assets/gen/e9.jpg",
+    "assets/gen/e10.jpg",
+    "assets/gen/e11.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "وہ قوم جو بچ گئی",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "10:98",
+     "w": [
+      1,
+      9
+     ],
+     "en": "Then has there not been a [single] city that believed so its faith benefited it except the people of Jonah",
+     "ur": "یونسؑ کی قوم کے سوا (اس کی کوئی نظیر نہیں)"
+    },
+    {
+     "line": 7,
+     "q": "37:147",
+     "w": [
+      3,
+      6
+     ],
+     "en": "a hundred thousand or more",
+     "ur": "ایک لاکھ، یا اس سے زائد لوگوں"
+    }
+   ],
+   "photos": [
+    "assets/gen/f0.mp4",
+    "assets/gen/f1.jpg",
+    "assets/gen/f2.jpg",
+    "assets/gen/f3.jpg",
+    "assets/gen/f4.jpg",
+    "assets/gen/f5.jpg",
+    "assets/gen/f6.jpg",
+    "assets/gen/f7.jpg",
+    "assets/gen/f8.jpg",
+    "assets/gen/f9.jpg",
+    "assets/gen/f10.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "یہ دعا ہمارے لیے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "68:50",
+     "w": [
+      1,
+      5
+     ],
+     "en": "And his Lord chose him and made him of the righteous",
+     "ur": "آخرکار اُس کے رب نے اسے برگزیدہ فرما لیا اور اِسے صالح بندوں میں شامل کر دیا"
+    },
+    {
+     "line": 2,
+     "text": "گویا میں یونس بن متّیٰ کو دیکھ رہا ہوں، سرخ اونٹنی پر، اون کا جبہ پہنے، لبیک کہتے ہوئے",
+     "ref": "صحیح مسلم 166 (مفہوم)"
+    },
+    {
+     "line": 4,
+     "q": "68:48",
+     "w": [
+      1,
+      7
+     ],
+     "en": "Then be patient for the decision of your Lord, [O Muhammad], and be not like the companion of the fish",
+     "ur": "پس اپنے رب کا فیصلہ صادر ہونے تک صبر کرو"
+    },
+    {
+     "line": 9,
+     "q": "21:87",
+     "w": [
+      15,
+      23
+     ],
+     "en": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers",
+     "ur": "نہیں ہے کوئی خدا مگر تُو، پاک ہے تیری ذات، بے شک میں نے قصور کیا"
+    },
+    {
+     "line": 10,
+     "text": "جو مسلمان بھی کسی بات کے لیے اس دعا سے دعا کرے، اللہ اس کی دعا قبول فرماتا ہے",
+     "ref": "جامع ترمذی 3505 — صحیح (البانی)"
+    },
+    {
+     "line": 16,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/g0.jpg",
+    "assets/gen/g1.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g3.jpg",
+    "assets/gen/g4.jpg",
+    "assets/gen/g5.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g7.jpg",
+    "assets/gen/g8.jpg",
+    "assets/gen/g9.jpg",
+    "assets/gen/g10.jpg",
+    "assets/gen/g11.jpg",
+    "assets/gen/g12.jpg",
+    "assets/gen/g13.jpg",
+    "assets/gen/g14.jpg",
+    "assets/gen/g15.jpg",
+    "assets/gen/g16.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
    ],
    "shakes": [],
    "glows": []
