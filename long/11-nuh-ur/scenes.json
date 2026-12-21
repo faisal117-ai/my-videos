@@ -105,7 +105,8 @@
   "g13": "A vast panorama of green earth, rivers and mountains under a radiant sky, peaceful, nobody visible.",
   "g14": "A wooden boat on calm water heading toward a bright sunrise horizon, nobody visible.",
   "g15": "An open wooden door with warm light pouring out into the dusk, inviting, nobody visible.",
-  "g16": "A sunrise over calm sea and green hills, light spreading across the world, nobody visible."
+  "g16": "A sunrise over calm sea and green hills, light spreading across the world, nobody visible.",
+  "thumb": "A huge ancient wooden ark riding a giant storm wave on the right side, and on the right-middle a lone rocky mountain peak being swallowed by a towering wave, lightning splitting a black sky, dramatic vivid contrast, nobody visible, left third darker and simple. Full frame image edge to edge, no borders."
  },
  "dark_keys": [
   "c0",
@@ -126,7 +127,8 @@
   "f2",
   "g1",
   "g8",
-  "g9"
+  "g9",
+  "thumb"
  ],
  "dawn_keys": []
 }

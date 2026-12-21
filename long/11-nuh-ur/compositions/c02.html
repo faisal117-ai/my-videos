@@ -1,0 +1,129 @@
+<template>
+  <style>
+    #c02 { position: absolute; inset: 0; overflow: hidden; background: #000; }
+    .c02-st { position: absolute; border-radius: 50%; background: #eef4ff; box-shadow: 0 0 6px rgba(220,235,255,0.9); }
+    .c02-mote { position: absolute; border-radius: 50%; }
+    .c02-full { position: absolute; inset: 0; }
+    .c02-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+    .c02-cam { position: absolute; inset: 0; transform-origin: 50% 55%; }
+    .c02-scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 300px;
+      background: linear-gradient(0deg, rgba(0,0,0,0.75), rgba(0,0,0,0)); }
+    .c02-cap { position: absolute; left: 210px; right: 210px; bottom: 64px; text-align: center;
+      font-family: "Cormorant Garamond"; font-weight: 600; font-size: 54px; line-height: 1.12; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c02-cardwrap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 50%, rgba(0,0,0,0) 80%); }
+    .c02-card { max-width: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center; }
+    .c02-ar { font-family: "Amiri Quran"; font-size: 70px; line-height: 1.8; color: #fff6e6; text-shadow: 0 0 30px rgba(215,236,255,0.4); }
+    .c02-en { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 50px; line-height: 1.18; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c02-ctext { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 76px; line-height: 1.1; color: #f5ead6;
+      text-shadow: 0 3px 22px rgba(0,0,0,0.9); }
+    .c02-hi { color: var(--accent); }
+    .c02-ref { font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); border: 2px solid var(--accent); border-radius: 999px; padding: 10px 24px; background: rgba(0,0,0,0.4); }
+    .c02-title { font-family: "Cormorant Garamond"; font-weight: 600; font-size: 118px; line-height: 1.02; color: #f5ead6;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.8); }
+    .c02-tsub { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: var(--accent); }
+    .c02-mark { font-family: Inter, sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 0.32em; color: #f5ead6; }
+    .c02-mark span { color: var(--accent); }
+    .c02-endt { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 600; font-size: 52px; color: #f5ead6; }
+    .c02-btn { font-family: Inter, sans-serif; font-weight: 700; font-size: 34px; letter-spacing: 0.08em; color: #120b08;
+      background: var(--accent); border-radius: 999px; padding: 18px 48px; }
+    .c02-label { position: absolute; left: 90px; top: 70px; }
+    .c02-label b { display: block; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.3em; color: var(--accent); }
+    .c02-label i { display: block; font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-size: 60px; color: #f5ead6;
+      text-shadow: 0 3px 18px rgba(0,0,0,0.9); }
+    .c02-brand { position: absolute; right: 80px; top: 70px; font-family: Inter, sans-serif; font-weight: 700; font-size: 28px;
+      letter-spacing: 0.32em; color: rgba(245,234,214,0.7); }
+    .c02-brand span { color: var(--accent); }
+    .c02-fade { position: absolute; inset: 0; background: #000; }
+
+    .c02-ph { position: absolute; left: -60px; top: -34px; width: 2040px; height: 1148px; opacity: 0; }
+    .c02-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .c02-cap { font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 44px; line-height: 1.9; direction: rtl; bottom: 40px; }
+    .c02-urtr { font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400; font-size: 44px; line-height: 1.9; }
+    .c02-ctext { font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 60px; line-height: 1.9; direction: rtl; }
+    .c02-label i, .c02-title, .c02-tsub, .c02-endt { font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400; direction: rtl; line-height: 1.8; }
+    .c02-title { font-size: 92px; } .c02-tsub { font-size: 46px; } .c02-label i { font-size: 48px; } .c02-endt { font-size: 44px; }
+    .c02-label b { letter-spacing: 0; font-family: "Noto Nastaliq Urdu"; font-weight: 400; font-size: 30px; }
+
+  </style>
+  <div id="c02" data-composition-id="c02" data-width="1920" data-height="1080">
+    <div id="c02-scene" class="clip" data-start="0" data-duration="63.91" style="position:absolute;inset:0" data-layout-allow-overflow>
+      <div id="c02-cam" class="c02-cam"><div id="c02-ph0" class="c02-ph"><img src="assets/gen/c0.jpg" alt=""></div><div id="c02-ph1" class="c02-ph"><img src="assets/gen/c1.jpg" alt=""></div><div id="c02-ph2" class="c02-ph"><img src="assets/gen/c2.jpg" alt=""></div><div id="c02-ph3" class="c02-ph"><img src="assets/gen/c3.jpg" alt=""></div><div id="c02-ph4" class="c02-ph"><img src="assets/gen/c4.jpg" alt=""></div><div id="c02-ph5" class="c02-ph"><img src="assets/gen/c5.jpg" alt=""></div><div id="c02-ph6" class="c02-ph"><img src="assets/gen/c6.jpg" alt=""></div><div id="c02-ph7" class="c02-ph"><img src="assets/gen/c7.jpg" alt=""></div><div id="c02-ph8" class="c02-ph"><img src="assets/gen/c8.jpg" alt=""></div><div id="c02-ph9" class="c02-ph"><img src="assets/gen/c9.jpg" alt=""></div><div id="c02-ph10" class="c02-ph"><img src="assets/gen/c10.jpg" alt=""></div><div id="c02-ph11" class="c02-ph"><img src="assets/gen/c11.jpg" alt=""></div><div id="c02-ph12" class="c02-ph"><img src="assets/gen/c12.jpg" alt=""></div><div id="c02-ph13" class="c02-ph"><img src="assets/gen/c13.jpg" alt=""></div>
+      </div>
+    </div>
+    <div id="c02-scr" class="c02-scrim clip" data-start="0" data-duration="63.91"></div>
+    <div id="c02-lab" class="c02-label clip" data-start="0.3" data-duration="4.6"><b>باب 2</b><i>قوم کا جواب</i></div>
+    <div id="c02-cp0" class="c02-cap clip" data-start="0.22" data-duration="2.64">قوم کے سرداروں نے، یہ پیغام سنا۔</div>
+    <div id="c02-cp1" class="c02-cap clip" data-start="2.86" data-duration="5.02">اور جواب دیا: ہم تو تمہیں، کھلی گمراہی میں دیکھتے ہیں۔</div>
+    <div id="c02-cp2" class="c02-cap clip" data-start="7.88" data-duration="5.83">حضرت نوح علیہ السلام نے فرمایا: اے میری قوم، میں کسی گمراہی میں نہیں ہوں۔</div>
+    <div id="c02-cp3" class="c02-cap clip" data-start="19.99" data-duration="3.24">تم تو بس، ہمارے جیسے ایک آدمی ہو۔</div>
+    <div id="c02-cp4" class="c02-cap clip" data-start="23.23" data-duration="6.23">کیا ہم تم پر ایمان لے آئیں، جبکہ تمہارے پیچھے، ہمارے سب سے کمزور لوگ چلتے ہیں؟</div>
+    <div id="c02-cp5" class="c02-cap clip" data-start="29.46" data-duration="5.03">وہ چاہتے تھے، کہ یہ غریب ایمان والے، دور کر دیے جائیں۔</div>
+    <div id="c02-cp6" class="c02-cap clip" data-start="44.68" data-duration="6.70">اور میں تم سے، اس پر کوئی اجر نہیں مانگتا۔ میرا اجر تو، رب العالمین کے ذمے ہے۔</div>
+    <div id="c02-cp7" class="c02-cap clip" data-start="51.38" data-duration="6.46">پھر قوم نے، ایک دھمکی دی: اگر تم باز نہ آئے، تو تمہیں سنگسار کر دیا جائے گا۔</div>
+    <div id="c02-cp8" class="c02-cap clip" data-start="57.84" data-duration="5.12">مگر وہ رکے نہیں۔ اور یہ، ایک دو سال کی بات نہیں تھی۔</div>
+    <div id="c02-k0w" class="c02-cardwrap clip" data-start="13.76" data-duration="5.50"><div id="c02-k0" class="c02-card"><div class="c02-ar" dir="rtl" lang="ar">وَلَٰكِنِّي رَسُولࣱ مِّن رَّبِّ ٱلۡعَٰلَمِينَ</div><div class="c02-en c02-urtr" dir="rtl" lang="ur">میں رب العالمین کا رسول ہوں</div><div class="c02-ref">Al-A&#x27;raf 7:61</div></div></div>
+    <div id="c02-k1w" class="c02-cardwrap clip" data-start="34.54" data-duration="7.28"><div id="c02-k1" class="c02-card"><div class="c02-ar" dir="rtl" lang="ar">وَمَآ أَنَا۠ بِطَارِدِ ٱلۡمُؤۡمِنِينَ</div><div class="c02-en c02-urtr" dir="rtl" lang="ur">میرا یہ کام نہیں ہے کہ جو ایمان لائیں ان کو میں دھتکار دوں</div><div class="c02-ref">Ash-Shu&#x27;ara 26:114</div></div></div>
+    <div id="c02-fadeIn" class="c02-fade clip" data-start="0" data-duration="0.55" style="opacity:1"></div>
+    <div id="c02-fadeOut" class="c02-fade clip" data-start="63.41" data-duration="0.50" style="opacity:0"></div>
+    <div id="c02-br" class="c02-brand clip" data-start="0" data-duration="63.91">HAQ <span>·</span> STORIES</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#c02-ph0", {opacity: 1}, 0);
+    tl.fromTo("#c02-ph0", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 4.73, ease: "none", immediateRender: false}, 0.00);
+    tl.to("#c02-ph0", {opacity: 0, duration: 0.3}, 4.78);
+    tl.fromTo("#c02-ph1", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 3.73);
+    tl.fromTo("#c02-ph1", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 4.63, ease: "none", immediateRender: false}, 3.73);
+    tl.to("#c02-ph1", {opacity: 0, duration: 0.3}, 8.41);
+    tl.fromTo("#c02-ph2", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 7.36);
+    tl.fromTo("#c02-ph2", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.95, ease: "none", immediateRender: false}, 7.36);
+    tl.to("#c02-ph2", {opacity: 0, duration: 0.3}, 14.36);
+    tl.fromTo("#c02-ph3", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 13.31);
+    tl.fromTo("#c02-ph3", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 4.17, ease: "none", immediateRender: false}, 13.31);
+    tl.to("#c02-ph3", {opacity: 0, duration: 0.3}, 17.53);
+    tl.fromTo("#c02-ph4", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 16.48);
+    tl.fromTo("#c02-ph4", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 3.99, ease: "none", immediateRender: false}, 16.48);
+    tl.to("#c02-ph4", {opacity: 0, duration: 0.3}, 20.52);
+    tl.fromTo("#c02-ph5", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 19.47);
+    tl.fromTo("#c02-ph5", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 4.24, ease: "none", immediateRender: false}, 19.47);
+    tl.to("#c02-ph5", {opacity: 0, duration: 0.3}, 23.76);
+    tl.fromTo("#c02-ph6", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 22.71);
+    tl.fromTo("#c02-ph6", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 7.23, ease: "none", immediateRender: false}, 22.71);
+    tl.to("#c02-ph6", {opacity: 0, duration: 0.3}, 29.99);
+    tl.fromTo("#c02-ph7", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 28.94);
+    tl.fromTo("#c02-ph7", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.15, ease: "none", immediateRender: false}, 28.94);
+    tl.to("#c02-ph7", {opacity: 0, duration: 0.3}, 35.14);
+    tl.fromTo("#c02-ph8", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 34.09);
+    tl.fromTo("#c02-ph8", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 6.96, ease: "none", immediateRender: false}, 34.09);
+    tl.to("#c02-ph8", {opacity: 0, duration: 0.3}, 41.10);
+    tl.fromTo("#c02-ph9", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 40.05);
+    tl.fromTo("#c02-ph9", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 5.11, ease: "none", immediateRender: false}, 40.05);
+    tl.to("#c02-ph9", {opacity: 0, duration: 0.3}, 45.21);
+    tl.fromTo("#c02-ph10", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 44.16);
+    tl.fromTo("#c02-ph10", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 7.70, ease: "none", immediateRender: false}, 44.16);
+    tl.to("#c02-ph10", {opacity: 0, duration: 0.3}, 51.91);
+    tl.fromTo("#c02-ph11", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 50.86);
+    tl.fromTo("#c02-ph11", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 3.27, ease: "none", immediateRender: false}, 50.86);
+    tl.to("#c02-ph11", {opacity: 0, duration: 0.3}, 54.18);
+    tl.fromTo("#c02-ph12", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 53.13);
+    tl.fromTo("#c02-ph12", {x: 0, scale: 1.0}, {x: 26, scale: 1.05, duration: 5.19, ease: "none", immediateRender: false}, 53.13);
+    tl.to("#c02-ph12", {opacity: 0, duration: 0.3}, 58.37);
+    tl.fromTo("#c02-ph13", {opacity: 0}, {opacity: 1, duration: 1.00, ease: "sine.inOut", immediateRender: false}, 57.32);
+    tl.fromTo("#c02-ph13", {x: 0, scale: 1.0}, {x: -26, scale: 1.05, duration: 6.59, ease: "none", immediateRender: false}, 57.32);
+    tl.fromTo("#c02-k0w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 13.76);
+    tl.fromTo("#c02-k0", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 13.76);
+    tl.fromTo("#c02-k1w", {opacity: 0}, {opacity: 1, duration: 0.45, ease: "power2.out", immediateRender: false}, 34.54);
+    tl.fromTo("#c02-k1", {y: 24, scale: 0.98}, {y: 0, scale: 1, duration: 0.80, ease: "power2.out", immediateRender: false}, 34.54);
+    tl.fromTo("#c02-lab", {opacity: 0, x: -20}, {opacity: 1, x: 0, duration: 0.60, ease: "power2.out", immediateRender: false}, 0.30);
+    tl.fromTo("#c02-lab", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 4.40);
+    tl.fromTo("#c02-scene", {scale: 1.0, x: 0}, {scale: 1.06, x: 30, duration: 63.91, ease: "none", immediateRender: false}, 0.00);
+    tl.fromTo("#c02-fadeIn", {opacity: 1}, {opacity: 0, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 0.00);
+    tl.fromTo("#c02-fadeOut", {opacity: 0}, {opacity: 1, duration: 0.50, ease: "sine.inOut", immediateRender: false}, 63.41);
+    window.__timelines["c02"] = tl;
+  </script>
+</template>
