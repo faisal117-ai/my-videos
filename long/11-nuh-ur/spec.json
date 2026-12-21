@@ -145,6 +145,342 @@
    ],
    "shakes": [],
    "glows": []
+  },
+  {
+   "title": "قوم کا جواب",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 3,
+     "q": "7:61",
+     "w": [
+      6,
+      10
+     ],
+     "en": "but I am a messenger from the Lord of the worlds",
+     "ur": "میں رب العالمین کا رسول ہوں"
+    },
+    {
+     "line": 8,
+     "q": "26:114",
+     "w": [
+      1,
+      4
+     ],
+     "en": "And I am not one to drive away the believers",
+     "ur": "میرا یہ کام نہیں ہے کہ جو ایمان لائیں ان کو میں دھتکار دوں"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/c5.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/c8.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/c10.jpg",
+    "assets/gen/c11.jpg",
+    "assets/gen/c12.jpg",
+    "assets/gen/c13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "ساڑھے نو سو سال",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "29:14",
+     "w": [
+      6,
+      12
+     ],
+     "en": "he remained among them a thousand years minus fifty years",
+     "ur": "وہ پچاس کم ایک ہزار برس اُن کے درمیان رہا"
+    },
+    {
+     "line": 5,
+     "q": "71:7",
+     "w": [
+      6,
+      11
+     ],
+     "en": "they put their fingers in their ears, covered themselves with their garments",
+     "ur": "انہوں نے کانوں میں انگلیاں ٹھونس لیں اور اپنے کپڑوں سے منہ ڈھانک لیے"
+    },
+    {
+     "line": 13,
+     "q": "54:10",
+     "w": [
+      3,
+      5
+     ],
+     "en": "Indeed, I am overpowered, so help",
+     "ur": "میں مغلوب ہو چکا"
+    }
+   ],
+   "photos": [
+    "assets/gen/d0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d2.jpg",
+    "assets/gen/d3.jpg",
+    "assets/gen/d4.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d7.jpg",
+    "assets/gen/d8.jpg",
+    "assets/gen/d9.jpg",
+    "assets/gen/d10.jpg",
+    "assets/gen/d11.jpg",
+    "assets/gen/d12.jpg",
+    "assets/gen/d13.jpg",
+    "assets/gen/d14.jpg",
+    "assets/gen/d15.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "کشتی",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "11:37",
+     "w": [
+      1,
+      4
+     ],
+     "en": "And construct the ship under Our observation and Our inspiration",
+     "ur": "اور ہماری نگرانی میں ہماری وحی کے مطابق ایک کشتی بنانی شروع کر دو"
+    },
+    {
+     "line": 12,
+     "q": "11:41",
+     "w": [
+      4,
+      7
+     ],
+     "en": "in the name of Allah is its course and its anchorage",
+     "ur": "اللہ ہی کے نام سے ہے اس کا چلنا بھی اور اس کا ٹھیرنا بھی"
+    }
+   ],
+   "photos": [
+    "assets/gen/e0.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/e4.jpg",
+    "assets/gen/e5.jpg",
+    "assets/gen/e6.mp4",
+    "assets/gen/e7.jpg",
+    "assets/gen/e8.jpg",
+    "assets/gen/e9.jpg",
+    "assets/gen/e10.jpg",
+    "assets/gen/e11.jpg",
+    "assets/gen/e12.jpg",
+    "assets/gen/e13.jpg",
+    "assets/gen/e14.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "طوفان",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 9,
+     "q": "11:44",
+     "w": [
+      2,
+      6
+     ],
+     "en": "O earth, swallow your water, and O sky, withhold [your rain]",
+     "ur": "اے زمین، اپنا سارا پانی نگل جا اور اے آسمان، رک جا"
+    }
+   ],
+   "photos": [
+    "assets/gen/f0.jpg",
+    "assets/gen/f1.mp4",
+    "assets/gen/f2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/f9.jpg",
+    "assets/gen/f11.jpg",
+    "assets/gen/f10.jpg",
+    "assets/gen/f12.jpg",
+    "assets/gen/f13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "گھر والے کون؟",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "q": "11:46",
+     "w": [
+      7,
+      10
+     ],
+     "en": "indeed, he is [one whose] work was other than righteous",
+     "ur": "وہ تو ایک بگڑا ہوا کام ہے"
+    },
+    {
+     "line": 8,
+     "q": "11:47",
+     "w": [
+      2,
+      12
+     ],
+     "en": "My Lord, I seek refuge in You from asking that of which I have no knowledge",
+     "ur": "اے میرے رب، میں تیری پناہ مانگتا ہوں اِس سے کہ وہ چیز تجھ سے مانگوں جس کا مجھے علم نہیں"
+    },
+    {
+     "line": 12,
+     "q": "17:3",
+     "w": [
+      6,
+      9
+     ],
+     "en": "Indeed, he was a grateful servant",
+     "ur": "نوحؑ ایک شکر گزار بندہ تھا"
+    },
+    {
+     "line": 13,
+     "q": "37:79",
+     "w": [
+      1,
+      5
+     ],
+     "en": "Peace upon Noah among the worlds",
+     "ur": "سلام ہے نوحؑ پر تمام دنیا والوں میں"
+    },
+    {
+     "line": 16,
+     "end": true
+    }
+   ],
+   "photos": [
+    "assets/gen/g0.jpg",
+    "assets/gen/g1.jpg",
+    "assets/gen/g2.jpg",
+    "assets/gen/g3.jpg",
+    "assets/gen/g4.jpg",
+    "assets/gen/g5.jpg",
+    "assets/gen/g6.jpg",
+    "assets/gen/g7.jpg",
+    "assets/gen/g8.jpg",
+    "assets/gen/g9.jpg",
+    "assets/gen/g10.jpg",
+    "assets/gen/g11.jpg",
+    "assets/gen/g12.jpg",
+    "assets/gen/g13.jpg",
+    "assets/gen/g14.jpg",
+    "assets/gen/g15.jpg",
+    "assets/gen/g16.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "shakes": [],
+   "glows": []
   }
  ],
  "sound": [
@@ -158,6 +494,36 @@
    "ch": 1,
    "gain": -16,
    "prompt": "a calm ancient river valley, gentle wind, distant birds and a flowing river, no music",
+   "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -18,
+   "prompt": "inside an ancient stone hall, low murmuring crowd far away, crackling torches, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -18,
+   "prompt": "wind over an empty ancient valley at night, crickets, distant dogs, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -17,
+   "prompt": "wood being sawn and hammered in the open air, wind, distant thunder rolling closer, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -16,
+   "prompt": "a violent storm at sea, torrential rain, roaring waves and thunder, no music",
+   "until_end": true
+  },
+  {
+   "ch": 6,
+   "gain": -20,
+   "prompt": "calm water lapping gently at dawn, soft wind, distant birds, no music",
    "until_end": true
   }
  ]
