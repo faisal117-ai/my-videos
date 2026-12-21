@@ -137,3 +137,4 @@ My rules for the user:
 - 21 Dec 05:50 PKT: user placed sell limit 0.01 @3,708 TP 3,660 (+$48) on an account showing balance $531.41 (not FTM $5,154; Exness was ~$908). SL line not visible in screenshot; 2nd order (TP 3,628) not placed. Flagged: confirm SL 3,740; on $531 one 0.01 order risks $32 (6%), don't add the 2nd.
 - 21 Dec: confirmed: Exness real account, SL 3,740 set on sell limit 0.01 @3,708 TP 3,660 (risk $32 / 6% of $531). Exness balance now $531.41 (was ~$908).
 - 21 Dec: Exness balance drop $908 → $531.41 was a WITHDRAWAL (user), not losses. Exness sizing now on $531: 0.01 lot max per trade (1% ≈ $5; a 0.01 gold trade with a $30 stop = $30).
+- 21 Dec 09:03 PKT: Williams v1.2 9am panel showed NaN: normal, levels are set when the 09:00 15m bar CLOSES (09:15 PKT). Expected ≈ anchor 3,657 ± 42.4 (yesterday range 84.85): BUY STOP ≈3,700, SELL STOP ≈3,615, SL = anchor. Day so far H 3,690.2 L 3,643.6; Exness sell limit 3,708 not filled.
