@@ -141,3 +141,5 @@ My rules for the user:
 - 21 Dec: HARRY SHARP strategy tested on gold 2019–Nov 2026 (run once): A) D+4H candle-colour session bias FAIL (1,972 sessions, −$0.19/trade, 3/8 years); B) full mechanical entry FAIL (344 trades, 45% win at 1:1 not 70%, −0.16R, −$407 at 0.01 lot, worse than random). Not used.
 - 21 Dec WILLY (paper, FX_IDC 15m via Willy Lite): range 02–09 PKT 3,643.61–3,690.21; SELL triggered 13:15 PKT at 3,643.61, SL 3,680.05 (1%) never hit; time exit 22:00 PKT ≈3,626.82 → +$16.8 at 0.01 lot. Day low 3,612.45 (tested Dec low 3,613). Exness sell limit 3,708 never filled: delete before 03:00 PKT.
 - 21 Dec: user did NOT trade FTM today (choppy). FTM balance unchanged $5,154.60. Willy paper SELL +$16.8 (0.01) logged as a missed signal for forward tracking.
+- 21 Dec end: Exness balance $645.89 (was $531.41 this morning, +$114.48; sell limit 3,708 never filled, so a deposit or another trade: asked). FTM no trade, $5,154.60.
+- 21 Dec: Exness LONG from 3,612 (buy zone 3,613–3,625, at the Dec low; day low 3,612.45) → +$114.48. Max price after entry ≈3,635.8, so lot was ≥0.05 (above the 0.01 Exness rule on $531). Exit/lot asked. Sell limit 3,708 deleted.
