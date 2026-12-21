@@ -136,3 +136,4 @@ My rules for the user:
 - 21 Dec ~05:35 PKT: user asked about selling now (3,685). Advised: not at 3,685 (SL 3,740 = $110 at 0.02 > daily stop; tight SL sits inside the zone). Sell at 3,705–3,710: SL 3,740 (−$64 at 0.02), TP1 3,660 (+$96), TP2 3,628. Prefer a 15m rejection; a limit order is OK if away, max 1 attempt.
 - 21 Dec 05:50 PKT: user placed sell limit 0.01 @3,708 TP 3,660 (+$48) on an account showing balance $531.41 (not FTM $5,154; Exness was ~$908). SL line not visible in screenshot; 2nd order (TP 3,628) not placed. Flagged: confirm SL 3,740; on $531 one 0.01 order risks $32 (6%), don't add the 2nd.
 - 21 Dec: confirmed: Exness real account, SL 3,740 set on sell limit 0.01 @3,708 TP 3,660 (risk $32 / 6% of $531). Exness balance now $531.41 (was ~$908).
+- 21 Dec: Exness balance drop $908 → $531.41 was a WITHDRAWAL (user), not losses. Exness sizing now on $531: 0.01 lot max per trade (1% ≈ $5; a 0.01 gold trade with a $30 stop = $30).
