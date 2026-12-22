@@ -157,3 +157,4 @@ My rules for the user:
 - 22 Dec ~21:05 PKT: user closed HALF (0.01) of FTM sell 3,610.73 at ≈3,603.7 (≈+$7, exact close price not given); rest 0.01 held with SL at breakeven 3,610.73, targets 3,595/3,585.
 - 22 Dec ~21:06 PKT correction: half NOT closed (user couldn't do a partial close on the app); full 0.02 still open, SL breakeven 3,610.73. Sent MT5 iOS partial-close steps.
 - 22 Dec 21:06 PKT: user leaves full FTM sell 0.02 @ 3,610.73 with SL breakeven 3,610.73 and TP 3,595 (= +$31.5 auto). Live profit at 21:05 $15.56 (ask 3,602.95). Ticket #31573132.
+- 22 Dec ~21:14 PKT: user trailed FTM sell SL 3,610.73 → 3,606 (locks ≈ +$9.5); TP 3,595 kept (user asked about 3,585 and 3,600 SL; advised keep 3,595 and 3,606).
