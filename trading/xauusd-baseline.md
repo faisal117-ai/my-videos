@@ -155,3 +155,4 @@ My rules for the user:
 - 22 Dec 20:56 PKT: 5m 20:50 C 3,602.2 broke the 3,604 floor (user's double bottom failing); ≈3,601.2, FTM sell 3,610.73 ≈ +$19. Advised: SL 3,624 → 3,616 now (above neckline), BE 3,610.73 at 3,600; TP1 3,595.
 - 22 Dec 21:03 PKT: user moved FTM sell SL to breakeven 3,610.73 (after 3,600.36 test). Risk-free; TP1 3,595 half, TP2 3,585.
 - 22 Dec ~21:05 PKT: user closed HALF (0.01) of FTM sell 3,610.73 at ≈3,603.7 (≈+$7, exact close price not given); rest 0.01 held with SL at breakeven 3,610.73, targets 3,595/3,585.
+- 22 Dec ~21:06 PKT correction: half NOT closed (user couldn't do a partial close on the app); full 0.02 still open, SL breakeven 3,610.73. Sent MT5 iOS partial-close steps.
