@@ -36,6 +36,7 @@ Hazrat Yunus AS ka waqia full movie Urdu/Hindi: Quran se machli ke pet ka waqia,
 hazrat yunus ka waqia, hazrat yunus story in urdu, hazrat yunus story in hindi, dua e yunus, ayat e karima, machli ke pet mein, prophet yunus full movie, qasas ul anbiya urdu, anbiya ke waqiat, full movie in urdu, हज़रत यूनुस, यूनुस अलैहिस्सलाम, haq stories
 
 ## Upload
+DONE 21 Dec: https://youtu.be/jIlv34zF6tA (scheduled 26 Dec 14:00Z, ur, AI flag, thumbnail, playlist ur; live check trig_012uvgvxDDFN1dWuGMA1RedX at 14:10Z)
 Self-upload via tools/yt_studio.py (rule 33): lang ur, private + publishAt 2026-12-26T14:00:00Z, AI flag via PUT, thumbnail, playlist ur (PLE4_WrFOWFso). Category 27 (Education). Only after the user approves the finished film.
 
 ## First comment (pin)
