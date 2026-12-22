@@ -705,3 +705,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 22 Dec 08:10Z: Short 92 1MUhdLnrybg public at 13:00 PKT, lang en, added to hsh.
 - 22 Dec 08:23Z daily watch: 323 subs; same picture as the drop analysis this morning (data/stats/analysis-2026-12-22.md); nothing new to send.
 - 22 Dec 11:10Z: Short 93 ExfuOLxdEhQ public at 16:00 PKT, lang en, added to csh.
+- 22 Dec 15:47Z follow-up: Ghazwat ueSaIGwFXow public, added to ur playlist; channel description updated (Badr+Uhud published; Coming soon = Yunus Sat 26 / Nuh Sun 27; two Urdu films each weekend). 23 Dec Shorts UfyBTxik9ec 08:00Z + 103FUTJQFck 11:00Z self-scheduled; no Metricool posts scheduled for 23 Dec.
