@@ -703,3 +703,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 21 Dec: user approved Yunus UR film → uploaded jIlv34zF6tA, private + publishAt 2026-12-26T14:00Z, lang ur, AI flag, thumbnail, playlist ur. Live check trig_012uvgvxDDFN1dWuGMA1RedX at 14:10Z. Weekend set: Sat Yunus, Sun Nuh (2Ti7gNNC2iM).
 - 22 Dec: user reported views/subs stopped. Analysis in data/stats/analysis-2026-12-22.md: no setting fault; drop = Shorts feed (37-45 s Shorts 12-19 Dec, two same-audience Shorts a day, 10:00 slot); scheduled Shorts already 31-36 s at 13:00/16:00. Asked the user for Studio stayed-to-watch + any notices.
 - 22 Dec 08:10Z: Short 92 1MUhdLnrybg public at 13:00 PKT, lang en, added to hsh.
+- 22 Dec 08:23Z daily watch: 323 subs; same picture as the drop analysis this morning (data/stats/analysis-2026-12-22.md); nothing new to send.
