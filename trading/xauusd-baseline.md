@@ -166,3 +166,4 @@ My rules for the user:
 - 22 Dec 01:31 PKT (23 Dec): set up hourly signals: scheduled task trig_01BWY9SCuCRPV1AxuzMmUznS, 13:01–22:01 PKT Mon–Fri, push + chat + log each 1H close.
 - Hourly signals extended to the Asian session: 05:01–22:01 PKT weekdays (Willy levels at 09:01).
 - 23 Dec 01:35 PKT: user asked for 5m candle-close reports from 18:00 PKT (PCE day). Chain starts 18:06 PKT via send_later (trig_01UvKRyiEd81kZ6FWpK1Sg4N), every 5 min to 21:56; the hourly task covers :01. Recurring 5-min schedules are refused (1 h minimum), so it is a self-rescheduling chain for today.
+- 5m evening reports made daily: trig_01AuFinoL2NW8bjwZs5A8w47 starts the chain 18:06 PKT Mon–Fri (one-off trig_01UvKRyiEd81kZ6FWpK1Sg4N deleted to avoid duplicates).
