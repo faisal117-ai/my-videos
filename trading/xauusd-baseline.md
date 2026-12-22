@@ -167,3 +167,4 @@ My rules for the user:
 - Hourly signals extended to the Asian session: 05:01–22:01 PKT weekdays (Willy levels at 09:01).
 - 23 Dec 01:35 PKT: user asked for 5m candle-close reports from 18:00 PKT (PCE day). Chain starts 18:06 PKT via send_later (trig_01UvKRyiEd81kZ6FWpK1Sg4N), every 5 min to 21:56; the hourly task covers :01. Recurring 5-min schedules are refused (1 h minimum), so it is a self-rescheduling chain for today.
 - 5m evening reports made daily: trig_01AuFinoL2NW8bjwZs5A8w47 starts the chain 18:06 PKT Mon–Fri (one-off trig_01UvKRyiEd81kZ6FWpK1Sg4N deleted to avoid duplicates).
+- 23 Dec ~01:40 PKT: user says they are trading Exness with discipline. Will check against the 22 Dec statement (lots, trade count, SL use, hedging).
