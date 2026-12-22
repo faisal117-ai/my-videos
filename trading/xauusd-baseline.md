@@ -153,3 +153,4 @@ My rules for the user:
 - 22 Dec ~20:22 PKT: user TOOK setup E on FTM, SELL 0.02 (entry/SL to confirm; plan SL 3,616 tight or 3,624, TP 3,595/3,585). Price ≈3,611 at entry time.
 - 22 Dec 20:23 PKT: FTM setup E SELL 0.02 @ 3,610.73, SL 3,624 (−$26.54), TP1 3,595 (+$31.46, half), TP2 3,585 (+$51.46). Worst day = +9.46 − 26.54 = −$17.08.
 - 22 Dec 20:56 PKT: 5m 20:50 C 3,602.2 broke the 3,604 floor (user's double bottom failing); ≈3,601.2, FTM sell 3,610.73 ≈ +$19. Advised: SL 3,624 → 3,616 now (above neckline), BE 3,610.73 at 3,600; TP1 3,595.
+- 22 Dec 21:03 PKT: user moved FTM sell SL to breakeven 3,610.73 (after 3,600.36 test). Risk-free; TP1 3,595 half, TP2 3,585.
