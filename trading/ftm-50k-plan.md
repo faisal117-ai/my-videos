@@ -58,5 +58,6 @@ Answered 24 Dec (FTM AI): daily limit = higher of balance/equity at 5 PM ET minu
 - Risk can grow with the balance, slowly: 0.5% of the CURRENT balance per trade (≈$275 at $55K), only once the balance is above $52,500; the Shield cap (lot × SL ≤ 80% of the Shield limit) still applies. Shield CONFIRMED (FTMate 24 Dec): 1% of the INITIAL balance = $500 forever, it never grows → lot × SL ≤ $400 stays the cap for the life of the account; bigger lots only with a tighter SL. So scaling income = MORE ACCOUNTS, not bigger lots.
 
 ## FTM allocation cap for Pakistan (24 Dec, FTM page)
-- Pakistan citizens/residents: max simulated allocation $50,000 (sentence cut off: per trading program or in total? CONFIRM before 28 Dec). Exceeding = all profits on that account type voided. One FTM login only (same person/IP multiple accounts = termination).
+- Pakistan citizens/residents: max $50,000 PER TRADING PROGRAM (FTMate confirmed 24 Dec); our $5K Nitro + $50K 2-Step Plus is allowed. Exceeding = all profits on that account type voided. One FTM login only (same person/IP multiple accounts = termination).
 - If per program: max ≈ $50K 2-Step Plus + $50K 1-Step Nitro → ≈ $100K at 3% ≈ $2,700/month (not $5,000). If $50K in total: the $5K + $50K = $55K is over the cap → ask Support what to do (likely let the $5K finish or close it).
+- Scaling path (after passing + payouts): 2-Step Plus $50K (have) + 1-Step Nitro up to $50K + possibly Instant programs $50K each → $100K–150K+ at 3% ≈ $2,700–4,000/month; $5,000/month needs ~$185K funded.
