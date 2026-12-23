@@ -56,3 +56,7 @@ Answered 24 Dec (FTM AI): daily limit = higher of balance/equity at 5 PM ET minu
 - The way to $5,000 is MORE CAPITAL, not bigger risk: about $150K–200K funded at 3% a month (90% split) ≈ $4,000–5,400.
 - Path: pass P1 + P2 (≈2–3 months) → funded month 1 at 3–4% → use payouts to buy a 2nd (and 3rd) account, or FTM scaling if offered → $150–200K funded ≈ 6–9 months.
 - Risk can grow with the balance, slowly: 0.5% of the CURRENT balance per trade (≈$275 at $55K), only once the balance is above $52,500; the Shield cap (lot × SL ≤ 80% of the Shield limit) still applies. Shield CONFIRMED (FTMate 24 Dec): 1% of the INITIAL balance = $500 forever, it never grows → lot × SL ≤ $400 stays the cap for the life of the account; bigger lots only with a tighter SL. So scaling income = MORE ACCOUNTS, not bigger lots.
+
+## FTM allocation cap for Pakistan (24 Dec, FTM page)
+- Pakistan citizens/residents: max simulated allocation $50,000 (sentence cut off: per trading program or in total? CONFIRM before 28 Dec). Exceeding = all profits on that account type voided. One FTM login only (same person/IP multiple accounts = termination).
+- If per program: max ≈ $50K 2-Step Plus + $50K 1-Step Nitro → ≈ $100K at 3% ≈ $2,700/month (not $5,000). If $50K in total: the $5K + $50K = $55K is over the cap → ask Support what to do (likely let the $5K finish or close it).
