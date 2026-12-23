@@ -709,3 +709,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 23 Dec 04:00Z: channel trailer set to Isa UR i8tq7feBZ9I (PUT response confirms; GET doesn't return the field). Note: the 22 Dec description write left out unsubscribedTrailer and may have cleared the Ease trailer overnight; fixed by this write. Always send the trailer with any brandingSettings write. Restore to wSX3fbkqLwo on 28 Dec (trig_018FB2mxqp5ZGVLC3EJcwLPX).
 - 23 Dec 08:10Z: Short 94 UfyBTxik9ec public at 13:00 PKT, lang en, hsh.
 - 23 Dec 08:23Z daily watch: subs 327 (+4, best day since 19 Dec), views +391; both 22 Dec Shorts pushed (Camel 191, Far End 138, likes 14-15 %): first sign the fixes work. Nothing new to send; judge on 25 Dec.
+- 23 Dec 11:10Z: Short 95 103FUTJQFck public at 16:00 PKT, lang en, csh. Language-fixed Shorts on day 4: Umm Salamah 9→25, Animals 43→46, Tahajjud 72→78 (the fix did not revive them). Talut (13:00) 60 views in 3 h.
