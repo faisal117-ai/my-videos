@@ -8,7 +8,7 @@ Read this before every session. The plan is written so that ONE bad trade can ne
 | Phase 1 target | +8% = **$4,000** (balance $54,000) |
 | Phase 2 target | +5% = **$2,500** (new $50,000 account) |
 | Overall drawdown | 10% = $5,000, balance based: **never below $45,000** |
-| Daily drawdown | 4% = $2,000 (ask FTM: balance or equity, reset time) |
+| Daily drawdown | 4% = $2,000 below the HIGHER of balance or equity at 5:00 PM ET (= 03:00 PKT reset); breached if balance OR equity touches it (FTM AI, 24 Dec). Floating profit held over 03:00 raises that day's floor |
 | Shield (90% add-on) | ALL open trades together ≤ **−$500 floating** → everything auto-closes. Evaluation: 1st = warning, 2nd = FAIL. Funded: each breach cuts the split (50/50 → 40/60 → 30/70 → 20/80) |
 | Min trading days | 3 per phase (funded: 5) |
 | Consistency | none (evaluation and funded) |
@@ -22,7 +22,7 @@ Read this before every session. The plan is written so that ONE bad trade can ne
 5. **Weekly stop:** −$1,000 → trade only the A+ setup at $125 risk until back above the week's start.
 6. **Drawdown ladder:** balance below $48,500 → risk $125 until back above $50,000.
 7. Minimum R:R 1:2 (TP1 at 1:1 to close half + SL to entry is fine).
-8. **No trades** 15 min before → 15 min after high-impact news (CPI, NFP, FOMC, PCE, Fed speakers); none 02:00–04:00 PKT (rollover spreads); none on 24 Dec (Christmas Eve), 25 Dec (closed), 31 Dec–1 Jan.
+8. **No trades** 15 min before → 15 min after high-impact news (CPI, NFP, FOMC, PCE, Fed speakers); none 02:00–04:00 PKT (rollover spreads); be FLAT before 03:00 PKT (the daily floor resets on the higher of balance/equity, so a floating profit held over the reset can be given back into a breach); none on 24 Dec (Christmas Eve), 25 Dec (closed), 31 Dec–1 Jan.
 9. **Check the account number + balance at the top of MT5 before every order** ($5K = 374855, 0.02 lot; $50K = 0.12–0.20 lot).
 10. No trade from boredom: only a setup from the list below, with its trigger.
 
@@ -43,7 +43,7 @@ There is no rush: no time limit was shown (ask FTM to confirm). Speed comes only
 4. Friday: week review (P/L, rule breaks, best/worst setup).
 
 ## Questions for FTM chat (still open)
-Daily drawdown basis (balance/equity) and reset time; time limit per phase; news, weekend holding and EA rules; max lot; fee refund with the first payout.
+Answered 24 Dec (FTM AI): daily limit = higher of balance/equity at 5 PM ET minus $2,000. Time limit and max lot: the AI had no information (none stated; confirm with human support); our own cap stays 0.20 lot. Still open: news, weekend holding and EA rules; fee refund with the first payout.
 
 ## Progress
 | Date | Trades | Day P/L | Balance | Notes |
