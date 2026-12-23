@@ -50,3 +50,9 @@ Answered 24 Dec (FTM AI): daily limit = higher of balance/equity at 5 PM ET minu
 | Date | Trades | Day P/L | Balance | Notes |
 |---|---|---|---|---|
 | 24 Dec | 0 | 0 | 50,000.00 | account added to MT5; first trades Mon 28 Dec (26–27 Dec = weekend) |
+
+## Goal: $5,000 a month (user, 24 Dec)
+- On ONE $50K account, $5,000 net (90% split) = $5,556 gross = **11% a month**. Too much: it means ~$500+ risk per trade, and a normal losing streak (6–8 losses) reaches the $45,000 floor. Good traders make 2–5% a month.
+- The way to $5,000 is MORE CAPITAL, not bigger risk: about $150K–200K funded at 3% a month (90% split) ≈ $4,000–5,400.
+- Path: pass P1 + P2 (≈2–3 months) → funded month 1 at 3–4% → use payouts to buy a 2nd (and 3rd) account, or FTM scaling if offered → $150–200K funded ≈ 6–9 months.
+- Risk can grow with the balance, slowly: 0.5% of the CURRENT balance per trade (≈$275 at $55K), only once the balance is above $52,500; the Shield cap (lot × SL ≤ 80% of the Shield limit) still applies. Ask FTMate: is the Shield 1% of the INITIAL or the CURRENT balance?
