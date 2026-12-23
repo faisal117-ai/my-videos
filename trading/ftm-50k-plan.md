@@ -7,7 +7,7 @@ Read this before every session. The plan is written so that ONE bad trade can ne
 |---|---|
 | Phase 1 target | +8% = **$4,000** (balance $54,000) |
 | Phase 2 target | +5% = **$2,500** (new $50,000 account) |
-| Overall drawdown | 10% = $5,000, balance based: **never below $45,000** |
+| Overall drawdown | 10% = $5,000, STATIC at 10% of the initial balance (FTMate 24 Dec): **never below $45,000**, does not trail up; post-withdrawal floor: ask FTM Support |
 | Daily drawdown | 4% = $2,000 below the HIGHER of balance or equity at 5:00 PM ET (= 03:00 PKT reset); breached if balance OR equity touches it (FTM AI, 24 Dec). Floating profit held over 03:00 raises that day's floor; FTM Example 3: balance 101k / equity 106k at reset → floor 102k → balance already below = IMMEDIATE breach. On $50K: an open profit > $2,000 at 03:00 PKT = instant fail |
 | Shield (90% add-on) | ALL open trades together ≤ **−$500 floating** → everything auto-closes. Evaluation: 1st = warning, 2nd = FAIL. Funded: each breach cuts the split (50/50 → 40/60 → 30/70 → 20/80) |
 | Min trading days | 3 per phase (funded: 5) |
