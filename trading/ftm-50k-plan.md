@@ -23,7 +23,7 @@ Read this before every session. The plan is written so that ONE bad trade can ne
 6. **Drawdown ladder:** balance below $48,500 → risk $125 until back above $50,000.
 7. Minimum R:R 1:2 (TP1 at 1:1 to close half + SL to entry is fine).
 8. **No trades** 15 min before → 15 min after high-impact news (CPI, NFP, FOMC, PCE, Fed speakers); none 02:00–04:00 PKT (rollover spreads); be FLAT before 03:00 PKT by default (the daily floor resets on the higher of balance/equity). Overnight hold allowed ONLY if: SL already at entry or better (risk-free), open profit under $1,000 at the reset, not on Friday (weekend gap), no big news next morning; none on 24 Dec (Christmas Eve), 25 Dec (closed), 31 Dec–1 Jan.
-9. **Check the account number + balance at the top of MT5 before every order** ($5K = 374855, 0.02 lot; $50K = 0.12–0.20 lot).
+9. **Check the account number + balance at the top of MT5 before every order** ($5K = 374855, 0.02 lot; $50K = 398365, 0.12–0.20 lot).
 10. No trade from boredom: only a setup from the list below, with its trigger.
 11. A daily/4H reversal pattern at a key level (pin bar, hammer, double bottom/top) cancels trades against it until its extreme breaks; trend vs fresh reversal conflict = NO TRADE (24 Dec lesson).
 
