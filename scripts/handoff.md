@@ -707,3 +707,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 22 Dec 11:10Z: Short 93 ExfuOLxdEhQ public at 16:00 PKT, lang en, added to csh.
 - 22 Dec 15:47Z follow-up: Ghazwat ueSaIGwFXow public, added to ur playlist; channel description updated (Badr+Uhud published; Coming soon = Yunus Sat 26 / Nuh Sun 27; two Urdu films each weekend). 23 Dec Shorts UfyBTxik9ec 08:00Z + 103FUTJQFck 11:00Z self-scheduled; no Metricool posts scheduled for 23 Dec.
 - 23 Dec 04:00Z: channel trailer set to Isa UR i8tq7feBZ9I (PUT response confirms; GET doesn't return the field). Note: the 22 Dec description write left out unsubscribedTrailer and may have cleared the Ease trailer overnight; fixed by this write. Always send the trailer with any brandingSettings write. Restore to wSX3fbkqLwo on 28 Dec (trig_018FB2mxqp5ZGVLC3EJcwLPX).
+- 23 Dec 08:10Z: Short 94 UfyBTxik9ec public at 13:00 PKT, lang en, hsh.
