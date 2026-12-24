@@ -7,7 +7,7 @@ Read this before every session. The plan is written so that ONE bad trade can ne
 |---|---|
 | Phase 1 target | +8% = **$4,000** (balance $54,000) |
 | Phase 2 target | +5% = **$2,500** (new $50,000 account) |
-| Overall drawdown | 10% = $5,000, balance based: **never below $45,000** |
+| Overall drawdown | 10% = $5,000, STATIC at 10% of the initial balance (FTMate 24 Dec): **never below $45,000**, does not trail up; post-withdrawal floor: ask FTM Support |
 | Daily drawdown | 4% = $2,000 below the HIGHER of balance or equity at 5:00 PM ET (= 03:00 PKT reset); breached if balance OR equity touches it (FTM AI, 24 Dec). Floating profit held over 03:00 raises that day's floor; FTM Example 3: balance 101k / equity 106k at reset → floor 102k → balance already below = IMMEDIATE breach. On $50K: an open profit > $2,000 at 03:00 PKT = instant fail |
 | Shield (90% add-on) | ALL open trades together ≤ **−$500 floating** → everything auto-closes. Evaluation: 1st = warning, 2nd = FAIL. Funded: each breach cuts the split (50/50 → 40/60 → 30/70 → 20/80) |
 | Min trading days | 3 per phase (funded: 5) |
@@ -23,7 +23,7 @@ Read this before every session. The plan is written so that ONE bad trade can ne
 6. **Drawdown ladder:** balance below $48,500 → risk $125 until back above $50,000.
 7. Minimum R:R 1:2 (TP1 at 1:1 to close half + SL to entry is fine).
 8. **No trades** 15 min before → 15 min after high-impact news (CPI, NFP, FOMC, PCE, Fed speakers); none 02:00–04:00 PKT (rollover spreads); be FLAT before 03:00 PKT by default (the daily floor resets on the higher of balance/equity). Overnight hold allowed ONLY if: SL already at entry or better (risk-free), open profit under $1,000 at the reset, not on Friday (weekend gap), no big news next morning; none on 24 Dec (Christmas Eve), 25 Dec (closed), 31 Dec–1 Jan.
-9. **Check the account number + balance at the top of MT5 before every order** ($5K = 374855, 0.02 lot; $50K = 0.12–0.20 lot).
+9. **Check the account number + balance at the top of MT5 before every order** ($5K = 374855, 0.02 lot; $50K = 398365, 0.12–0.20 lot).
 10. No trade from boredom: only a setup from the list below, with its trigger.
 11. A daily/4H reversal pattern at a key level (pin bar, hammer, double bottom/top) cancels trades against it until its extreme breaks; trend vs fresh reversal conflict = NO TRADE (24 Dec lesson).
 
@@ -50,3 +50,14 @@ Answered 24 Dec (FTM AI): daily limit = higher of balance/equity at 5 PM ET minu
 | Date | Trades | Day P/L | Balance | Notes |
 |---|---|---|---|---|
 | 24 Dec | 0 | 0 | 50,000.00 | account added to MT5; first trades Mon 28 Dec (26–27 Dec = weekend) |
+
+## Goal: $5,000 a month (user, 24 Dec)
+- On ONE $50K account, $5,000 net (90% split) = $5,556 gross = **11% a month**. Too much: it means ~$500+ risk per trade, and a normal losing streak (6–8 losses) reaches the $45,000 floor. Good traders make 2–5% a month.
+- The way to $5,000 is MORE CAPITAL, not bigger risk: about $150K–200K funded at 3% a month (90% split) ≈ $4,000–5,400.
+- Path: pass P1 + P2 (≈2–3 months) → funded month 1 at 3–4% → use payouts to buy a 2nd (and 3rd) account, or FTM scaling if offered → $150–200K funded ≈ 6–9 months.
+- Risk can grow with the balance, slowly: 0.5% of the CURRENT balance per trade (≈$275 at $55K), only once the balance is above $52,500; the Shield cap (lot × SL ≤ 80% of the Shield limit) still applies. Shield CONFIRMED (FTMate 24 Dec): 1% of the INITIAL balance = $500 forever, it never grows → lot × SL ≤ $400 stays the cap for the life of the account; bigger lots only with a tighter SL. So scaling income = MORE ACCOUNTS, not bigger lots.
+
+## FTM allocation cap for Pakistan (24 Dec, FTM page)
+- Pakistan citizens/residents: max $50,000 PER TRADING PROGRAM (FTMate confirmed 24 Dec); our $5K Nitro + $50K 2-Step Plus is allowed. Exceeding = all profits on that account type voided. One FTM login only (same person/IP multiple accounts = termination).
+- If per program: max ≈ $50K 2-Step Plus + $50K 1-Step Nitro → ≈ $100K at 3% ≈ $2,700/month (not $5,000). If $50K in total: the $5K + $50K = $55K is over the cap → ask Support what to do (likely let the $5K finish or close it).
+- Scaling path (after passing + payouts): 2-Step Plus $50K (have) + 1-Step Nitro up to $50K + possibly Instant programs $50K each → $100K–150K+ at 3% ≈ $2,700–4,000/month; $5,000/month needs ~$185K funded.
