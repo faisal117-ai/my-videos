@@ -270,3 +270,4 @@ My rules for the user:
 - 24 Dec 11:08 PKT RULE (user: 'With ongoing trade check after every 5 minutes'): 5-min in-trade chain started for Willy (from 11:11, skips :01), replaces the :31 checks; chat line each check, push only on action.
 - 24 Dec 11:26 PKT WILLY ACTION: gold hit 3,661.8 (now 3,660.6) → MOVE SL TO ENTRY 3,638 ($5K 0.01, open ≈ +$22). Next R 3,690 (weekly LH); S 3,652–3,654.
 - 24 Dec 11:30 PKT USER: Willy is 0.02 lot (not the signalled 0.01), open +$42 (entry ≈ 3,639). Flagged: Willy lot on the $5K = 0.01; original risk at SL 3,600.52 was ~$77 (within limits). Now SL to entry 3,639 → risk zero. $2 per $1 move; $5K day cap +$150 ≈ 3,714.
+- 24 Dec 11:32 PKT USER: Willy entry 3,636.48 (0.02); SL moved to entry 3,636.48 → risk-free. Day cap +$150 ≈ 3,711.5.
