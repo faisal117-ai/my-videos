@@ -287,3 +287,4 @@ My rules for the user:
 - 24 Dec 18:19 PKT USER CONFIRMED: Willy 0.01 closed at entry 3,636.48 (breakeven). Final 24 Dec on the $5K 374855: +$18.63 (partial 0.01 at 3,655.11 + 0.01 at BE), balance ≈ $5,153.45. Flat; no more trades today; $50K first trades Mon 28 Dec.
 - 24 Dec 19:01 PKT HOURLY: 1H 18–19 closed 3,643.8 (O 3,638.8 H 3,649.2 L 3,635.9) = bullish hammer (stop sweep), but 19:00 bar already back to 3,637.5. Range 3,636–3,649, holiday chop. NO TRADE; user flat (+$18.63 day), said stop for today.
 - 24 Dec 20:01 PKT HOURLY: 1H 19–20 closed 3,640.7 (O 3,643.8 H 3,644.0 L 3,631.1) = long lower wick, dip to 3,631 bought back. Range 3,631–3,649, holiday chop. NO TRADE; user flat (+$18.63 day).
+- 24 Dec 21:01 PKT HOURLY: 1H 20–21 closed 3,634.6 (O 3,640.8 H 3,648.9 L 3,632.1) = bearish, long upper wick (rejected 3,649 again); now 3,632.2 near the 3,631 low. Range 3,631–3,649 still; holiday close approaching. NO TRADE; user flat (+$18.63 day).
