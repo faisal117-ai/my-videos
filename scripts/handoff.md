@@ -711,3 +711,5 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 23 Dec 08:23Z daily watch: subs 327 (+4, best day since 19 Dec), views +391; both 22 Dec Shorts pushed (Camel 191, Far End 138, likes 14-15 %): first sign the fixes work. Nothing new to send; judge on 25 Dec.
 - 23 Dec 11:10Z: Short 95 103FUTJQFck public at 16:00 PKT, lang en, csh. Language-fixed Shorts on day 4: Umm Salamah 9→25, Animals 43→46, Tahajjud 72→78 (the fix did not revive them). Talut (13:00) 60 views in 3 h.
 - 23 Dec 15:47Z follow-up: no film today; Talut 157, Servant 310 views (Servant best Short since 18 Dec). 24 Dec Shorts bz8yt4XR3fM 08:00Z + 7MS9GFvWTZg 11:00Z scheduled; no Metricool posts.
+- 24 Dec 08:10Z: Short 96 bz8yt4XR3fM public at 13:00 PKT, lang en, hsh.
+- 24 Dec 08:23Z daily watch: see channel_watch output; recovery continuing (Servant 435, Talut 225). Nothing new to act on.
