@@ -714,3 +714,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 24 Dec 08:10Z: Short 96 bz8yt4XR3fM public at 13:00 PKT, lang en, hsh.
 - 24 Dec 08:23Z daily watch: see channel_watch output; recovery continuing (Servant 435, Talut 225). Nothing new to act on.
 - 24 Dec 11:10Z: Short 97 7MS9GFvWTZg public at 16:00 PKT, lang en, csh.
+- 24 Dec 15:47Z follow-up: no film today; 'Ad 60 (API) / 72 (Studio), Niyyah 321. 25 Dec Shorts PRNYEzJUj2g 08:00Z + Sb1Cw_W6P_s 11:00Z scheduled; no Metricool posts.
