@@ -713,3 +713,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 23 Dec 15:47Z follow-up: no film today; Talut 157, Servant 310 views (Servant best Short since 18 Dec). 24 Dec Shorts bz8yt4XR3fM 08:00Z + 7MS9GFvWTZg 11:00Z scheduled; no Metricool posts.
 - 24 Dec 08:10Z: Short 96 bz8yt4XR3fM public at 13:00 PKT, lang en, hsh.
 - 24 Dec 08:23Z daily watch: see channel_watch output; recovery continuing (Servant 435, Talut 225). Nothing new to act on.
+- 24 Dec 11:10Z: Short 97 7MS9GFvWTZg public at 16:00 PKT, lang en, csh.
