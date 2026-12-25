@@ -723,3 +723,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 25 Dec (user 'Yes please'): rule 35 (no refs in titles; mystery-question story titles) in CLAUDE.md. Shorts 104–115 defs written (shorts/defs, plan shorts/week-28dec-2jan.md); building.
 - 25 Dec: Shorts 104–115 built (30–37 s), 6 Kling clips (frames clean), 5 pictures replaced (people in 113, red glasses in 107). Arabic STT: 11/12 YES; 111's تَسْقُطُ failed 4 takes → card shown, voice says 'Allah says in the Quran:'. Descriptions: shorts/desc/week-28dec-2jan.json. Rendering.
 - 25 Dec: Shorts 104–115 rendered + mixed (-14.2..-14.5 LUFS, 30.5–37.1 s), frames checked; 106 hook 'ONE rock' (the 1 read as I); 113 s7 / 114 s3 replaced (a lone man / an ox-cart). Sent to user with scorecards.
+- 25 Dec 20:47 follow-up: 98 PRNYEzJUj2g + 99 Sb1Cw_W6P_s public, lang en, in psh/csh; no film today; Sat 100/101 scheduled. Checklist same as 16:10.
