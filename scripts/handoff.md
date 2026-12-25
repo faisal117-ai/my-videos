@@ -718,3 +718,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 24 Dec: playlist audit (user asked): every public video is in a playlist except old JUe6q_1TUuo (Salahuddin, Apr, flagged 1 Dec); added Ghazwat ueSaIGwFXow to Seerah playlist too. Nuh/Yunus already in ur (private until live).
 - 25 Dec 08:10Z: Short 98 PRNYEzJUj2g public at 13:00 PKT, lang en, psh.
 - 25 Dec FRIDAY watch + weekly summary: subs 341 (+18 in 3 days; 22-24 Dec +4/+9/+5 vs +1/day 20-21 Dec); views +391/+754/+726 a day. Winners: 16:00 comfort Shorts (Servant 455, Niyyah 510 in a day, likes 15-19 %); 13:00 stories 100-225. Long-form 30 d ≈ 44 h (Qasas UR 24 h); films get little traffic (Uhud UR 8 views). OPEN: no Shorts scheduled after 27 Dec; next weekend films (Adam AS Sat 2 Jan, Waqia e Meraj Sun 3 Jan) not started. Asked user OK for both + Studio screenshots.
+- 25 Dec 11:10Z: Short 99 Sb1Cw_W6P_s public at 16:00 PKT, lang en, csh.
