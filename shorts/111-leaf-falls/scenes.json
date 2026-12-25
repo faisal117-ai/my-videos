@@ -1,0 +1,17 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A single golden autumn leaf falling in mid-air in a quiet forest, sunbeams behind it, sharp focus, magical.",
+  "s2": "Close-up of an ordinary middle-aged man's tired face at night lit by a phone screen, eyes wet, emotional.",
+  "s3": "Thousands of autumn leaves drifting down in a forest, golden light.",
+  "s4": "One leaf landing gently on still water, ripples spreading.",
+  "s5": "A seed sprouting in dark soil, cross-section view, a tiny glow around it.",
+  "s6": "A forest path at sunrise covered in golden leaves, light pouring through the trees."
+ },
+ "face_keys": [
+  "s2"
+ ],
+ "aspect": "9:16"
+}

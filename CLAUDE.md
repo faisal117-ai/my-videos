@@ -126,6 +126,7 @@ Every new rule the user gives goes into THIS file the same turn (not only into s
    slots became comfort/unseen (rule 6): two same-audience Shorts a day, and YouTube pushes only one (15 Dec 697/51, 17 Dec 467/38, 18 Dec
    379/33; before 14 Dec the 10:00 story + 16:00 comfort pair reached different viewers). Fix at the review: the two daily slots must target
    DIFFERENT audiences (or test one Short a day).
+35. SHORT TITLES (user, 25 Dec: "Yes please", after the 68-Short analysis in data/stats/shorts-analysis-2026-12-25.txt): (a) NO verse/hadith references in titles (median 270 views with a ref vs 646 without); the ref stays on screen and in the description; (b) STORY Shorts get MYSTERY-QUESTION titles again ("Why Did He Leave the Biggest Idol Standing?" 868, "A tiny insect exposed what the jinn never knew" 1,005) instead of bare story names (rule 20a; "Habil and Qabil" 28, "The She-Camel of Thamud" 265). Supersedes 20(a).
 21. NEVER REPEAT A TOPIC (user, 30 Nov): before planning, list every posted Short/video (yt-dlp --flat-playlist on our
    /shorts and /videos) and drop any story or theme already covered.
 

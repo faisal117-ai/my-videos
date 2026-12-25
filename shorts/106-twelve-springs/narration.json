@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "One rock. Twelve springs. And no tribe fought.",
+  "In the desert, Musa, alayhis salaam, prayed for water.",
+  "Allah said: Strike the stone with your staff.",
+  "فَانْفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا",
+  "Twelve springs gushed out, and every people knew its own drinking place.",
+  "Why twelve? Twelve tribes, each with its own.",
+  "Eat and drink from Allah's provision. Watch the full movie, link below."
+ ]
+}

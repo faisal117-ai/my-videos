@@ -1,0 +1,99 @@
+{
+ "id": "110-king-dream",
+ "v2": true,
+ "lines": [
+  "A king's nightmare saved a whole land from famine.",
+  "Seven fat cows, eaten by seven lean ones.",
+  "His advisers had no answer. Yusuf, alayhis salaam, explained it from prison.",
+  "Seven years of harvest: store it. Then seven hard years.",
+  "ثُمَّ يَأْتِي مِنْ بَعْدِ ذَٰلِكَ عَامٌ فِيهِ يُغَاثُ النَّاسُ",
+  "Then a year will come in which the people are given rain.",
+  "Plan, and trust Allah. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "A king’s NIGHTMARE saved a whole land.",
+   "ur": "بادشاہ کے ایک خواب نے پورا ملک بچا لیا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "7 fat cows. Eaten by 7 lean.",
+   "ur": "سات موٹی گائیں، سات دبلی کھا گئیں",
+   "ref": "Yusuf 12:43",
+   "size": 96
+  },
+  {
+   "text": "“Mixed-up dreams.”",
+   "ur": "پریشان خواب",
+   "ref": "Yusuf 12:44",
+   "size": 104
+  },
+  {
+   "text": "Store the grain in its ears.",
+   "ur": "غلہ بالیوں ہی میں رہنے دو",
+   "ref": "Yusuf 12:47-48"
+  },
+  {
+   "q": "12:49",
+   "ar_words": [
+    1,
+    9
+   ],
+   "en": "Then will come after that a year in which the people will be given rain",
+   "ref": "Yusuf 12:49",
+   "ur_a": [
+    "اس کے بعد پھر ایک سال",
+    "فریاد رسی کی جائے گی"
+   ]
+  },
+  {
+   "text": "The famine came. The land was ready.",
+   "ur": "قحط آیا، ملک تیار تھا",
+   "size": 96
+  },
+  {
+   "text": "Plan, and trust Allah.",
+   "ur": "تدبیر کرو، اور اللہ پر بھروسہ",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Seven fat healthy cows on a lush green riverbank beside the Nile and seven thin bony cows approaching them under a dark dreamlike sky, surreal, dramatic.",
+   "s2": "Seven green ears of wheat glowing in sunlight beside seven dry withered ears, against a dark background.",
+   "s3": "An ancient Egyptian royal hall with tall columns at night, oil lamps, an empty golden throne.",
+   "s4": "A huge ancient granary full of wheat sheaves stacked to the roof, light through high windows.",
+   "s5": "Cracked dry fields of ancient Egypt under a pale sky, thin dry stalks, dust.",
+   "s6": "Rain falling on green wheat fields along the Nile, grapes on vines nearby, joyful bright light.",
+   "s7": "Golden wheat fields at sunset along the Nile, pyramids far away, calm."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 4,
+ "hum": 4,
+ "clips": {
+  "s1": "The thin cows walk slowly toward the fat cows under the dark sky, grass sways; slow push-in; no people appear."
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A breathtaking night sky full of stars over the domes and minarets of Masjid al-Aqsa in Jerusalem, a soft column of light rising into the heavens, nobody there.",
+  "s2": "Fifty small oil lamps glowing in rows in a dark ancient mosque hall, warm light, nobody there.",
+  "s3": "Looking straight up into a deep night sky: glowing silver clouds stacked in layers like a stairway of light, thousands of stars; only sky fills the picture.",
+  "s4": "A path of light going up and down through layers of night sky, stars swirling.",
+  "s5": "Five lanterns glowing on a prayer niche in a quiet mosque at dawn, nobody there.",
+  "s6": "An empty prayer mat facing a mosque window at sunrise, light pouring in.",
+  "s7": "A city at dawn with minarets, first light, calm, the call to prayer feeling."
+ },
+ "aspect": "9:16"
+}

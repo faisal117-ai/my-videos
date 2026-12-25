@@ -1,0 +1,107 @@
+{
+ "id": "104-magicians",
+ "v2": true,
+ "lines": [
+  "They came to defeat him. They ended in sajdah.",
+  "Pharaoh's best magicians threw their ropes and staffs.",
+  "Musa, alayhis salaam, threw his staff. It swallowed it all.",
+  "They knew: this was no magic.",
+  "فَأُلْقِيَ السَّحَرَةُ سُجَّدًا",
+  "So the magicians fell down in prostration.",
+  "Pharaoh threatened them. They said: You can only decree for this worldly life.",
+  "One moment of truth. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "They came to DEFEAT him. They ended in sajdah.",
+   "ur": "وہ ہرانے آئے تھے، سجدے میں گر گئے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Ropes and staffs… that seemed to move.",
+   "ur": "رسیاں اور لاٹھیاں… جو چلتی نظر آئیں",
+   "ref": "Ta-Ha 20:66"
+  },
+  {
+   "text": "It swallowed everything they made.",
+   "ur": "اس نے ان کا بنایا سب نگل لیا",
+   "ref": "Ta-Ha 20:69"
+  },
+  {
+   "text": "This was NO magic.",
+   "ur": "یہ جادو نہیں تھا",
+   "size": 104
+  },
+  {
+   "q": "20:70",
+   "ar_words": [
+    1,
+    3
+   ],
+   "en": "So the magicians fell down in prostration",
+   "ref": "Ta-Ha 20:70",
+   "ur_a": [
+    "سارے جادوگر",
+    "گرا دیے گئے"
+   ]
+  },
+  {
+   "text": "Pharaoh’s own magicians.",
+   "ur": "فرعون کے اپنے جادوگر",
+   "size": 100
+  },
+  {
+   "text": "“You can only decree for this world.”",
+   "ur": "تُو بس اسی دنیا کی زندگی کا فیصلہ کر سکتا ہے",
+   "ref": "Ta-Ha 20:72",
+   "size": 96
+  },
+  {
+   "text": "One moment of truth.",
+   "ur": "سچ کا ایک لمحہ",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7",
+  "s8"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A vast ancient Egyptian festival ground at bright morning, thousands of ropes and wooden staffs lying on golden sand, a huge crowd far in the distance as tiny dots under banners, pyramids and temple pylons behind.",
+   "s2": "Close view of many ropes and wooden staffs lying across golden sand that seem to ripple like snakes in heat haze, dramatic low sun.",
+   "s3": "A great empty sandy arena where only a few scattered ropes remain, a long trail in the sand, dust settling, bright sky.",
+   "s4": "A golden Egyptian throne hall seen from the entrance, tall painted columns, empty throne, sunlight beams.",
+   "s5": "Golden sand of a desert arena with many deep imprints of foreheads and hands in the sand in rows, soft sunrise light, empty.",
+   "s6": "Abandoned magicians' tools on sand: ropes, staffs, small clay jars, a dropped cloak, long morning shadows.",
+   "s7": "A row of tall palm trunks against a deep blue sky, sunlight through the fronds, quiet and strong.",
+   "s8": "Sunrise over the Nile with pyramids far away, calm golden water."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3,
+  "7": 0.3
+ },
+ "turn": 4,
+ "hum": 4,
+ "clips": {
+  "s1": "Heat haze ripples over the ropes and staffs on the sand, banners flutter in the distance; slow push-in; no people appear in the foreground."
+ }
+}

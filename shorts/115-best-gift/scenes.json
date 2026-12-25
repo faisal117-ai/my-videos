@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A breathtaking heavenly palace of white marble and gold beside rivers of clear water in endless green gardens, soft golden light, nobody there.",
+  "s2": "Endless paradise gardens with fruit trees and flowing rivers under a glowing sky, nobody there.",
+  "s3": "Rivers of milk-white and honey-gold water winding through green hills of a heavenly garden.",
+  "s4": "Brilliant soft light breaking through the clouds over a heavenly garden, rays everywhere.",
+  "s5": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+  "s6": "Golden light covering a peaceful heavenly valley, calm and endless.",
+  "s7": "A sunrise over a calm green garden on earth, dew on the grass, a prayer mat under a tree, nobody there."
+ },
+ "aspect": "9:16"
+}

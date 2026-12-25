@@ -1,0 +1,23 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "They came to defeat him. They ended in sajdah.",
+  "Pharaoh's best magicians threw their ropes and staffs.",
+  "Musa, alayhis salaam, threw his staff. It swallowed it all.",
+  "They knew: this was no magic.",
+  "فَأُلْقِيَ السَّحَرَةُ سُجَّدًا",
+  "So the magicians fell down in prostration.",
+  "Pharaoh threatened them. They said: You can only decree for this worldly life.",
+  "One moment of truth. Watch the full movie, link below."
+ ]
+}

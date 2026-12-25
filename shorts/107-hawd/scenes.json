@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A glowing pool of pure white-blue water in a heavenly landscape, countless sparkling crystal cups around its edge shining like stars, soft golden light, breathtaking.",
+  "s2": "A blazing huge sun low over a vast cracked plain, shimmering heat, harsh orange sky, empty.",
+  "s3": "A vast calm glowing white lake stretching to the horizon in a heavenly green land, soft mist over the water, golden light, empty shore.",
+  "s4": "Close-up of clear crystal cups filled with pure white milky water standing on the bright shore of a shining white lake, star-like sparkles.",
+  "s5": "Clear water pouring from a silver jug into a crystal cup, light glowing through it, dark background.",
+  "s6": "Ripples spreading on luminous white water under a starry sky.",
+  "s7": "A quiet room at night with a prayer mat, a glass of water on a low table, moonlight through the window, nobody there."
+ },
+ "aspect": "9:16"
+}

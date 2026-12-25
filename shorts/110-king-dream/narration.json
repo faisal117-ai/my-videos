@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "A king's nightmare saved a whole land from famine.",
+  "Seven fat cows, eaten by seven lean ones.",
+  "His advisers had no answer. Yusuf, alayhis salaam, explained it from prison.",
+  "Seven years of harvest: store it. Then seven hard years.",
+  "ثُمَّ يَأْتِي مِنْ بَعْدِ ذَٰلِكَ عَامٌ فِيهِ يُغَاثُ النَّاسُ",
+  "Then a year will come in which the people are given rain.",
+  "Plan, and trust Allah. Watch the full movie, link below."
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "113-half-date",
+ "v2": true,
+ "lines": [
+  "Half a date can shield you from the Fire.",
+  "You think your small charity doesn't count. Too little to matter.",
+  "Each of you will stand before Allah, with no interpreter between you, and see the Fire ahead.",
+  "The Prophet, peace be upon him, said:",
+  "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+  "Protect yourselves from the Fire, even with half a date. And if you have nothing, then with a good word.",
+  "Give something small today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "HALF a date can shield you from the Fire.",
+   "ur": "آدھی کھجور آگ سے بچا سکتی ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Too little to matter?",
+   "ur": "بہت کم ہے؟"
+  },
+  {
+   "text": "No interpreter between you and Allah.",
+   "ur": "آپ اور اللہ کے درمیان کوئی ترجمان نہیں",
+   "ref": "Sahih al-Bukhari 6539",
+   "size": 96
+  },
+  {
+   "text": "The Prophet ﷺ said:",
+   "ur": "نبی کریم ﷺ نے فرمایا",
+   "ref": "Sahih al-Bukhari 1417",
+   "size": 104
+  },
+  {
+   "arabic": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+   "translation": "Protect yourselves from the Fire, even with half a date",
+   "ref": "Sahih al-Bukhari 1417"
+  },
+  {
+   "text": "Nothing to give? A good word.",
+   "ur": "کچھ نہ ہو تو اچھی بات",
+   "ref": "Sahih al-Bukhari 6540",
+   "size": 96
+  },
+  {
+   "text": "Give something small today.",
+   "ur": "آج کچھ چھوٹا سا دیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s7",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Close-up of an ordinary old man's weathered hand holding out half a date in his palm, warm light, emotional, the rest of him out of frame.",
+   "s2": "A few plain copper coins and one brown date on a smooth plain wooden table, soft window light, an empty quiet room.",
+   "s3": "The empty courtyard of an old mosque at golden hour, stone arches, hanging lanterns, pigeons on the stones, peaceful.",
+   "s4": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+   "s5": "A warm lit doorway at night with a plate of dates on the step, cosy light, nobody there.",
+   "s6": "Sunrise over a quiet empty street of old stone houses, birds in the sky, light spreading, calm.",
+   "s7": "Looking across a vast empty plain of cracked earth toward the far horizon, where a deep red glow lights the low dark clouds; only land and sky fill the picture."
+  },
+  "face_keys": [
+   "s1"
+  ]
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}

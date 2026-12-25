@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "What you're crying about may be the best thing for you.",
+  "The door that closed. The plan that broke. The answer that was no.",
+  "وَعَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ",
+  "Perhaps you hate a thing, and it is good for you.",
+  "And perhaps you love a thing, and it is bad for you.",
+  "Allah knows, and you do not. Trust the One who sees the end. Send this to someone who needs it."
+ ]
+}
