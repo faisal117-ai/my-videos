@@ -1,0 +1,99 @@
+{
+ "id": "108-soft-iron",
+ "v2": true,
+ "lines": [
+  "Allah made iron soft for one prophet. What he made with it surprises people.",
+  "Dawud, alayhis salaam, was given great favour. The mountains and the birds glorified Allah with him.",
+  "وَأَلَنَّا لَهُ الْحَدِيدَ",
+  "And We made iron pliable for him.",
+  "Not crowns. Not gold. Allah told him: Make full coats of mail, and measure the links.",
+  "Armour, to protect people in battle.",
+  "And Allah said: Work righteousness. I see what you do. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "Allah made IRON soft for one prophet.",
+   "ur": "اللہ نے ایک نبی کے لیے لوہا نرم کر دیا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Mountains and birds glorified with him.",
+   "ur": "پہاڑ اور پرندے ان کے ساتھ تسبیح کرتے",
+   "ref": "Saba 34:10"
+  },
+  {
+   "q": "34:10",
+   "ar_words": [
+    10,
+    12
+   ],
+   "en": "And We made pliable for him iron",
+   "ref": "Saba 34:10",
+   "ur_a": [
+    "ہم نے اس کے لیے",
+    "لوہا نرم کر دیا"
+   ]
+  },
+  {
+   "text": "Iron… soft.",
+   "ur": "لوہا… نرم",
+   "size": 110
+  },
+  {
+   "text": "“Make full coats of mail.”",
+   "ur": "زرہیں بناؤ",
+   "ref": "Saba 34:11",
+   "size": 96
+  },
+  {
+   "text": "To protect you in battle.",
+   "ur": "جنگ میں تمہاری حفاظت کے لیے",
+   "ref": "Al-Anbiya 21:80"
+  },
+  {
+   "text": "“Work righteousness. I see what you do.”",
+   "ur": "نیک عمل کرو، میں دیکھ رہا ہوں",
+   "ref": "Saba 34:11",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Glowing orange iron rings and chain links on an old wooden workbench in a stone workshop, sparks in the air, dramatic warm light.",
+   "s2": "Majestic green mountains at sunrise with a great flock of birds flying in formation over them, golden light.",
+   "s3": "Close-up of a bar of iron bending smoothly like soft clay on an anvil, warm glow, dark background.",
+   "s4": "Iron wire curling into perfect rings on a stone table, warm workshop light.",
+   "s5": "A finished coat of chain mail hanging on a wooden stand in an ancient workshop, each link shining.",
+   "s6": "Rows of chain-mail coats and round shields stacked in an ancient armoury, sunlight through a high window.",
+   "s7": "Sunset over an ancient stone city on hills, birds flying, calm."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 2,
+ "hum": 2,
+ "clips": {
+  "s1": "Sparks drift up over the glowing iron links, light flickers; slow push-in; no people appear."
+ }
+}

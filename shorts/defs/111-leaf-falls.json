@@ -1,0 +1,88 @@
+{
+ "id": "111-leaf-falls",
+ "v2": true,
+ "lines": [
+  "Not one leaf falls without Allah knowing it. Not one.",
+  "So the tears no one saw? The nights you couldn't sleep?",
+  "وَمَا تَسْقُطُ مِنْ وَرَقَةٍ إِلَّا يَعْلَمُهَا",
+  "Not a leaf falls but that He knows it.",
+  "No grain in the darkness of the earth, nothing wet or dry, but it is in a clear record.",
+  "If He knows every leaf, He knows you. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Not ONE leaf falls without Allah knowing.",
+   "ur": "ایک پتا بھی اللہ کے علم کے بغیر نہیں گرتا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The tears no one saw?",
+   "ur": "وہ آنسو جو کسی نے نہیں دیکھے؟"
+  },
+  {
+   "q": "6:59",
+   "ar_words": [
+    13,
+    18
+   ],
+   "en": "Not a leaf falls but that He knows it",
+   "ref": "Al-An'am 6:59",
+   "ur_a": [
+    "کوئی پتا نہیں گرتا",
+    "جسے وہ نہ جانتا ہو"
+   ]
+  },
+  {
+   "text": "Every. Single. Leaf.",
+   "ur": "ہر ایک پتا",
+   "size": 110
+  },
+  {
+   "text": "Every grain in the dark.",
+   "ur": "اندھیرے میں ہر دانہ",
+   "ref": "Al-An'am 6:59",
+   "size": 100
+  },
+  {
+   "text": "He knows YOU.",
+   "ur": "وہ آپ کو جانتا ہے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A single golden autumn leaf falling in mid-air in a quiet forest, sunbeams behind it, sharp focus, magical.",
+   "s2": "Close-up of an ordinary middle-aged man's tired face at night lit by a phone screen, eyes wet, emotional.",
+   "s3": "Thousands of autumn leaves drifting down in a forest, golden light.",
+   "s4": "One leaf landing gently on still water, ripples spreading.",
+   "s5": "A seed sprouting in dark soil, cross-section view, a tiny glow around it.",
+   "s6": "A forest path at sunrise covered in golden leaves, light pouring through the trees."
+  },
+  "face_keys": [
+   "s2"
+  ]
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 2,
+ "hum": 2
+}

@@ -1,0 +1,81 @@
+{
+ "id": "105-believer-wins",
+ "v2": true,
+ "lines": [
+  "A believer can't lose. Not even when things go wrong.",
+  "The job you lost. The plan that failed. The test that came anyway.",
+  "The Prophet, peace be upon him, said:",
+  "عَجَبًا لِأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ",
+  "If good reaches him, he is grateful, and that is good for him. If harm reaches him, he is patient, and that is good for him.",
+  "Thank Him or be patient. Either way, you win. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "A believer CAN’T lose. Even when it goes wrong.",
+   "ur": "مومن ہار نہیں سکتا، چاہے کچھ بھی ہو",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The plan that failed…",
+   "ur": "وہ منصوبہ جو ناکام ہوا…"
+  },
+  {
+   "text": "The Prophet ﷺ said:",
+   "ur": "نبی کریم ﷺ نے فرمایا",
+   "ref": "Sahih Muslim 2999",
+   "size": 104
+  },
+  {
+   "arabic": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ",
+   "translation": "How amazing is the affair of the believer: all of it is good",
+   "ref": "Sahih Muslim 2999"
+  },
+  {
+   "text": "Good: he is grateful. Harm: he is patient.",
+   "ur": "خوشی ملے تو شکر، تکلیف آئے تو صبر",
+   "ref": "Sahih Muslim 2999",
+   "size": 92
+  },
+  {
+   "text": "Either way, you win.",
+   "ur": "دونوں صورتوں میں آپ جیت گئے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Close-up of an ordinary modern young man sitting on stairs outside an office building, holding a cardboard box of his things, looking down, sad but calm, warm evening light, emotional.",
+   "s2": "A crumpled paper plan and a broken pencil on a wooden desk beside a cold cup of tea, soft window light, nobody there.",
+   "s3": "The courtyard of an old mosque at golden hour, arches and lanterns, empty and peaceful.",
+   "s4": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+   "s5": "Two paths in a green valley, one in bright sun and one under soft rain, both leading to the same glowing horizon.",
+   "s6": "A window at sunrise with first light pouring in, a prayer mat on the floor, a cup of tea on the sill, calm, nobody there."
+  },
+  "face_keys": [
+   "s1"
+  ]
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

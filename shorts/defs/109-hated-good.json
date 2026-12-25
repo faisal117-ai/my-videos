@@ -1,0 +1,90 @@
+{
+ "id": "109-hated-good",
+ "v2": true,
+ "lines": [
+  "What you're crying about may be the best thing for you.",
+  "The door that closed. The plan that broke. The answer that was no.",
+  "وَعَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ",
+  "Perhaps you hate a thing, and it is good for you.",
+  "And perhaps you love a thing, and it is bad for you.",
+  "Allah knows, and you do not. Trust the One who sees the end. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "What you’re crying about may be GOOD for you.",
+   "ur": "جس پر آپ رو رہے ہیں، شاید وہی بہتر ہو",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The door that closed…",
+   "ur": "وہ دروازہ جو بند ہو گیا…"
+  },
+  {
+   "q": "2:216",
+   "ar_words": [
+    7,
+    13
+   ],
+   "en": "But perhaps you hate a thing and it is good for you",
+   "ref": "Al-Baqarah 2:216",
+   "ur_a": [
+    "ہو سکتا ہے",
+    "ایک چیز تمہیں ناگوار ہو",
+    "اور وہی تمہارے لیے بہتر ہو"
+   ]
+  },
+  {
+   "text": "Hate it… and it’s GOOD.",
+   "ur": "ناپسند… مگر بہتر",
+   "size": 104
+  },
+  {
+   "text": "Love it… and it’s bad.",
+   "ur": "پسند… مگر بری",
+   "ref": "Al-Baqarah 2:216",
+   "size": 104
+  },
+  {
+   "text": "Allah knows. You do not.",
+   "ur": "اللہ جانتا ہے، تم نہیں جانتے",
+   "ref": "Al-Baqarah 2:216",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Close-up of an ordinary young woman in a modest headscarf crying quietly by a rainy window, tears on her cheek, soft blue light, emotional.",
+   "s2": "A heavy old wooden door closed in a long empty corridor, a thin line of light under it.",
+   "s3": "A narrow path through a dark forest opening onto a bright sunlit meadow ahead.",
+   "s4": "Rain clouds parting over green fields, sunbeams breaking through, a rainbow.",
+   "s5": "A beautiful red apple on a table, the hidden side bruised and rotting, dramatic light.",
+   "s6": "A mountain road seen from very high above, winding safely to a sunny valley, calm."
+  },
+  "face_keys": [
+   "s1"
+  ]
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 2,
+ "hum": 2
+}

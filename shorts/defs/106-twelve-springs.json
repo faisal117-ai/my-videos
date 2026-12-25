@@ -1,0 +1,100 @@
+{
+ "id": "106-twelve-springs",
+ "v2": true,
+ "lines": [
+  "One rock gave twelve springs, and no tribe fought over the water.",
+  "In the desert, Musa, alayhis salaam, prayed for water for his people.",
+  "Allah said: Strike the stone with your staff.",
+  "فَانْفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا",
+  "Twelve springs gushed out, and every people knew its own drinking place.",
+  "Why twelve? They were twelve tribes. Allah gave each its own.",
+  "Eat and drink from Allah's provision. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "1 rock. 12 springs. NO tribe fought.",
+   "ur": "ایک چٹان، بارہ چشمے، کوئی جھگڑا نہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "He prayed for water.",
+   "ur": "انہوں نے پانی کی دعا کی",
+   "ref": "Al-Baqarah 2:60",
+   "size": 100
+  },
+  {
+   "text": "“Strike the stone with your staff.”",
+   "ur": "اپنا عصا پتھر پر مارو",
+   "ref": "Al-Baqarah 2:60",
+   "size": 96
+  },
+  {
+   "q": "2:60",
+   "ar_words": [
+    9,
+    13
+   ],
+   "en": "And there gushed forth from it twelve springs",
+   "ref": "Al-Baqarah 2:60",
+   "ur_a": [
+    "اس سے",
+    "بارہ چشمے پھوٹ نکلے"
+   ]
+  },
+  {
+   "text": "Every people knew its place.",
+   "ur": "ہر قبیلے نے اپنی جگہ جان لی",
+   "ref": "Al-Baqarah 2:60"
+  },
+  {
+   "text": "12 tribes. 12 springs.",
+   "ur": "بارہ قبیلے، بارہ چشمے",
+   "ref": "Al-A'raf 7:160",
+   "size": 110
+  },
+  {
+   "text": "Eat and drink from Allah’s provision.",
+   "ur": "اللہ کا رزق کھاؤ پیو",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A huge rock in a sun-baked desert with twelve streams of clear water bursting out of it in all directions, spray sparkling in bright sunlight, dramatic.",
+   "s2": "Endless cracked dry desert under a white-hot sun, heat haze, no water anywhere.",
+   "s3": "A large weathered boulder alone in the desert, a long wooden staff lying on the sand beside it, dramatic sky.",
+   "s4": "Close-up of crystal water gushing from cracks in red desert rock, droplets shining.",
+   "s5": "Twelve separate clear streams flowing from one rock across the sand into twelve small pools, seen from above, tents of a camp far away as tiny shapes.",
+   "s6": "Aerial view of a vast desert camp of many tents arranged in twelve groups around water, tiny distant dots, no single figure.",
+   "s7": "Fresh dates and a clay cup of clear water on a stone beside a desert spring at sunset."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 5,
+ "hum": 5,
+ "clips": {
+  "s1": "Water bursts from the rock in twelve streams and spray glitters in the sun; slow push-in; no people appear."
+ }
+}

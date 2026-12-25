@@ -1,0 +1,89 @@
+{
+ "id": "115-best-gift",
+ "v2": true,
+ "lines": [
+  "The greatest gift in Jannah isn't a palace, or a river.",
+  "Allah will ask the people of Jannah: Are you pleased?",
+  "They will say: How could we not be, when You have given us what You gave no one else?",
+  "Allah will say: Shall I not give you something better than that?",
+  "أُحِلُّ عَلَيْكُمْ رِضْوَانِي فَلَا أَسْخَطُ عَلَيْكُمْ بَعْدَهُ أَبَدًا",
+  "I bestow My pleasure on you, and I will never be angry with you after it.",
+  "Never angry, ever again. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "The BEST gift in Jannah isn’t a palace.",
+   "ur": "جنت کا سب سے بڑا انعام محل نہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“Are you pleased?”",
+   "ur": "کیا تم راضی ہو؟",
+   "ref": "Sahih al-Bukhari 6549",
+   "size": 110
+  },
+  {
+   "text": "“You gave us what You gave no one.”",
+   "ur": "تو نے ہمیں وہ دیا جو کسی کو نہ دیا",
+   "ref": "Sahih al-Bukhari 6549",
+   "size": 92
+  },
+  {
+   "text": "“Something BETTER than that?”",
+   "ur": "اس سے بھی بہتر؟",
+   "ref": "Sahih al-Bukhari 6549",
+   "size": 100
+  },
+  {
+   "arabic": "أُحِلُّ عَلَيْكُمْ رِضْوَانِي فَلَا أَسْخَطُ عَلَيْكُمْ بَعْدَهُ أَبَدًا",
+   "translation": "I bestow My pleasure on you, and I will never be angry with you after it",
+   "ref": "Sahih al-Bukhari 6549"
+  },
+  {
+   "text": "His pleasure. Forever.",
+   "ur": "اس کی رضا، ہمیشہ کے لیے",
+   "size": 104
+  },
+  {
+   "text": "Never angry, ever again.",
+   "ur": "پھر کبھی ناراضی نہیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A breathtaking heavenly palace of white marble and gold beside rivers of clear water in endless green gardens, soft golden light, nobody there.",
+   "s2": "Endless paradise gardens with fruit trees and flowing rivers under a glowing sky, nobody there.",
+   "s3": "Rivers of milk-white and honey-gold water winding through green hills of a heavenly garden.",
+   "s4": "Brilliant soft light breaking through the clouds over a heavenly garden, rays everywhere.",
+   "s5": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+   "s6": "Golden light covering a peaceful heavenly valley, calm and endless.",
+   "s7": "A sunrise over a calm green garden on earth, dew on the grass, a prayer mat under a tree, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}

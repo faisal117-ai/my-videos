@@ -1,0 +1,88 @@
+{
+ "id": "107-hawd",
+ "v2": true,
+ "lines": [
+  "There is one drink that ends your thirst forever.",
+  "On the Day of Judgement, the sun will be brought close, and people will stand in great hardship.",
+  "The Prophet, peace be upon him, described his Pond.",
+  "Whiter than milk. Its scent better than musk. Its cups as many as the stars of the sky.",
+  "مَنْ شَرِبَ مِنْهَا فَلَا يَظْمَأُ أَبَدًا",
+  "Whoever drinks from it will never be thirsty again.",
+  "Ask Allah to let you drink from it. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "ONE drink… and you’re never thirsty again.",
+   "ur": "ایک گھونٹ… پھر کبھی پیاس نہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The sun brought close.",
+   "ur": "سورج قریب کر دیا جائے گا",
+   "ref": "Sahih Muslim 2864",
+   "size": 100
+  },
+  {
+   "text": "The Prophet ﷺ described his Pond.",
+   "ur": "نبی کریم ﷺ نے اپنے حوض کا ذکر کیا",
+   "ref": "Sahih al-Bukhari 6579"
+  },
+  {
+   "text": "Whiter than milk. Cups like the stars.",
+   "ur": "دودھ سے سفید، پیالے ستاروں جیسے",
+   "ref": "Sahih al-Bukhari 6579",
+   "size": 96
+  },
+  {
+   "arabic": "مَنْ شَرِبَ مِنْهَا فَلَا يَظْمَأُ أَبَدًا",
+   "translation": "Whoever drinks from it will never be thirsty again",
+   "ref": "Sahih al-Bukhari 6579"
+  },
+  {
+   "text": "NEVER thirsty again.",
+   "ur": "پھر کبھی پیاس نہیں",
+   "size": 110
+  },
+  {
+   "text": "Ask Allah to let you drink from it.",
+   "ur": "اللہ سے اس سے پینے کی دعا کریں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A glowing pool of pure white-blue water in a heavenly landscape, countless sparkling crystal cups around its edge shining like stars, soft golden light, breathtaking.",
+   "s2": "A blazing huge sun low over a vast cracked plain, shimmering heat, harsh orange sky, empty.",
+   "s3": "A vast calm luminous lake stretching to the horizon, mist over the water, heavenly light.",
+   "s4": "Close-up of crystal cups on the shore of a shining white lake, reflecting countless stars.",
+   "s5": "Clear water pouring from a silver jug into a crystal cup, light glowing through it, dark background.",
+   "s6": "Ripples spreading on luminous white water under a starry sky.",
+   "s7": "A quiet room at night with a prayer mat, a glass of water on a low table, moonlight through the window, nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 4,
+ "hum": 4
+}

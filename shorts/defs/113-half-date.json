@@ -1,0 +1,81 @@
+{
+ "id": "113-half-date",
+ "v2": true,
+ "lines": [
+  "Half a date can shield you from the Fire.",
+  "You think your small charity doesn't count. Too little to matter.",
+  "The Prophet, peace be upon him, said:",
+  "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+  "Protect yourselves from the Fire, even with half a date. And if you have nothing, then with a good word.",
+  "Give something small today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "HALF a date can shield you from the Fire.",
+   "ur": "آدھی کھجور آگ سے بچا سکتی ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Too little to matter?",
+   "ur": "بہت کم ہے؟"
+  },
+  {
+   "text": "The Prophet ﷺ said:",
+   "ur": "نبی کریم ﷺ نے فرمایا",
+   "ref": "Sahih al-Bukhari 1417",
+   "size": 104
+  },
+  {
+   "arabic": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+   "translation": "Protect yourselves from the Fire, even with half a date",
+   "ref": "Sahih al-Bukhari 1417"
+  },
+  {
+   "text": "Nothing to give? A good word.",
+   "ur": "کچھ نہ ہو تو اچھی بات",
+   "ref": "Sahih al-Bukhari 6540",
+   "size": 96
+  },
+  {
+   "text": "Give something small today.",
+   "ur": "آج کچھ چھوٹا سا دیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the people described, no other figures.",
+  "scenes": {
+   "s1": "Close-up of an ordinary old man's weathered hand holding out half a date in his palm, warm light, emotional, the rest of him out of frame.",
+   "s2": "A few coins and one date on a plain wooden table, soft window light, nobody there.",
+   "s3": "The courtyard of an old mosque at golden hour, arches and lanterns, empty and peaceful.",
+   "s4": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
+   "s5": "A warm lit doorway at night with a plate of dates on the step, cosy light, nobody there.",
+   "s6": "Sunrise over a quiet street of old houses, light spreading, calm."
+  },
+  "face_keys": [
+   "s1"
+  ]
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

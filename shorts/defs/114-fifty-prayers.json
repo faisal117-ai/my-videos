@@ -1,0 +1,91 @@
+{
+ "id": "114-fifty-prayers",
+ "v2": true,
+ "lines": [
+  "Your five daily prayers were first fifty.",
+  "On the night of the Miraj, Allah made fifty prayers a day obligatory for the Prophet's ummah, peace be upon him.",
+  "On the way back, Musa, alayhis salaam, said: Your followers cannot bear it. Go back and ask for less.",
+  "Again and again he returned, until they became five.",
+  "هِيَ خَمْسٌ وَهِيَ خَمْسُونَ",
+  "They are five, and they are fifty.",
+  "Pray five, and receive the reward of fifty. Watch the full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "Your 5 daily prayers were first FIFTY.",
+   "ur": "آپ کی پانچ نمازیں پہلے پچاس تھیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "50 prayers a day.",
+   "ur": "دن میں پچاس نمازیں",
+   "ref": "Sahih al-Bukhari 349",
+   "size": 104
+  },
+  {
+   "text": "“Your followers cannot bear it.”",
+   "ur": "آپ کی امت اس کی طاقت نہیں رکھتی",
+   "ref": "Sahih al-Bukhari 349",
+   "size": 92
+  },
+  {
+   "text": "Again and again… until 5.",
+   "ur": "بار بار… یہاں تک کہ پانچ",
+   "size": 100
+  },
+  {
+   "arabic": "هِيَ خَمْسٌ وَهِيَ خَمْسُونَ",
+   "translation": "They are five, and they are fifty",
+   "ref": "Sahih al-Bukhari 349"
+  },
+  {
+   "text": "5 prayers. Reward of 50.",
+   "ur": "پانچ نمازیں، اجر پچاس کا",
+   "size": 104
+  },
+  {
+   "text": "Pray five. Receive fifty.",
+   "ur": "پانچ پڑھیں، پچاس پائیں",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6",
+  "s7"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A breathtaking night sky full of stars over the domes and minarets of Masjid al-Aqsa in Jerusalem, a soft column of light rising into the heavens, nobody there.",
+   "s2": "Fifty small oil lamps glowing in rows in a dark ancient mosque hall, warm light, nobody there.",
+   "s3": "Layers of glowing clouds and starlight in deep space, like stairways of light, majestic.",
+   "s4": "A path of light going up and down through layers of night sky, stars swirling.",
+   "s5": "Five lanterns glowing on a prayer niche in a quiet mosque at dawn, nobody there.",
+   "s6": "An empty prayer mat facing a mosque window at sunrise, light pouring in.",
+   "s7": "A city at dawn with minarets, first light, calm, the call to prayer feeling."
+  }
+ },
+ "pauses": {
+  "1": 0.3,
+  "2": 0.3,
+  "3": 0.3,
+  "4": 0.3,
+  "5": 0.3,
+  "6": 0.3
+ },
+ "turn": 4,
+ "hum": 4,
+ "clips": {
+  "s1": "Stars glitter and the column of light shimmers gently upward; slow push-in; no people appear."
+ }
+}
