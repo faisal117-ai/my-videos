@@ -61,3 +61,9 @@ Answered 24 Dec (FTM AI): daily limit = higher of balance/equity at 5 PM ET minu
 - Pakistan citizens/residents: max $50,000 PER TRADING PROGRAM (FTMate confirmed 24 Dec); our $5K Nitro + $50K 2-Step Plus is allowed. Exceeding = all profits on that account type voided. One FTM login only (same person/IP multiple accounts = termination).
 - If per program: max ≈ $50K 2-Step Plus + $50K 1-Step Nitro → ≈ $100K at 3% ≈ $2,700/month (not $5,000). If $50K in total: the $5K + $50K = $55K is over the cap → ask Support what to do (likely let the $5K finish or close it).
 - Scaling path (after passing + payouts): 2-Step Plus $50K (have) + 1-Step Nitro up to $50K + possibly Instant programs $50K each → $100K–150K+ at 3% ≈ $2,700–4,000/month; $5,000/month needs ~$185K funded.
+
+## Setup grades (user, 24 Dec: "Yes start grading from Monday")
+From Mon 28 Dec every signal is graded with fixed criteria (1 point each): (1) weekly/daily/4H/1H agree; (2) entry at a key S/R with a clear rejection (wick/engulfing on 15m–1H); (3) no high-impact news within 30 min; (4) R:R to TP1 ≥ 2.
+- A+ = 4/4 · A = 3/4 · B = 2/4 (B: $5K only or skip; never $50K) · below 2 = NO TRADE.
+- Risk for now: SAME for A+ and A ($250 on $50K, 0.02 on $5K). Log every graded trade in trading/setup-grades.md (date, grade, points, result in R).
+- Review after ~20 graded trades: if A+ win rate/R clearly beats A, A+ risk → $350–400 on $50K (hard max $400 because of the Shield −$500 floating) and 0.03 on $5K. Daily stop unchanged (−$500 or 2 losses).
