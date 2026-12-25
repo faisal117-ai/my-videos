@@ -2,14 +2,14 @@
  "id": "104-magicians",
  "v2": true,
  "lines": [
-  "They came to defeat Musa, alayhis salaam. Minutes later, they were in sajdah.",
-  "Pharaoh gathered his best magicians. They threw their ropes and staffs, and they seemed to move.",
-  "Then Musa, alayhis salaam, threw his staff. It swallowed everything they had made.",
-  "They knew what they had seen. This was no magic.",
+  "They came to defeat him. They ended in sajdah.",
+  "Pharaoh's best magicians threw their ropes and staffs.",
+  "Musa, alayhis salaam, threw his staff. It swallowed it all.",
+  "They knew: this was no magic.",
   "فَأُلْقِيَ السَّحَرَةُ سُجَّدًا",
   "So the magicians fell down in prostration.",
-  "Pharaoh threatened their hands and feet. They said: Decree whatever you will. You can only decree for this worldly life.",
-  "One moment of truth was enough. Watch the full movie, link below."
+  "Pharaoh threatened them. They said: You can only decree for this worldly life.",
+  "One moment of truth. Watch the full movie, link below."
  ],
  "beats": [
   {
@@ -43,8 +43,8 @@
    "en": "So the magicians fell down in prostration",
    "ref": "Ta-Ha 20:70",
    "ur_a": [
-    "جادوگر",
-    "سجدے میں گر گئے"
+    "سارے جادوگر",
+    "گرا دیے گئے"
    ]
   },
   {
@@ -53,14 +53,14 @@
    "size": 100
   },
   {
-   "text": "“Decree whatever you will.”",
-   "ur": "تُو جو کرنا چاہے کر لے",
+   "text": "“You can only decree for this world.”",
+   "ur": "تُو بس اسی دنیا کی زندگی کا فیصلہ کر سکتا ہے",
    "ref": "Ta-Ha 20:72",
    "size": 96
   },
   {
-   "text": "One moment of truth was enough.",
-   "ur": "سچ کا ایک لمحہ کافی تھا",
+   "text": "One moment of truth.",
+   "ur": "سچ کا ایک لمحہ",
    "follow": "Full movie, link below",
    "stay": true
   }

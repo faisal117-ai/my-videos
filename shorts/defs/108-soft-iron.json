@@ -2,17 +2,17 @@
  "id": "108-soft-iron",
  "v2": true,
  "lines": [
-  "Allah made iron soft for one prophet. What he made with it surprises people.",
-  "Dawud, alayhis salaam, was given great favour. The mountains and the birds glorified Allah with him.",
+  "Allah softened iron for one prophet. For what?",
+  "Dawud, alayhis salaam: the mountains and the birds glorified Allah with him.",
   "وَأَلَنَّا لَهُ الْحَدِيدَ",
   "And We made iron pliable for him.",
-  "Not crowns. Not gold. Allah told him: Make full coats of mail, and measure the links.",
+  "Not crowns. Not gold. Allah said: Make coats of mail.",
   "Armour, to protect people in battle.",
-  "And Allah said: Work righteousness. I see what you do. Watch the full movie, link below."
+  "Work righteousness. I see what you do. Watch the full movie, link below."
  ],
  "beats": [
   {
-   "text": "Allah made IRON soft for one prophet.",
+   "text": "Allah made IRON soft for one prophet. Why?",
    "ur": "اللہ نے ایک نبی کے لیے لوہا نرم کر دیا",
    "hook": true,
    "reveal": false,
@@ -32,8 +32,8 @@
    "en": "And We made pliable for him iron",
    "ref": "Saba 34:10",
    "ur_a": [
-    "ہم نے اس کے لیے",
-    "لوہا نرم کر دیا"
+    "ہم نے لوہے",
+    "نرم کر دیا"
    ]
   },
   {

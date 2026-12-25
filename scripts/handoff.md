@@ -721,3 +721,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 25 Dec 11:10Z: Short 99 Sb1Cw_W6P_s public at 16:00 PKT, lang en, csh.
 - 25 Dec: Shorts analysis for the 28 Dec batch (data/stats/shorts-analysis-2026-12-25.txt): comfort/unseen = subs; 31-36 s; refs in titles and story-name titles underperform; proposed 12 topics to the user.
 - 25 Dec (user 'Yes please'): rule 35 (no refs in titles; mystery-question story titles) in CLAUDE.md. Shorts 104–115 defs written (shorts/defs, plan shorts/week-28dec-2jan.md); building.
+- 25 Dec: Shorts 104–115 built (30–37 s), 6 Kling clips (frames clean), 5 pictures replaced (people in 113, red glasses in 107). Arabic STT: 11/12 YES; 111's تَسْقُطُ failed 4 takes → card shown, voice says 'Allah says in the Quran:'. Descriptions: shorts/desc/week-28dec-2jan.json. Rendering.
