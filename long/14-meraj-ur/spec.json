@@ -1,0 +1,147 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "lang": "ur",
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -19,
+   "prompt": "vast high heavens, a soft deep airy hum, gentle wind far above the clouds, very calm and awe-filled, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -18,
+   "prompt": "a quiet desert town at night, soft wind, crickets, a distant camel bell, calm, no music",
+   "until_end": true
+  }
+ ],
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "53:16",
+     "w": [
+      1,
+      5
+     ],
+     "en": "When there covered the Lote Tree that which covered [it]",
+     "ur": "اُس وقت سدرہ پر چھا رہا تھا جو کچھ کہ چھا رہا تھا"
+    },
+    {
+     "line": 3,
+     "q": "53:18",
+     "w": [
+      1,
+      6
+     ],
+     "en": "He certainly saw of the greatest signs of his Lord",
+     "ur": "اور اس نے اپنے رب کی بڑی بڑی نشانیاں دیکھیں"
+    },
+    {
+     "line": 11,
+     "title": "واقعہ معراج",
+     "sub": "ایک رات، سات آسمان · حق کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.mp4",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "ایک رات کا سفر",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 0,
+     "q": "17:1",
+     "w": [
+      1,
+      11
+     ],
+     "en": "Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa",
+     "ur": "پاک ہے وہ جو لے گیا ایک رات اپنے بندے کو مسجد حرام سے دور کی اُس مسجد تک"
+    },
+    {
+     "line": 4,
+     "text": "پھر سونے کا ایک طشت لایا گیا، جو ایمان سے بھرا ہوا تھا",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 6,
+     "text": "ایک سفید سواری، خچر سے چھوٹی اور گدھے سے بڑی",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 11,
+     "text": "تمام تعریفیں اللہ کے لیے، جس نے آپ کو فطرت کی راہ دکھائی۔ اگر آپ شراب لے لیتے تو آپ کی امت گمراہ ہو جاتی",
+     "ref": "صحیح بخاری 4709"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/b10.jpg",
+    "assets/gen/b11.jpg",
+    "assets/gen/b12.jpg",
+    "assets/gen/b13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ]
+}
