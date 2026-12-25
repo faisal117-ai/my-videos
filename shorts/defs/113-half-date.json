@@ -64,7 +64,7 @@
  "scenes": {
   "look": "photoreal",
   "light": "free",
-  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one hand described in s1; every other picture is an empty place.",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
   "scenes": {
    "s1": "Close-up of an ordinary old man's weathered hand holding out half a date in his palm, warm light, emotional, the rest of him out of frame.",
    "s2": "A few plain copper coins and one brown date on a smooth plain wooden table, soft window light, an empty quiet room.",
@@ -72,7 +72,7 @@
    "s4": "An old leather-bound book lying open with blank glowing pages, golden light rising from it, dark background, no writing.",
    "s5": "A warm lit doorway at night with a plate of dates on the step, cosy light, nobody there.",
    "s6": "Sunrise over a quiet empty street of old stone houses, birds in the sky, light spreading, calm.",
-   "s7": "A vast empty plain under a dramatic sky, a distant red glow of fire on the far horizon, nobody there."
+   "s7": "Looking across a vast empty plain of cracked earth toward the far horizon, where a deep red glow lights the low dark clouds; only land and sky fill the picture."
   },
   "face_keys": [
    "s1"

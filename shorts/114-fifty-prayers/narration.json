@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Your five daily prayers were first fifty.",
+  "On the night of the Miraj, Allah ordered fifty prayers a day for this ummah.",
+  "Musa, alayhis salaam, said: Your followers can't bear it. Ask for less.",
+  "He went back again and again, until they became five.",
+  "هِيَ خَمْسٌ وَهِيَ خَمْسُونَ",
+  "They are five, and they are fifty.",
+  "Pray five. Receive fifty. Watch the full movie, link below."
+ ]
+}

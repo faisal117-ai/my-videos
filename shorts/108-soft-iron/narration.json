@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Allah softened iron for one prophet. For what?",
+  "Dawud, alayhis salaam: the mountains and the birds glorified Allah with him.",
+  "وَأَلَنَّا لَهُ الْحَدِيدَ",
+  "And We made iron pliable for him.",
+  "Not crowns. Not gold. Allah said: Make coats of mail.",
+  "Armour, to protect people in battle.",
+  "Work righteousness. I see what you do. Watch the full movie, link below."
+ ]
+}

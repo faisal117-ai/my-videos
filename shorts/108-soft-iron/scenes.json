@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Glowing orange iron rings and chain links on an old wooden workbench in a stone workshop, sparks in the air, dramatic warm light.",
+  "s2": "Majestic green mountains at sunrise with a great flock of birds flying in formation over them, golden light.",
+  "s3": "Close-up of a bar of iron bending smoothly like soft clay on an anvil, warm glow, dark background.",
+  "s4": "Iron wire curling into perfect rings on a stone table, warm workshop light.",
+  "s5": "A finished coat of chain mail hanging on a wooden stand in an ancient workshop, each link shining.",
+  "s6": "Rows of chain-mail coats and round shields stacked in an ancient armoury, sunlight through a high window.",
+  "s7": "Sunset over an ancient stone city on hills, birds flying, calm."
+ },
+ "aspect": "9:16"
+}

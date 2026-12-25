@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Seven fat healthy cows on a lush green riverbank beside the Nile and seven thin bony cows approaching them under a dark dreamlike sky, surreal, dramatic.",
+  "s2": "Seven green ears of wheat glowing in sunlight beside seven dry withered ears, against a dark background.",
+  "s3": "An ancient Egyptian royal hall with tall columns at night, oil lamps, an empty golden throne.",
+  "s4": "A huge ancient granary full of wheat sheaves stacked to the roof, light through high windows.",
+  "s5": "Cracked dry fields of ancient Egypt under a pale sky, thin dry stalks, dust.",
+  "s6": "Rain falling on green wheat fields along the Nile, grapes on vines nearby, joyful bright light.",
+  "s7": "Golden wheat fields at sunset along the Nile, pyramids far away, calm."
+ },
+ "aspect": "9:16"
+}

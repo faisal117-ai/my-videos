@@ -1,0 +1,17 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Close-up of an ordinary young woman in a modest headscarf crying quietly by a rainy window, tears on her cheek, soft blue light, emotional.",
+  "s2": "A heavy old wooden door closed in a long empty corridor, a thin line of light under it.",
+  "s3": "A narrow path through a dark forest opening onto a bright sunlit meadow ahead.",
+  "s4": "Rain clouds parting over green fields, sunbeams breaking through, a rainbow.",
+  "s5": "A beautiful red apple on a table, the hidden side bruised and rotting, dramatic light.",
+  "s6": "A mountain road seen from very high above, winding safely to a sunny valley, calm."
+ },
+ "face_keys": [
+  "s1"
+ ],
+ "aspect": "9:16"
+}

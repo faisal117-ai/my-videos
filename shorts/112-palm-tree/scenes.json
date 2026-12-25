@@ -1,0 +1,15 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A single tall date palm alone in a remote desert valley at dawn, ripe red-gold dates hanging, a small clear stream at its foot, dramatic sky.",
+  "s2": "A remote empty desert valley far from any town, distant hills, soft morning light.",
+  "s3": "The rough trunk of a date palm in close-up, wind blowing sand past it, grey sky.",
+  "s4": "A small clear stream running over pebbles at the foot of a palm tree, sunlight sparkling on it.",
+  "s5": "Ripe glossy fresh dates falling from a palm tree through golden light, close-up.",
+  "s6": "Fresh ripe dates lying on clean sand beside a clear stream, warm sunlight.",
+  "s7": "A date palm against a glowing sunrise sky, peaceful, the stream shining below."
+ },
+ "aspect": "9:16"
+}

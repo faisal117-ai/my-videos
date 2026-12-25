@@ -1,0 +1,22 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "There is one drink that ends your thirst forever.",
+  "On the Day of Judgement, the sun will be brought close.",
+  "The Prophet, peace be upon him, described his Pond.",
+  "Whiter than milk, finer than musk, its cups like the stars.",
+  "مَنْ شَرِبَ مِنْهَا فَلَا يَظْمَأُ أَبَدًا",
+  "Whoever drinks from it will never be thirsty again.",
+  "Ask Allah to let you drink from it. Send this to someone who needs it."
+ ]
+}
