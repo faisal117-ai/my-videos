@@ -10,3 +10,10 @@ Paper idea: buy 49,100-49,200 after a 4H rejection wick; SL 48,550; TP1 50,500; 
 ## Paper trades
 | Date | Setup | Grade | Entry | SL | TP1 | Result (R) | Note |
 |---|---|---|---|---|---|---|---|
+
+## Decision 25 Dec 2026 (user: "Ok keep BTC on paper only")
+BTC stays PAPER ONLY. Trend breakout 4H (backtest survivor) is NOT for FTM: 8-12 loss streaks would blow the $5K (6 % trailing DD), it is too slow for P1 on the $50K, and trades last ~3 days (breaks flat-before-03:00). Its forward paper test is tracked in the weekend picture (signals from the last 30 4H candles).
+
+## Trend-breakout 4H paper trades
+| Date | Dir | Entry | SL | Exit | R | Note |
+|---|---|---|---|---|---|---|
