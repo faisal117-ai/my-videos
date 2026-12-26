@@ -736,3 +736,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - GEMINI IMAGE CREDITS DEPLETED (26 Dec): gen_scenes.py regenerates EVERY key when run without keys — always pass keys. 16 Meraj shots reuse earlier stills. User must top up AI Studio prepay before new pictures/STT.
 - 26 Dec 11:10Z safety check: Short 101 rSJP-tzZK7k checked (see chat), added to csh.
 - 26 Dec 14:10Z Yunus UR jIlv34zF6tA live: public, ur, custom thumb, in ur playlist; AI flag re-PUT (read showed none). User: pin comment + end screen.
+- 26 Dec 15:47Z Shorts follow-up: 100 (psh) + 101 (csh) public and in playlists; Yunus UR live; channel description: Yunus moved to 🕌 list, Coming soon = Nuh Sun 27 Dec (Adam/Meraj added after approval). Tomorrow's 102 ZdAAd8jqnVY scheduled 08:00Z. Checklist = same as earlier messages.
