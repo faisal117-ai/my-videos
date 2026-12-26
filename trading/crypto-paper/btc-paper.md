@@ -10,9 +10,16 @@ Paper idea: buy 49,100-49,200 after a 4H rejection wick; SL 48,550; TP1 50,500; 
 ## Paper trades
 | Date | Setup | Grade | Entry | SL | TP1 | Result (R) | Note |
 |---|---|---|---|---|---|---|---|
+| 25-26 Dec | Buy 49,100-49,200 after 4H wick | (pre-grading) | ~49,150 (filled 26 Dec ~05:00 PKT) | 48,550 | 50,500 | OPEN (~+0.1R at 49,191) | 25 Dec 17:00 PKT 4H wick to 49,126; low since 48,741 |
 
 ## Decision 25 Dec 2026 (user: "Ok keep BTC on paper only")
 BTC stays PAPER ONLY. Trend breakout 4H (backtest survivor) is NOT for FTM: 8-12 loss streaks would blow the $5K (6 % trailing DD), it is too slow for P1 on the $50K, and trades last ~3 days (breaks flat-before-03:00). Its forward paper test is tracked in the weekend picture (signals from the last 30 4H candles).
+
+## Picture Sat 26 Dec 14:12 PKT
+Weekly DOWN (81,196 -> 40,833 capitulation week, now 49,191, lower highs). Daily bounce: higher lows 43,818/44,468/46,133/46,890/49,100; 25 Dec = upper-wick rejection at 50,705 (round 50k). 4H: lower high 50,299, then lower low 48,741 (first break of the 49,100 higher low). 1H range 48,741-49,320.
+Bias RANGE 55 % (weekly down vs daily bounce = conflict). Levels: 50,700 / 50,000 / 49,300 / 48,750 / 48,200.
+Manage: open paper long, SL 48,550; exit on a 4H close < 48,700. Setup 1 SELL 49,800-50,000 after a 4H rejection (only after the long is closed): SL 50,750, TP1 48,200 (2R), TP2 47,000; grade A 3/4 (TFs conflict). Setup 2 BUY 48,200-48,300 after a 4H rejection wick: SL 47,700, TP1 49,300 (2R), TP2 50,000; grade A 3/4. Paper size: $50 / SL.
+Breakout 4H: no signal, flat since 17 Dec exit (long blocked: price below 4H EMA200; short needs a close below the 20-candle low ~46,130).
 
 ## Trend-breakout 4H paper trades
 | Date | Dir | Entry | SL | Exit | R | Note |
