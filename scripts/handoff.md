@@ -735,3 +735,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 26 Dec: user approved both previews ("Ok"). Full scripts written + voiced (Callum), Urdu STT passed (2 chapters re-voiced). Adam: 6 chapters 6:42 (سجدہ اور انکار, جنت اور وسوسہ, دو راستے → 20:122 payoff, زمین پر + Muslim 2749). Meraj: 6 chapters 7:19 (heavens' gates + Musa AS weeping, Bukhari 3887/3207; Sidra + four rivers; 50→5, Bukhari 3887/349; Makkah morning, Bukhari 3886/Muslim 172, sajdah Muslim 482). Both under the 8-min guide.
 - GEMINI IMAGE CREDITS DEPLETED (26 Dec): gen_scenes.py regenerates EVERY key when run without keys — always pass keys. 16 Meraj shots reuse earlier stills. User must top up AI Studio prepay before new pictures/STT.
 - 26 Dec 11:10Z safety check: Short 101 rSJP-tzZK7k checked (see chat), added to csh.
+- 26 Dec 14:10Z Yunus UR jIlv34zF6tA live: public, ur, custom thumb, in ur playlist; AI flag re-PUT (read showed none). User: pin comment + end screen.
