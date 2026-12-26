@@ -1,0 +1,166 @@
+{
+ "accent": "#f2b04a",
+ "gap": 0.7,
+ "lang": "ur",
+ "sound": [
+  {
+   "ch": 0,
+   "gain": -18,
+   "prompt": "a peaceful paradise garden, gentle flowing stream, soft birdsong, light breeze in leaves, no music",
+   "until_end": true
+  },
+  {
+   "ch": 1,
+   "gain": -18,
+   "prompt": "vast open sky, deep soft wind, distant rolling thunder far away, a quiet sense of awe, no music",
+   "until_end": true
+  }
+ ],
+ "chapters": [
+  {
+   "title": null,
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "q": "7:21",
+     "w": [
+      1,
+      5
+     ],
+     "en": "Indeed, I am to you from among the sincere advisors",
+     "ur": "میں تمہارا سچا خیر خواہ ہوں"
+    },
+    {
+     "line": 6,
+     "q": "7:22",
+     "w": [
+      15,
+      21
+     ],
+     "en": "Did I not forbid you from that tree",
+     "ur": "کیا میں نے تمہیں اس درخت سے نہ روکا تھا"
+    },
+    {
+     "line": 13,
+     "title": "حضرت آدم علیہ السلام",
+     "sub": "ایک غلطی، دو انجام · حق کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.mp4",
+    "assets/gen/a1.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a4.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/a6.jpg",
+    "assets/gen/a7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/a11.jpg",
+    "assets/gen/a12.jpg",
+    "assets/gen/a13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "فرشتوں کا سوال",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "q": "2:30",
+     "w": [
+      5,
+      9
+     ],
+     "en": "Indeed, I will make upon the earth a successive authority",
+     "ur": "میں زمین میں ایک خلیفہ بنانے والا ہوں"
+    },
+    {
+     "line": 3,
+     "q": "2:30",
+     "w": [
+      11,
+      17
+     ],
+     "en": "Will You place upon it one who causes corruption therein and sheds blood",
+     "ur": "کیا آپ زمین میں کسی ایسے کو مقر ر کرنے والے ہیں، جو اس کے انتظام کو بگاڑ دے گا اور خونریزیاں کرے گا"
+    },
+    {
+     "line": 6,
+     "q": "15:26",
+     "w": [
+      1,
+      8
+     ],
+     "en": "And We did certainly create man out of clay from an altered black mud",
+     "ur": "ہم نے انسان کو سٹری ہوئی مٹی کے سوکھے گارے سے بنایا"
+    },
+    {
+     "line": 10,
+     "q": "2:31",
+     "w": [
+      1,
+      4
+     ],
+     "en": "And He taught Adam the names - all of them",
+     "ur": "اللہ نے آدمؑ کو ساری چیزوں کے نام سکھائے"
+    }
+   ],
+   "photos": [
+    "assets/gen/b0.jpg",
+    "assets/gen/b1.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b3.jpg",
+    "assets/gen/b4.jpg",
+    "assets/gen/b5.jpg",
+    "assets/gen/b6.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/b9.jpg",
+    "assets/gen/b10.jpg",
+    "assets/gen/b11.jpg",
+    "assets/gen/b12.jpg",
+    "assets/gen/b13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  }
+ ]
+}
