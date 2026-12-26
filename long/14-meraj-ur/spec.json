@@ -14,6 +14,30 @@
    "gain": -18,
    "prompt": "a quiet desert town at night, soft wind, crickets, a distant camel bell, calm, no music",
    "until_end": true
+  },
+  {
+   "ch": 2,
+   "gain": -19,
+   "prompt": "vast high heavens, deep soft airy hum, gentle wind above the clouds, awe, no music",
+   "until_end": true
+  },
+  {
+   "ch": 3,
+   "gain": -19,
+   "prompt": "high heavens, a soft shimmering airy tone, gentle flowing water far away, no music",
+   "until_end": true
+  },
+  {
+   "ch": 4,
+   "gain": -19,
+   "prompt": "calm high heavens, soft deep wind, peaceful, no music",
+   "until_end": true
+  },
+  {
+   "ch": 5,
+   "gain": -18,
+   "prompt": "a desert town in the morning, soft wind, distant camels and birds, calm, no music",
+   "until_end": true
   }
  ],
  "chapters": [
@@ -123,6 +147,259 @@
     "assets/gen/b11.jpg",
     "assets/gen/b12.jpg",
     "assets/gen/b13.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "آسمانوں کے دروازے",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 4,
+     "text": "خوش آمدید، کیا ہی خوب آنے والے آئے ہیں",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 13,
+     "text": "ایک نوجوان جو میرے بعد بھیجا گیا، اس کی امت میں سے میری امت سے زیادہ لوگ جنت میں جائیں گے",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 16,
+     "text": "بیت المعمور میں ہر روز ستر ہزار فرشتے داخل ہوتے ہیں، پھر کبھی واپس نہیں آتے",
+     "ref": "صحیح بخاری 3207"
+    }
+   ],
+   "photos": [
+    "assets/gen/c0.jpg",
+    "assets/gen/c1.jpg",
+    "assets/gen/c2.jpg",
+    "assets/gen/c3.jpg",
+    "assets/gen/c4.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/c7.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/c6.jpg",
+    "assets/gen/c10.jpg",
+    "assets/gen/b13.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/a10.jpg",
+    "assets/gen/c14.jpg",
+    "assets/gen/c16.jpg",
+    "assets/gen/a9.jpg",
+    "assets/gen/a1.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "سدرۃ المنتہیٰ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 1,
+     "text": "اس کے پھل ہجر کے مٹکوں جیسے، اور پتے ہاتھی کے کانوں جیسے",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 4,
+     "text": "دو چھپی ہوئی نہریں جنت کی، اور دو ظاہر: نیل اور فرات",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 6,
+     "q": "53:14",
+     "w": [
+      1,
+      3
+     ],
+     "en": "At the Lote Tree of the Utmost Boundary",
+     "ur": "سدرۃالمنتہیٰ کے پاس اُس کو دیکھا"
+    },
+    {
+     "line": 8,
+     "q": "53:17",
+     "w": [
+      1,
+      5
+     ],
+     "en": "The sight [of the Prophet] did not swerve, nor did it transgress [its limit]",
+     "ur": "نگاہ نہ چوندھیائی نہ حد سے متجاوز ہوئی"
+    },
+    {
+     "line": 10,
+     "text": "ہر دن اور رات میں پچاس نمازیں",
+     "ref": "صحیح بخاری 349"
+    }
+   ],
+   "photos": [
+    "assets/gen/a0.jpg",
+    "assets/gen/d1.jpg",
+    "assets/gen/d5.jpg",
+    "assets/gen/d7.jpg",
+    "assets/gen/d4.jpg",
+    "assets/gen/d6.jpg",
+    "assets/gen/d0c.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/b11.jpg",
+    "assets/gen/b13.jpg",
+    "assets/gen/e13.jpg",
+    "assets/gen/c0.jpg",
+    "assets/gen/c10.jpg",
+    "assets/gen/c14.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "پچاس سے پانچ",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 2,
+     "text": "میں آپ سے پہلے لوگوں کو آزما چکا ہوں، اور بنی اسرائیل کے ساتھ بہت محنت کی ہے",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 9,
+     "text": "میں نے اپنے رب سے بہت مانگا، اب مجھے حیا آتی ہے۔ میں راضی ہوں اور تسلیم کرتا ہوں",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 12,
+     "text": "میں نے اپنا فرض نافذ کر دیا، اور اپنے بندوں سے تخفیف کر دی",
+     "ref": "صحیح بخاری 3887"
+    },
+    {
+     "line": 13,
+     "text": "یہ پانچ ہیں، اور یہ پچاس ہیں",
+     "ref": "صحیح بخاری 349"
+    }
+   ],
+   "photos": [
+    "assets/gen/e13.jpg",
+    "assets/gen/e1.jpg",
+    "assets/gen/e2.jpg",
+    "assets/gen/e3.jpg",
+    "assets/gen/a3.jpg",
+    "assets/gen/c10.jpg",
+    "assets/gen/a8.jpg",
+    "assets/gen/b11.jpg",
+    "assets/gen/a2.jpg",
+    "assets/gen/c9.jpg",
+    "assets/gen/a5.jpg",
+    "assets/gen/e11.jpg",
+    "assets/gen/b13.jpg",
+    "assets/gen/a11.jpg"
+   ],
+   "photo_at": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "shakes": [],
+   "glows": []
+  },
+  {
+   "title": "مکہ کی صبح",
+   "scene": "photos",
+   "cards": [
+    {
+     "line": 5,
+     "text": "اللہ نے بیت المقدس کو میرے سامنے کر دیا، میں اسے دیکھ کر انہیں اس کی نشانیاں بتاتا رہا",
+     "ref": "صحیح بخاری 3886، صحیح مسلم 172"
+    },
+    {
+     "line": 10,
+     "text": "بندہ اپنے رب کے سب سے زیادہ قریب سجدے کی حالت میں ہوتا ہے",
+     "ref": "صحیح مسلم 482"
+    },
+    {
+     "line": 13,
+     "end": true,
+     "sub": "قرآن اور سنت کی سچی کہانیاں"
+    }
+   ],
+   "photos": [
+    "assets/gen/f0.jpg",
+    "assets/gen/f1.jpg",
+    "assets/gen/f2.jpg",
+    "assets/gen/f3.jpg",
+    "assets/gen/f4.jpg",
+    "assets/gen/f5.jpg",
+    "assets/gen/b8.jpg",
+    "assets/gen/f7.jpg",
+    "assets/gen/b7.jpg",
+    "assets/gen/f9.jpg",
+    "assets/gen/f10.jpg",
+    "assets/gen/f11.jpg",
+    "assets/gen/b2.jpg",
+    "assets/gen/b0.jpg"
    ],
    "photo_at": [
     0,
