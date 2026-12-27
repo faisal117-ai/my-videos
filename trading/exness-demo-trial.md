@@ -1,3 +1,5 @@
+> SUPERSEDED 27 Dec by trading/tv-paper-trial.md (MetaApi is paid). Kept for reference.
+
 # Exness MT5 DEMO trial: Claude places the graded signals (user, 27 Dec: "Yes set up the Exness demo trial")
 DEMO ONLY. FTM accounts stay manual (third-party/EA rules unknown). Real money only after the review AND a new explicit yes from the user.
 
