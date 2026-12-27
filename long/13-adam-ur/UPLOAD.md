@@ -35,3 +35,11 @@ hazrat adam ka waqia, hazrat adam story in urdu, hazrat adam story in hindi, ibl
 
 ## Upload
 Self-upload via tools/yt_studio.py: lang ur, private + publishAt 2027-01-02T14:00:00Z, AI flag via PUT, thumbnail, playlist ur (PLE4_WrFOWFso), category 27. Only after the user approves the finished film.
+DONE 27 Dec: https://youtu.be/ngc_nRji_AI (scheduled 2 Jan 14:00Z, ur, AI flag, thumbnail, playlist ur; live check trig_016MJrPqTkYcREYDrpMgtbNU at 14:10Z)
+
+## First comment (pin)
+فرق غلطی میں نہیں، غلطی کے بعد والے قدم میں ہے۔ آج یہ دعا پڑھیں: رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ 🤲
+
+## User checklist (rule 26)
+- Pin the first comment.
+- End screen: subscribe + Qasas ul Anbiya (OhCW2RUwDHE).

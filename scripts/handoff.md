@@ -740,3 +740,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 27 Dec 08:10Z safety check: Short 102 ZdAAd8jqnVY public, lang en, added to hsh.
 - 27 Dec channel watch: subs 350 (+2), views +356/day. Yunus UR 10 views in ~18 h (slow start, like past Urdu films; recheck after Nuh). Shorts: Patience 155, Musa Tuwa 107 in 1 day, below median 473. Nothing new actionable; no message.
 - 27 Dec 11:10Z safety check: Short 103 q3uWDyS2FF4 checked, in csh.
+- 27 Dec (user 'Yes please'): uploaded Adam AS UR ngc_nRji_AI (2 Jan 14:00Z) and Waqia e Meraj UR 7aJrQFnfaRA (3 Jan 14:00Z): private+publishAt, ur, cat 27, AI flag, thumbnails, playlist ur; live checks trig_016MJrPqTkYcREYDrpMgtbNU / trig_01Vgb4vR3Scru8pKDvpvxvWr. Channel 'Coming soon' updated.
