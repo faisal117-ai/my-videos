@@ -13,6 +13,8 @@ Never touch the Main paper account (41883037).
 - SL only moves toward profit; daily stop −$500 or 2 losses; no entries ±15 min of high-impact news; everything closed by 02:45 PKT.
 - Every order, fill, change and exit logged below + xauusd-baseline.md and reported in chat/push.
 
+Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8fR82GoB2oZcXt, 02:41 PKT Tue–Sat) closes anything still open.
+
 ## Review after ~20 paper trades: compare with the user's manual FTM trades (win %, R, rule breaks, slippage vs signal).
 
 ## Paper trades
