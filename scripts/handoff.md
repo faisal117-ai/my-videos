@@ -745,3 +745,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 27 Dec 14:10Z Nuh UR 2Ti7gNNC2iM live: public, ur, AI flag re-PUT, in ur playlist; channel description already lists it. Next films already scheduled: Adam 2 Jan, Meraj 3 Jan.
 - 27 Dec 15:47Z Shorts follow-up: 102 (hsh) + 103 (csh) public and in playlists; Nuh UR live, description updated; tomorrow 104/105 scheduled 08:00Z/11:00Z. Checklist = same as the earlier messages.
 - 28 Dec: Yunus UR Reach screenshot: 745 impressions/28 h, CTR 1.3 %, 68 % suggested, 21 % browse → packaging problem. Rule 36 added (film-day pinned comment on the 16:00 Short; film CTR check). Short 115 first comment now points to the Adam film. Proposed new Yunus thumbnail (thumbnail-ur-v2.jpg) — waiting for OK.
+- 28 Dec: user set the Yunus UR thumbnail to v2 himself (verified live thumbnail = thumbnail-ur-v2.jpg). Recheck Yunus CTR in Reach ~30 Dec.
