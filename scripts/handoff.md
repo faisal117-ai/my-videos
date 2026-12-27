@@ -743,3 +743,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 27 Dec (user 'Yes please'): uploaded Adam AS UR ngc_nRji_AI (2 Jan 14:00Z) and Waqia e Meraj UR 7aJrQFnfaRA (3 Jan 14:00Z): private+publishAt, ur, cat 27, AI flag, thumbnails, playlist ur; live checks trig_016MJrPqTkYcREYDrpMgtbNU / trig_01Vgb4vR3Scru8pKDvpvxvWr. Channel 'Coming soon' updated.
 - 27 Dec: channel description — Nuh AS added to 🕌 list, Coming soon = Adam AS Sat 2 Jan · Meraj Sun 3 Jan (description must stay ≤1000 chars; closing line shortened).
 - 27 Dec 14:10Z Nuh UR 2Ti7gNNC2iM live: public, ur, AI flag re-PUT, in ur playlist; channel description already lists it. Next films already scheduled: Adam 2 Jan, Meraj 3 Jan.
+- 27 Dec 15:47Z Shorts follow-up: 102 (hsh) + 103 (csh) public and in playlists; Nuh UR live, description updated; tomorrow 104/105 scheduled 08:00Z/11:00Z. Checklist = same as the earlier messages.
