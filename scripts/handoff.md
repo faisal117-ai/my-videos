@@ -739,3 +739,10 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 26 Dec 15:47Z Shorts follow-up: 100 (psh) + 101 (csh) public and in playlists; Yunus UR live; channel description: Yunus moved to 🕌 list, Coming soon = Nuh Sun 27 Dec (Adam/Meraj added after approval). Tomorrow's 102 ZdAAd8jqnVY scheduled 08:00Z. Checklist = same as earlier messages.
 - 27 Dec 08:10Z safety check: Short 102 ZdAAd8jqnVY public, lang en, added to hsh.
 - 27 Dec channel watch: subs 350 (+2), views +356/day. Yunus UR 10 views in ~18 h (slow start, like past Urdu films; recheck after Nuh). Shorts: Patience 155, Musa Tuwa 107 in 1 day, below median 473. Nothing new actionable; no message.
+- 27 Dec 11:10Z safety check: Short 103 q3uWDyS2FF4 checked, in csh.
+- 27 Dec (user 'Yes please'): uploaded Adam AS UR ngc_nRji_AI (2 Jan 14:00Z) and Waqia e Meraj UR 7aJrQFnfaRA (3 Jan 14:00Z): private+publishAt, ur, cat 27, AI flag, thumbnails, playlist ur; live checks trig_016MJrPqTkYcREYDrpMgtbNU / trig_01Vgb4vR3Scru8pKDvpvxvWr. Channel 'Coming soon' updated.
+- 27 Dec: channel description — Nuh AS added to 🕌 list, Coming soon = Adam AS Sat 2 Jan · Meraj Sun 3 Jan (description must stay ≤1000 chars; closing line shortened).
+- 27 Dec 14:10Z Nuh UR 2Ti7gNNC2iM live: public, ur, AI flag re-PUT, in ur playlist; channel description already lists it. Next films already scheduled: Adam 2 Jan, Meraj 3 Jan.
+- 27 Dec 15:47Z Shorts follow-up: 102 (hsh) + 103 (csh) public and in playlists; Nuh UR live, description updated; tomorrow 104/105 scheduled 08:00Z/11:00Z. Checklist = same as the earlier messages.
+- 28 Dec: Yunus UR Reach screenshot: 745 impressions/28 h, CTR 1.3 %, 68 % suggested, 21 % browse → packaging problem. Rule 36 added (film-day pinned comment on the 16:00 Short; film CTR check). Short 115 first comment now points to the Adam film. Proposed new Yunus thumbnail (thumbnail-ur-v2.jpg) — waiting for OK.
+- 28 Dec: user set the Yunus UR thumbnail to v2 himself (verified live thumbnail = thumbnail-ur-v2.jpg). Recheck Yunus CTR in Reach ~30 Dec.

@@ -35,3 +35,11 @@ waqia e meraj, shab e meraj, meraj ka waqia, isra and miraj, meraj story in urdu
 
 ## Upload
 Self-upload via tools/yt_studio.py: lang ur, private + publishAt 2027-01-03T14:00:00Z, AI flag via PUT, thumbnail, playlist ur (PLE4_WrFOWFso), category 27. Only after the user approves the finished film.
+DONE 27 Dec: https://youtu.be/7aJrQFnfaRA (scheduled 3 Jan 14:00Z, ur, AI flag, thumbnail, playlist ur; live check trig_01Vgb4vR3Scru8pKDvpvxvWr at 14:10Z)
+
+## First comment (pin)
+پانچ نمازیں، اور اجر پچاس کا۔ یہ تحفہ آسمانوں سے آیا۔ آج کی کون سی نماز آپ وقت پر پڑھیں گے؟ کمنٹس میں لکھیں 🤲
+
+## User checklist (rule 26)
+- Pin the first comment.
+- End screen: subscribe + Ghazwa e Badr Aur Uhud (moDu9apbp_Y).
