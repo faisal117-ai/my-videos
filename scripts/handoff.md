@@ -739,3 +739,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 26 Dec 15:47Z Shorts follow-up: 100 (psh) + 101 (csh) public and in playlists; Yunus UR live; channel description: Yunus moved to 🕌 list, Coming soon = Nuh Sun 27 Dec (Adam/Meraj added after approval). Tomorrow's 102 ZdAAd8jqnVY scheduled 08:00Z. Checklist = same as earlier messages.
 - 27 Dec 08:10Z safety check: Short 102 ZdAAd8jqnVY public, lang en, added to hsh.
 - 27 Dec channel watch: subs 350 (+2), views +356/day. Yunus UR 10 views in ~18 h (slow start, like past Urdu films; recheck after Nuh). Shorts: Patience 155, Musa Tuwa 107 in 1 day, below median 473. Nothing new actionable; no message.
+- 27 Dec 11:10Z safety check: Short 103 q3uWDyS2FF4 checked, in csh.
