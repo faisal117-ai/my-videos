@@ -298,3 +298,4 @@ My rules for the user:
 - 25 Dec 22:30 PKT BTC DECISION (user: "Ok keep BTC on paper only"): BTC paper only, never FTM. Trend-breakout 4H forward paper test added to the weekend BTC picture (no separate 4H task).
 - 25 Dec 22:50 PKT DECISION (user: "We will continue both. And 5 k the way we are doing"): both FTM accounts trade from Mon 28 Dec; $5K unchanged (0.02 lot, Willy 0.01, A+/A/B allowed; B = $5K only).
 - 26 Dec 14:12 PKT BTC PAPER PICTURE: RANGE 55 % (weekly down, daily bounce, 4H first lower low 48,741). Open paper long ~49,150 SL 48,550. Next: sell 49,800-50,000 rejection (A 3/4) after the long closes, or buy 48,200-48,300 wick (A 3/4). Breakout 4H: flat, no signal.
+- 27 Dec 14:12 PKT BTC PAPER PICTURE: paper long ~49,150 now +1.0R (49,752), SL to entry suggested, TP1 50,500. Bias RANGE/up-lean 55 %; next: sell 50,400-50,700 rejection or buy a 4H close above 50,705 + retest (both A 3/4). Breakout 4H flat.
