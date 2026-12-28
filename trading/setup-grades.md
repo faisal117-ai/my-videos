@@ -4,3 +4,4 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 
 | Date | Time PKT | Account | Dir | Grade | Points | Entry | SL | TP1 | Result (R) | $ | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 28 Dec | 05:16 | $50K 0.15 / $5K 0.02 (signal; user fills unconfirmed) | BUY | A | 3/4 (TFs 0, S/R+rej 1, news 1, R:R 1) | 3,620.5 | 3,604 → 3,614 | 3,653 | −0.39R (SL 3,614) | ≈ −$98 / −$13 | ran +$23 to 3,643.4, failed at 3,637–3,643, reversed; paper −$100 |
