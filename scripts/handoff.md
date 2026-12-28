@@ -748,3 +748,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 28 Dec: user set the Yunus UR thumbnail to v2 himself (verified live thumbnail = thumbnail-ur-v2.jpg). Recheck Yunus CTR in Reach ~30 Dec.
 - 28 Dec: channel trailer restored to wSX3fbkqLwo. Isa AS UR i8tq7feBZ9I as Christmas trailer: 16–20 Dec 4 views/3 min, 23–27 Dec 0 views (analytics lag 2–3 days) → the trailer swap did not lift it.
 - 28 Dec 08:10Z safety check: Short 104 JqmcCAioRdw checked, in psh.
+- 28 Dec channel watch: subs 359 (+9), views +1,285/day (best day in a week). Luqman 13:00 644 (above median 514, first morning story above median since 13:00 move), La Hawla 16:00 514. Nuh UR 16/d, Yunus UR 12/d (up from 7/d after the v2 thumbnail). No action needed.
