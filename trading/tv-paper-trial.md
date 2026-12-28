@@ -22,3 +22,4 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 28 Dec | 05:16 | A 3/4 | BUY | 15 | 3,620.49 | 3,604 → 3,614 (06:01) | 3,653 | 3,613.83 SL 06:47 | −0.40R | −$100 (−$106 with fees) | ran to 3,643.4 (+$23), reversed; SL tightened under the 1H hammer low was hit |
 | 28 Dec 19:02 PKT | BUY LIMIT 20 oz @ 3,589.5 (order 3992176110) | SL 3,583.5 / TP 3,603 | grade A 3/4, retest of the reclaimed 3,591 after the 18:30 news hammer | working; cancel 20:15, on TP-first, or 15m close < 3,584 |
+| 28 Dec ~19:30 PKT | FILLED long 20 oz @ 3,589.25 (order 3992176110) | SL 3,583.5 / TP 3,603 | grade A 3/4 | open |
