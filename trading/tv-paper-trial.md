@@ -20,3 +20,4 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 ## Paper trades
 | Date | Time PKT | Grade | Dir | Oz | Entry | SL | TP | Exit | R | $ | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| 28 Dec | 05:16 | A 3/4 | BUY limit | 15 | 3,620.5 (working) | 3,604 | 3,653 | | | | order 3989999197; cancel if unfilled by 06:00 1H close / 3,640 first / 15m close < 3,616 |
