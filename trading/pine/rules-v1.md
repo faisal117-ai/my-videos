@@ -57,3 +57,13 @@ Point (b) = 1 when the trigger is at a 1D/4H level (1H-only levels and round num
 ## 10. Pass / fail (decided now)
 - PASS = profit factor ≥ 1.3, ≥ 100 trades, max drawdown ≤ $3,000 on $50K, and 2026 alone also positive.
 - Otherwise FAIL → we keep trading manually from the hourly signals, and the script is used only as a level/grade helper.
+
+## RESULT of the one pre-registered run (28 Dec 2026, ~16:15 PKT)
+- Script saved in TradingView: "Gold Signals v1" (USER;4840df1546994115ad21fff9e6d1cc46), code in trading/pine/gold_signals_v1.pine.
+- Deep Backtesting (date range) is not on the user's TradingView plan, so the run covered the chart history the plan gives:
+  30 Jun 2026 → 28 Dec 2026 (6 months of 15m), not 2024 →.
+- **0 trades. v1 = FAIL (cannot trade by construction).** Cause, found from the rules, not from results:
+  rule 2 makes every $10 round number a level, so TP1 (next level − $0.5) is never more than ~$9.5–10 away,
+  while rule 4's minimum SL is $5 → reward ÷ risk can never reach 2. The same squeeze is why the manual signals
+  said "R:R < 2" all day today.
+- Not changed in v1 (pre-registered). A v2 needs the user's choice (asked in chat).

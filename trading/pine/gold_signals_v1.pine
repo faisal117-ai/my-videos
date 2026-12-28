@@ -1,0 +1,288 @@
+//@version=6
+// Gold Signals v1 — built from trading/pine/rules-v1.md (approved by the user 28 Dec 2026). Pre-registered: no tuning.
+strategy("Gold Signals v1", overlay = true, initial_capital = 50000, commission_type = strategy.commission.cash_per_contract, commission_value = 0.15, slippage = 2, pyramiding = 0, max_labels_count = 500)
+
+startDate = input.time(timestamp("2024-01-01T00:00:00+00:00"), "Backtest from")
+minGrade  = input.int(3, "Min grade traded by the strategy (3 = A, 4 = A+)", minval = 2, maxval = 4)
+riskUsd   = input.float(250, "$50K risk per trade ($)")
+maxLot    = input.float(0.20, "$50K max lot")
+fomc      = input.string("2024-01-31,2024-03-20,2024-05-01,2024-06-12,2024-07-31,2024-09-18,2024-11-07,2024-12-18,2025-01-29,2025-03-19,2025-05-07,2025-06-18,2025-07-30,2025-09-17,2025-10-29,2025-12-10,2026-01-28,2026-03-18,2026-04-29,2026-06-17,2026-07-29,2026-09-16,2026-10-28,2026-12-09", "FOMC dates (ET)")
+showLabels = input.bool(true, "Show signal labels")
+
+tz = "Asia/Karachi"
+
+// ---------- 1. Bias (closed HTF bars only) ----------
+f_trend() =>
+    e = ta.ema(close, 50)
+    up = close > e and e > e[1]
+    dn = close < e and e < e[1]
+    [up[1], dn[1]]
+[dUp, dDn] = request.security(syminfo.tickerid, "D", f_trend(), lookahead = barmerge.lookahead_on)
+[h4Up, h4Dn] = request.security(syminfo.tickerid, "240", f_trend(), lookahead = barmerge.lookahead_on)
+[h1Up, h1Dn] = request.security(syminfo.tickerid, "60", f_trend(), lookahead = barmerge.lookahead_on)
+
+// ---------- 2. Levels ----------
+[pdh, pdl, pdc] = request.security(syminfo.tickerid, "D", [high[1], low[1], close[1]], lookahead = barmerge.lookahead_on)
+[pwh, pwl] = request.security(syminfo.tickerid, "W", [high[1], low[1]], lookahead = barmerge.lookahead_on)
+
+f_piv() =>
+    ph = ta.pivothigh(high, 5, 5)
+    pl = ta.pivotlow(low, 5, 5)
+    a0 = ta.valuewhen(not na(ph), ph, 0)
+    a1 = ta.valuewhen(not na(ph), ph, 1)
+    a2 = ta.valuewhen(not na(ph), ph, 2)
+    a3 = ta.valuewhen(not na(ph), ph, 3)
+    a4 = ta.valuewhen(not na(ph), ph, 4)
+    a5 = ta.valuewhen(not na(ph), ph, 5)
+    b0 = ta.valuewhen(not na(pl), pl, 0)
+    b1 = ta.valuewhen(not na(pl), pl, 1)
+    b2 = ta.valuewhen(not na(pl), pl, 2)
+    b3 = ta.valuewhen(not na(pl), pl, 3)
+    b4 = ta.valuewhen(not na(pl), pl, 4)
+    b5 = ta.valuewhen(not na(pl), pl, 5)
+    [a0[1], a1[1], a2[1], a3[1], a4[1], a5[1], b0[1], b1[1], b2[1], b3[1], b4[1], b5[1]]
+[q0, q1, q2, q3, q4, q5, r0, r1, r2, r3, r4, r5] = request.security(syminfo.tickerid, "240", f_piv(), lookahead = barmerge.lookahead_on)
+[s0, s1, s2, s3, s4, s5, t0, t1, t2, t3, t4, t5] = request.security(syminfo.tickerid, "60", f_piv(), lookahead = barmerge.lookahead_on)
+
+keyLv = array.from(pdh, pdl, pdc, pwh, pwl, q0, q1, q2, q3, q4, q5, r0, r1, r2, r3, r4, r5)
+minLv = array.from(s0, s1, s2, s3, s4, s5, t0, t1, t2, t3, t4, t5)
+
+// ---------- 6. Reversal rule (D and 4H) ----------
+f_rev() =>
+    rng = high - low
+    lw = math.min(open, close) - low
+    uw = high - math.max(open, close)
+    hammer = rng > 0 and lw >= 0.5 * rng and close >= low + 0.6 * rng
+    shooter = rng > 0 and uw >= 0.5 * rng and close <= high - 0.6 * rng
+    bullEng = close > open and close[1] < open[1] and close >= open[1] and open <= close[1]
+    bearEng = close < open and close[1] > open[1] and close <= open[1] and open >= close[1]
+    lo20 = ta.lowest(low, 20)[1]
+    hi20 = ta.highest(high, 20)[1]
+    keyLo = math.abs(low - math.round(low / 10) * 10) <= 3 or low <= lo20 + 3
+    keyHi = math.abs(high - math.round(high / 10) * 10) <= 3 or high >= hi20 - 3
+    bullRev = (hammer or bullEng) and keyLo
+    bearRev = (shooter or bearEng) and keyHi
+    pl = ta.pivotlow(low, 5, 5)
+    ph = ta.pivothigh(high, 5, 5)
+    pl0 = ta.valuewhen(not na(pl), pl, 0)
+    pl1 = ta.valuewhen(not na(pl), pl, 1)
+    pb0 = ta.valuewhen(not na(pl), bar_index, 0)
+    pb1 = ta.valuewhen(not na(pl), bar_index, 1)
+    ph0 = ta.valuewhen(not na(ph), ph, 0)
+    ph1 = ta.valuewhen(not na(ph), ph, 1)
+    hb0 = ta.valuewhen(not na(ph), bar_index, 0)
+    hb1 = ta.valuewhen(not na(ph), bar_index, 1)
+    dblBot = not na(pl) and math.abs(pl0 - pl1) <= 4 and pb0 - pb1 >= 3
+    dblTop = not na(ph) and math.abs(ph0 - ph1) <= 4 and hb0 - hb1 >= 3
+    botLvl = math.min(pl0, pl1)
+    topLvl = math.max(ph0, ph1)
+    [bullRev[1], low[1], bearRev[1], high[1], dblBot[1], botLvl[1], dblTop[1], topLvl[1], time[1]]
+[dBR, dBRl, dSR, dSRh, dDB, dDBl, dDT, dDTh, dT] = request.security(syminfo.tickerid, "D", f_rev(), lookahead = barmerge.lookahead_on)
+[fBR, fBRl, fSR, fSRh, fDB, fDBl, fDT, fDTh, fT] = request.security(syminfo.tickerid, "240", f_rev(), lookahead = barmerge.lookahead_on)
+
+var float blockSell = na   // bullish reversal: no sells until close < this
+var float blockBuy  = na   // bearish reversal: no buys until close > this
+f_lower(cur, v) => na(cur) ? v : math.min(cur, v)
+f_higher(cur, v) => na(cur) ? v : math.max(cur, v)
+newD = ta.change(dT) != 0
+new4 = ta.change(fT) != 0
+if newD and dBR
+    blockSell := f_lower(blockSell, dBRl)
+if newD and dDB
+    blockSell := f_lower(blockSell, dDBl)
+if newD and dSR
+    blockBuy := f_higher(blockBuy, dSRh)
+if newD and dDT
+    blockBuy := f_higher(blockBuy, dDTh)
+if new4 and fBR
+    blockSell := f_lower(blockSell, fBRl)
+if new4 and fDB
+    blockSell := f_lower(blockSell, fDBl)
+if new4 and fSR
+    blockBuy := f_higher(blockBuy, fSRh)
+if new4 and fDT
+    blockBuy := f_higher(blockBuy, fDTh)
+if not na(blockSell) and close < blockSell
+    blockSell := na
+if not na(blockBuy) and close > blockBuy
+    blockBuy := na
+
+// ---------- 3. Zone helpers ----------
+f_sup(arr, c, lo) =>
+    float best = na
+    for L in arr
+        if not na(L) and lo <= L + 2 and c > L + 2 and c - L < 8
+            best := na(best) ? L : math.max(best, L)
+    best
+f_res(arr, c, hi) =>
+    float best = na
+    for L in arr
+        if not na(L) and hi >= L - 2 and c < L - 2 and L - c < 8
+            best := na(best) ? L : math.min(best, L)
+    best
+f_above(arr, x) =>
+    float best = na
+    for L in arr
+        if not na(L) and L > x
+            best := na(best) ? L : math.min(best, L)
+    best
+f_below(arr, x) =>
+    float best = na
+    for L in arr
+        if not na(L) and L < x
+            best := na(best) ? L : math.max(best, L)
+    best
+f_min(a, b) => na(a) ? b : na(b) ? a : math.min(a, b)
+f_max(a, b) => na(a) ? b : na(b) ? a : math.max(a, b)
+f_nextUp(x) =>
+    rnd = math.floor(x / 10) * 10 + 10
+    f_min(f_min(f_above(keyLv, x), f_above(minLv, x)), rnd)
+f_nextDn(x) =>
+    rnd = math.ceil(x / 10) * 10 - 10
+    f_max(f_max(f_below(keyLv, x), f_below(minLv, x)), rnd)
+
+rndLo = math.floor(close / 10) * 10
+rndHi = math.ceil(close / 10) * 10
+rndArrDn = array.from(rndLo, rndLo - 10)
+rndArrUp = array.from(rndHi, rndHi + 10)
+
+supKey = f_sup(keyLv, close, low)
+supAny = f_max(f_max(supKey, f_sup(minLv, close, low)), f_sup(rndArrDn, close, low))
+resKey = f_res(keyLv, close, high)
+resAny = f_min(f_min(resKey, f_res(minLv, close, high)), f_res(rndArrUp, close, high))
+
+// ---------- 15m trigger candles ----------
+rng = high - low
+lwk = math.min(open, close) - low
+uwk = high - math.max(open, close)
+bullRej = rng > 0 and lwk >= 0.5 * rng and close >= low + 0.6 * rng
+bearRej = rng > 0 and uwk >= 0.5 * rng and close <= high - 0.6 * rng
+bullEng = close > open and close[1] < open[1] and close >= open[1] and open <= close[1]
+bearEng = close < open and close[1] > open[1] and close <= open[1] and open >= close[1]
+
+// ---------- Time / news ----------
+pk = hour(time_close, tz) * 60 + minute(time_close, tz)
+et = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+dowEt = dayofweek(time_close, "America/New_York")
+weekday = dowEt >= dayofweek.monday and dowEt <= dayofweek.friday
+inWindow = pk >= 5 * 60 and pk < 22 * 60
+usData = weekday and et >= 8 * 60 + 15 and et <= 8 * 60 + 45
+fomcDay = str.contains(fomc, str.format_time(time_close, "yyyy-MM-dd", "America/New_York"))
+fomcBlk = fomcDay and et >= 13 * 60 + 30 and et <= 14 * 60 + 30
+newsBlock = usData or fomcBlk
+flatTime = pk >= 2 * 60 + 45 and pk < 5 * 60
+
+// ---------- 8. Daily stop / loss count ----------
+var float dayStartNet = 0.0
+var int losses = 0
+var float netAtEntry = 0.0
+var int dir = 0
+dayKey = dayofmonth(time_close - 3 * 3600000, tz)
+if ta.change(dayKey) != 0
+    dayStartNet := strategy.netprofit
+    losses := 0
+if strategy.position_size == 0 and strategy.position_size[1] != 0
+    if strategy.netprofit - netAtEntry < 0
+        losses += 1
+    dir := 0
+dayPL = strategy.netprofit - dayStartNet + strategy.openprofit
+dayStop = dayPL <= -500 or losses >= 2 or dayPL >= 1000
+
+if flatTime and strategy.position_size != 0
+    strategy.close_all(comment = "02:45 flat")
+
+// ---------- Signals ----------
+f_lot(risk) =>
+    l = math.min(riskUsd / (risk * 100), maxLot)
+    l := math.min(l, 400 / (risk * 100))
+    math.floor(l * 100) / 100
+
+var float sl = na
+var float tp1 = na
+var float tp2 = na
+var float fullQty = na
+var bool be = false
+
+canTrade = time >= startDate and inWindow and not newsBlock and not dayStop and strategy.position_size == 0 and dir == 0 and barstate.isconfirmed
+
+// BUY
+buyTrig = not na(supAny) and (bullRej or bullEng) and na(blockBuy)
+bSL = math.min(low - 1.5, close - 5)
+bRisk = close - bSL
+bT1l = f_nextUp(close + 0.5)
+bT2l = na(bT1l) ? na : f_nextUp(bT1l + 3)
+bTP1 = bT1l - 0.5
+bTP2 = bT2l - 0.5
+bRR = (bTP1 - close) / bRisk
+bA = dUp and h4Up and h1Up
+bB = not na(supKey)
+bGrade = (bA ? 1 : 0) + (bB ? 1 : 0) + 2
+buyOK = buyTrig and bRisk <= 20 and bRR >= 2 and not newsBlock and inWindow
+
+// SELL
+sellTrig = not na(resAny) and (bearRej or bearEng) and na(blockSell)
+sSL = math.max(high + 1.5, close + 5)
+sRisk = sSL - close
+sT1l = f_nextDn(close - 0.5)
+sT2l = na(sT1l) ? na : f_nextDn(sT1l - 3)
+sTP1 = sT1l + 0.5
+sTP2 = sT2l + 0.5
+sRR = (close - sTP1) / sRisk
+sA = dDn and h4Dn and h1Dn
+sB = not na(resKey)
+sGrade = (sA ? 1 : 0) + (sB ? 1 : 0) + 2
+sellOK = sellTrig and sRisk <= 20 and sRR >= 2 and not newsBlock and inWindow and not buyOK
+
+f_gname(g) => g == 4 ? "A+" : g == 3 ? "A" : "B"
+
+if buyOK and time >= startDate
+    lot = f_lot(bRisk)
+    txt = "GOLD BUY " + f_gname(bGrade) + " (" + str.tostring(bGrade) + "/4)\nEntry " + str.tostring(close, "#.0") + "  SL " + str.tostring(bSL, "#.0") + "\nTP1 " + str.tostring(bTP1, "#.0") + "  TP2 " + str.tostring(bTP2, "#.0") + "  R:R " + str.tostring(bRR, "#.0") + "\n$50K: " + (bGrade >= 3 ? str.tostring(lot) + " lot" : "no (B)") + "  $5K: 0.02 lot"
+    if showLabels
+        label.new(bar_index, low, txt, style = label.style_label_up, color = bGrade == 4 ? color.green : bGrade == 3 ? color.teal : color.gray, textcolor = color.white, size = size.small)
+    alert(txt, alert.freq_once_per_bar_close)
+    if canTrade and bGrade >= minGrade
+        fullQty := lot * 100
+        sl := bSL
+        tp1 := bTP1
+        tp2 := bTP2
+        be := false
+        netAtEntry := strategy.netprofit
+        dir := 1
+        strategy.entry("L", strategy.long, qty = fullQty, comment = "BUY " + f_gname(bGrade))
+
+if sellOK and time >= startDate
+    lot = f_lot(sRisk)
+    txt = "GOLD SELL " + f_gname(sGrade) + " (" + str.tostring(sGrade) + "/4)\nEntry " + str.tostring(close, "#.0") + "  SL " + str.tostring(sSL, "#.0") + "\nTP1 " + str.tostring(sTP1, "#.0") + "  TP2 " + str.tostring(sTP2, "#.0") + "  R:R " + str.tostring(sRR, "#.0") + "\n$50K: " + (sGrade >= 3 ? str.tostring(lot) + " lot" : "no (B)") + "  $5K: 0.02 lot"
+    if showLabels
+        label.new(bar_index, high, txt, style = label.style_label_down, color = sGrade == 4 ? color.red : sGrade == 3 ? color.maroon : color.gray, textcolor = color.white, size = size.small)
+    alert(txt, alert.freq_once_per_bar_close)
+    if canTrade and sGrade >= minGrade
+        fullQty := lot * 100
+        sl := sSL
+        tp1 := sTP1
+        tp2 := sTP2
+        be := false
+        netAtEntry := strategy.netprofit
+        dir := -1
+        strategy.entry("S", strategy.short, qty = fullQty, comment = "SELL " + f_gname(sGrade))
+
+// ---------- 4. Exits: half at TP1, SL to entry, rest at TP2 ----------
+if strategy.position_size != 0 and math.abs(strategy.position_size) < fullQty
+    be := true
+half = math.floor(nz(fullQty) / 2)
+if dir == 1
+    stopNow = be ? strategy.position_avg_price : sl
+    if not be
+        strategy.exit("L1", "L", qty = half, stop = sl, limit = tp1, comment_loss = "SL", comment_profit = "TP1")
+    strategy.exit("L2", "L", stop = stopNow, limit = tp2, comment_loss = be ? "BE" : "SL", comment_profit = "TP2")
+if dir == -1
+    stopNow = be ? strategy.position_avg_price : sl
+    if not be
+        strategy.exit("S1", "S", qty = half, stop = sl, limit = tp1, comment_loss = "SL", comment_profit = "TP1")
+    strategy.exit("S2", "S", stop = stopNow, limit = tp2, comment_loss = be ? "BE" : "SL", comment_profit = "TP2")
+
+plot(pdh, "Prev day high", color.new(color.red, 40), 1, plot.style_stepline)
+plot(pdl, "Prev day low", color.new(color.green, 40), 1, plot.style_stepline)
+plot(blockSell, "Sells blocked above", color.new(color.lime, 60), 2, plot.style_linebr)
+plot(blockBuy, "Buys blocked below", color.new(color.orange, 60), 2, plot.style_linebr)
