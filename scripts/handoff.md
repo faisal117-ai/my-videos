@@ -747,3 +747,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 28 Dec: Yunus UR Reach screenshot: 745 impressions/28 h, CTR 1.3 %, 68 % suggested, 21 % browse → packaging problem. Rule 36 added (film-day pinned comment on the 16:00 Short; film CTR check). Short 115 first comment now points to the Adam film. Proposed new Yunus thumbnail (thumbnail-ur-v2.jpg) — waiting for OK.
 - 28 Dec: user set the Yunus UR thumbnail to v2 himself (verified live thumbnail = thumbnail-ur-v2.jpg). Recheck Yunus CTR in Reach ~30 Dec.
 - 28 Dec: channel trailer restored to wSX3fbkqLwo. Isa AS UR i8tq7feBZ9I as Christmas trailer: 16–20 Dec 4 views/3 min, 23–27 Dec 0 views (analytics lag 2–3 days) → the trailer swap did not lift it.
+- 28 Dec 08:10Z safety check: Short 104 JqmcCAioRdw checked, in psh.
