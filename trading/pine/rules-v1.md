@@ -67,3 +67,14 @@ Point (b) = 1 when the trigger is at a 1D/4H level (1H-only levels and round num
   while rule 4's minimum SL is $5 → reward ÷ risk can never reach 2. The same squeeze is why the manual signals
   said "R:R < 2" all day today.
 - Not changed in v1 (pre-registered). A v2 needs the user's choice (asked in chat).
+
+## v2 (user, 28 Dec: "Option 1"): TP1 >= 1:1, TP2 >= 1:2 (ftm-50k-plan rule 7); nothing else changed
+Script "Gold Signals v2" (USER;6e87cdd27d9747deab0c2824a00ba50e, v2.0), code trading/pine/gold_signals_v2.pine.
+Two CODE bugs fixed before the counted run (not rule changes): (1) margin 100 % rejected 0.20-lot orders on $50K → margin 1 % (1:100, like FTM);
+(2) a trade that opened and closed inside one 15m bar left the script thinking it was still in a trade → end detected by the closed-trade count.
+Counted run, OANDA:XAUUSD 15m, 30 Jun → 28 Dec 2026 (all the plan allows):
+- 18 trades (36 legs: half at TP1 + half to TP2/BE), 6 won / 12 lost by trade; 30 legs short, 6 long.
+- Net −$150 on $50K, profit factor 0.89, max drawdown $661, avg win leg $102 vs avg loss leg $57.
+- Real risk per trade only ~$110–160 (SLs $5–8 hit the 0.20-lot cap), not $250.
+- **FAIL** against the pre-registered bar (≥ 100 trades, PF ≥ 1.3, 2026 positive). 18 trades are also too few to prove anything either way.
+- Per rule 10: keep trading from the hourly signals; the script stays only as a level/grade helper on the chart. No further tuning on this data.
