@@ -754,3 +754,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Dec 08:10Z safety check: Short 106 X7BBJFmWxGU checked, in psh.
 - 29 Dec channel watch: subs 362 (+3), views +628. 2 Ways a Believer 411 (16:00); first rule-35 mystery title 'Pharaoh's Magicians' only 79 in 1 day (vs Luqman 672 with story-name title) — one data point, judge after 106/108/110. Nuh UR 35/d (51 total), Yunus 10/d. No message.
 - 29 Dec 11:10Z safety check: Short 107 1tin2KlHsds checked, in here.
+- 29 Dec 15:47Z Shorts follow-up: 106 (psh) + 107 (here) public, in playlists; no film today; 108/109 scheduled for 30 Dec. Checklist = same as the 13:10/16:10 messages.
