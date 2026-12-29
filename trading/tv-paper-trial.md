@@ -25,3 +25,4 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 | 28 Dec ~19:30 PKT | FILLED long 20 oz @ 3,589.25 (order 3992176110) | SL 3,583.5 / TP 3,603 | grade A 3/4 | open |
 | 28 Dec ~19:38 PKT | STOPPED long 20 oz @ 3,583.5 (entry 3,589.25) | — | grade A | −$115 (paper loss 1 of the day) |
 | 29 Dec 11:16 PKT | BUY LIMIT 20 oz @ 3,614 (order 3995092062; SL 3995092063 / TP 3995092064) | SL 3,604 / TP 3,636 | grade A 3/4, retest-hold of the 3,612–3,615 breakout | working; cancel on 15m close < 3,610, > 3,622 unfilled, or 13:15 |
+| 29 Dec ~11:25 PKT | FILLED long 20 oz @ 3,613.97 (order 3995092062) | SL 3,604 / TP 3,636 | grade A 3/4 | open |
