@@ -751,3 +751,5 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 28 Dec channel watch: subs 359 (+9), views +1,285/day (best day in a week). Luqman 13:00 644 (above median 514, first morning story above median since 13:00 move), La Hawla 16:00 514. Nuh UR 16/d, Yunus UR 12/d (up from 7/d after the v2 thumbnail). No action needed.
 - 28 Dec 11:10Z safety check: Short 105 HTDgyi4XSmg checked, in csh.
 - 28 Dec 15:47Z Shorts follow-up: 104 (psh) + 105 (csh) public and in playlists; no film today; tomorrow 106/107 scheduled. Checklist = same as the 13:10/16:10 messages.
+- 29 Dec 08:10Z safety check: Short 106 X7BBJFmWxGU checked, in psh.
+- 29 Dec channel watch: subs 362 (+3), views +628. 2 Ways a Believer 411 (16:00); first rule-35 mystery title 'Pharaoh's Magicians' only 79 in 1 day (vs Luqman 672 with story-name title) — one data point, judge after 106/108/110. Nuh UR 35/d (51 total), Yunus 10/d. No message.
