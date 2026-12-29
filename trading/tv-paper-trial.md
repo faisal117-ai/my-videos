@@ -29,3 +29,4 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 | 29 Dec 12:16 PKT | SL moved 3,604 → 3,609 (toward profit) | SL 3,609 / TP 3,636 | — | open |
 | 29 Dec 13:01 PKT | CLOSED long 20 oz @ 3,612.655 (order 3995340215), early exit: 1H failed breakout | — | A 3/4 | −$26.30 (−0.13R) |
 | 29 Dec 15:46 | BUY LIMIT 20 oz @ 3,588.5 | SL 3,581.5 | TP 3,603 | A 3/4 | working (order 3995746125) |
+| 29 Dec 16:46 | BUY LIMIT 20 oz @ 3,588.5 | — | — | A 3/4 | CANCELLED unfilled (order 3995746125), $0 |
