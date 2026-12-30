@@ -756,3 +756,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 29 Dec 11:10Z safety check: Short 107 1tin2KlHsds checked, in here.
 - 29 Dec 15:47Z Shorts follow-up: 106 (psh) + 107 (here) public, in playlists; no film today; 108/109 scheduled for 30 Dec. Checklist = same as the 13:10/16:10 messages.
 - 30 Dec 08:10Z safety check: Short 108 D01axXraTxg checked, in psh.
+- 30 Dec channel watch: subs 367 (+5), views +884. 1 Drink (16:00, Jannah) 527 day 1 = above median 473. Morning mystery-question titles: Magicians 99 (2 d), One Rock 182 (1 d) vs Luqman 679 (story name). Judge after Iron/Dawud (108) tomorrow. Nuh UR 47/d (98 total, rising daily 16→35→47), Yunus 5/d. CTR recheck task 09:00Z asks for both films' Reach screenshots.
