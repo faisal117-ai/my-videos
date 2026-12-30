@@ -430,3 +430,4 @@ My rules for the user:
 - 30 Dec 13:14 PKT USER: "One trade still running there" ($50K) — details unknown; told him NOT to place the 3,566.5 sell limit (one position at a time) and to send lot/entry/SL/TP. Paper limit 3999530579 left working.
 - 30 Dec 13:15 PKT USER: "50 k running I didn't close it" → $50K has a SELL (assumed 0.2, opened with the $5K twin ~3,564.5, SL 3,573, TP 3,555) still open; price 3,560.5 (~+$80). Advised MOVE SL to entry, half at 3,557.5, TP 3,555; the 3,566.5 $50K limit is ON HOLD (one position). In-trade 5-min checks restarted.
 - 30 Dec 13:16 PKT USER screenshot: $50K ticket #34376470 SELL 0.2 (the 13:04 one; the $5K twin was a separate ticket, closed +$86.20), SL 3,573, TP moved to 3,557.50 (full exit there ≈ +$140 if entry ~3,564.5). Bid 3,560.08. Advised SL → entry (~3,564.5) now.
+- 30 Dec 13:17 PKT USER: "Done, SL moved to entry" — $50K #34376470 SELL 0.2 now risk-free: SL = entry (~3,564.5), TP 3,557.50.
