@@ -21,3 +21,6 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 30 Dec | 14:01 | $5K 374855 (ACCIDENT: meant $50K) | SELL 0.2 | A+ | 4/4 | 3,556.49 | 3,562.5 → 3,553 | 3,545.5 | half @ ~3,550.4, half @ ~3,548.0 (avg 3,549.195), +1.2R | +$145.90 |
 | 30 Dec | 16:58 | $50K | SELL | none (unsignalled, market, into 3,537 support before the 17:00 close) | - | 3,534.65 | - | - | → 3,532.85 | +$36.00 |
 | 30 Dec | 17:16 | $50K | SELL | A 3/4 one-time (1.7R) but MARKET at 3,538.07 instead of LIMIT 3,539.5 | 3 | 3,538.07 | 3,544.5 | 3,531 | → 3,535.17 (+0.45R, closed early) | +$58.00 |
+| 30 Dec | 17:31 | $50K | A+ SELL LIMIT 3,531.5 | A+ | 4/4 | NOT TAKEN by the user (paper only: +$22.80) | 3,536.5 | 3,521 | - | $0 |
+| 30 Dec | ~19:4x (closed 19:53) | $50K | SELL 0.2 | none (unsignalled; my calls were NO TRADE: rally/breakout, TF conflict) | - | 3,547.19 | ? | ? | → 3,553.08 stopped/closed, ≈ −0.5R of $250 | −$117.80 (2nd loss of the day → daily stop) |
+| 30 Dec | ~20:xx (closed 21:05) | $50K | SELL 0.2 | none (unsignalled, AFTER the 2-loss daily stop; my 21:01 call: NO TRADE, range + 4H hammer) | - | 3,545.05 | ? | ? | → 3,531.69, +$13.4 move | +$267.20 (won, but broke the stop rule) |
