@@ -46,3 +46,4 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 | 30 Dec 17:31 | A+ 4/4 SELL LIMIT 20 oz @ 3,531.5, SL 3,536.5, TP 3,521 (order 4000147037) | working |
 | 30 Dec ~17:38 | FILLED SELL 20 oz @ 3,531.64 (A+ 4000147037), SL 3,536.5, TP 3,521 | open |
 | 30 Dec 18:01 | +1R reached (3,525.5): SL moved to 3,531.5 (entry) | open, +$123 |
+| 30 Dec ~18:35 | STOPPED at trailed SL 3,530.5 (5m spike high 3,530.8; TP 3,521 missed by 54c at 18:20) | +$22.80 (full 20 oz; no partial on paper) |
