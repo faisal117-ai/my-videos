@@ -35,3 +35,4 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 | 29 Dec 21:31 | SELL LIMIT 20 oz @ 3,561 | SL 3,567 | TP 3,549 | A+ 4/4 | working (order 3997271484) |
 | 29 Dec 21:46 | SELL LIMIT 20 oz @ 3,561 | — | — | A+ 4/4 | CANCELLED unfilled at 21:45 (order 3997271484), $0 |
 | 30 Dec 10:30 | SELL LIMIT 20 oz @ 3,565.5 | SL 3,572.5 | TP 3,551.5 | A 3/4 | working (order 3999149374) |
+| 30 Dec 10:3x | SELL 20 oz filled @ 3,565.51 | SL 3,572.5 | TP 3,551.5 | A 3/4 | OPEN |
