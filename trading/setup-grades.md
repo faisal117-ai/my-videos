@@ -15,4 +15,4 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 30 Dec | 10:34 | $50K 398365 | SELL 0.20 | A | 3/4 | 3,564.28 (signal limit 3,565.5) | 3,572.5 | 3,551.5 | SL 3,572.49 at 11:24 (user held after the 11:16 exit signal) −1.17R | −$164.20 (+$1.40 comm.) |
 | 30 Dec | 10:33 | $5K 374855 | SELL 0.20 (NOT a signal: 10× the 0.02 lot) | — | — | 3,566.35 | — | — | closed 3,565.60 within minutes | +$15.00 |
 | 30 Dec | 10:34 | $5K 374855 | SELL 0.02 | A | 3/4 | 3,565.36 | 3,572.5 | 3,551.5 | SL 3,572.49 at 11:24 −1R | −$14.26 |
-| 30 Dec | 11:36 | $50K 398365 | SELL 0.18+0.02 (user's own, not signals; two tickets) | A (my read) | 3/4 | 3,566.69 / 3,567.69 | 3,573 → entry → 3,564 | 3,555 | partial 12:56: 0.08 @ 3,561.28 +$43.28, 0.02 @ 3,561.75 +$11.88; 0.10 still open | +$55.16 so far |
+| 30 Dec | 11:36 | $50K 398365 | SELL 0.18+0.02 (user's own, not signals; two tickets) | A (my read) | 3/4 | 3,566.69 / 3,567.69 | 3,573 → entry → 3,564 | 3,555 | partial 12:56: 0.08 @ 3,561.28 +$43.28, 0.02 @ 3,561.75 +$11.88; last 0.10 stopped at trailed SL 3,564 ~13:00 (London spike to 3,567) ≈ +$26.90 (to confirm) | ≈ +$82 total |
