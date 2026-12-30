@@ -419,3 +419,4 @@ My rules for the user:
 - 30 Dec 12:36 PKT USER: "SL mov[ed]" — SL at entry ~3,567.3 on both sells (risk-free). Price 3,561.0, low 3,559.7. Next: at 3,558 trail SL to 3,564; TP 3,555.
 - 30 Dec 12:43 PKT USER: "Mov to 3564" — SL moved to 3,564 on both sells (locks ~+$58 on the 0.18 / ~+$6 on the 0.02). Price ~3,558.6. TP 3,555.
 - 30 Dec 12:45 PKT USER: "All on 50k" — both sells (#34353195 0.18 + #34352519 0.02) are on $50K 398365 = 0.20 total in two tickets (one-position rule bent; risk was ~$120 ≤ $250). Now SL 3,564 on both = locked ~+$66; TP 3,555 ≈ +$246. $5K 374855 flat (5,124.97).
+- 30 Dec 12:48 PKT USER asked "Take all or partial profit ?" — advised PARTIAL: close 0.10 now (~3,558, ≈ +$94), keep 0.10 with SL 3,564 (locked +$33) and TP 3,555 (+$123). Reason: $3 to TP, 3,556 support just above TP and price stalling at 3,557.3 low; London-open volatility; turns the red day nearly flat.
