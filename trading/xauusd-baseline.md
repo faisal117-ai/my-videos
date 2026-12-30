@@ -418,3 +418,4 @@ My rules for the user:
 - 30 Dec 12:31 PKT: user's sells (0.18 $50K + 0.02) reached +1R zone: 12:25 5m c 3,561.4, low 3,560.6 → MOVE SL to entry ~3,567.3 on both (risk-free). 12:15 15m closed 3,561.4 (red, lower highs 3,568.6 → 3,567.2 → 3,564.7). TP 3,555; next support 3,556.
 - 30 Dec 12:36 PKT USER: "SL mov[ed]" — SL at entry ~3,567.3 on both sells (risk-free). Price 3,561.0, low 3,559.7. Next: at 3,558 trail SL to 3,564; TP 3,555.
 - 30 Dec 12:43 PKT USER: "Mov to 3564" — SL moved to 3,564 on both sells (locks ~+$58 on the 0.18 / ~+$6 on the 0.02). Price ~3,558.6. TP 3,555.
+- 30 Dec 12:45 PKT USER: "All on 50k" — both sells (#34353195 0.18 + #34352519 0.02) are on $50K 398365 = 0.20 total in two tickets (one-position rule bent; risk was ~$120 ≤ $250). Now SL 3,564 on both = locked ~+$66; TP 3,555 ≈ +$246. $5K 374855 flat (5,124.97).
