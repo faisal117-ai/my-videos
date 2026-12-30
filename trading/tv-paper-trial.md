@@ -41,3 +41,9 @@ Flat check: scheduled task "Gold paper trial 02:41 flat check" (trig_01QgSebo3P8
 | 30 Dec 14:01 | SELL LIMIT 20 oz @ 3,556.5 (order 3999651392) | SL 3,562 | TP 3,545.5 | A+ 4/4 | working; cancel if 3,546 trades first, 15m close > 3,562, or 17:00 PKT |
 | 30 Dec 14:05 | FILLED SELL 20 oz @ 3,557.0 (order 3999651392; 14:05 5m high 3,557.4) | SL 3,562 | TP 3,545.5 | A+ 4/4 | open |
 | 30 Dec ~15:55 | TP HIT: SHORT 20 oz @ 3,557.0 closed at TP 3,545.5 (order 3999651394) | +$230.00 (+1.9R; A+ 4/4 14:01 signal) |
+| 30 Dec 17:01 | SELL LIMIT 20 oz @ 3,539.5, SL 3,544.5, TP 3,531 (order 4000060550), one-time A 3/4 1.7R breakdown retest (user OK) | working |
+| 30 Dec 17:31 | Old SELL LIMIT 3,539.5 (4000060550) CANCELLED (3,531 traded before fill) | - |
+| 30 Dec 17:31 | A+ 4/4 SELL LIMIT 20 oz @ 3,531.5, SL 3,536.5, TP 3,521 (order 4000147037) | working |
+| 30 Dec ~17:38 | FILLED SELL 20 oz @ 3,531.64 (A+ 4000147037), SL 3,536.5, TP 3,521 | open |
+| 30 Dec 18:01 | +1R reached (3,525.5): SL moved to 3,531.5 (entry) | open, +$123 |
+| 30 Dec ~18:35 | STOPPED at trailed SL 3,530.5 (5m spike high 3,530.8; TP 3,521 missed by 54c at 18:20) | +$22.80 (full 20 oz; no partial on paper) |
