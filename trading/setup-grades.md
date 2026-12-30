@@ -19,3 +19,5 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 30 Dec | 13:04 | $5K 374855 | SELL 0.2 (user's own; 10× lot) | A (my read; 5m rejection 3,568.2 came at 13:05) | 3/4 | 3,564.55 | 3,573 | 3,555 | closed manually 13:11 @ 3,560.24, +0.51R | +$86.20 |
 | 30 Dec | 13:04 | $50K 398365 | SELL 0.2 (user's own) | A (my read) | 3/4 | 3,564.92 | 3,573 → entry | 3,557.5 | closed manually 13:19 @ 3,559.29, +0.67R | +$112.60 |
 | 30 Dec | 14:01 | $5K 374855 (ACCIDENT: meant $50K) | SELL 0.2 | A+ | 4/4 | 3,556.49 | 3,562.5 → 3,553 | 3,545.5 | half @ ~3,550.4, half @ ~3,548.0 (avg 3,549.195), +1.2R | +$145.90 |
+| 30 Dec | 16:58 | $50K | SELL | none (unsignalled, market, into 3,537 support before the 17:00 close) | - | 3,534.65 | - | - | → 3,532.85 | +$36.00 |
+| 30 Dec | 17:16 | $50K | SELL | A 3/4 one-time (1.7R) but MARKET at 3,538.07 instead of LIMIT 3,539.5 | 3 | 3,538.07 | 3,544.5 | 3,531 | → 3,535.17 (+0.45R, closed early) | +$58.00 |
