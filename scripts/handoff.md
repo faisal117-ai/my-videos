@@ -759,3 +759,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Dec channel watch: subs 367 (+5), views +884. 1 Drink (16:00, Jannah) 527 day 1 = above median 473. Morning mystery-question titles: Magicians 99 (2 d), One Rock 182 (1 d) vs Luqman 679 (story name). Judge after Iron/Dawud (108) tomorrow. Nuh UR 47/d (98 total, rising daily 16→35→47), Yunus 5/d. CTR recheck task 09:00Z asks for both films' Reach screenshots.
 - 30 Dec 09:00Z: asked user for Reach screenshots of Yunus UR jIlv34zF6tA (v2 thumb since 28 Dec; was CTR 1.3 %) and Nuh UR 2Ti7gNNC2iM (rule 36: <3 % → new packaging).
 - 30 Dec 11:10Z safety check: Short 109 YpzouAUAyFM checked, in csh.
+- 30 Dec 15:47Z Shorts follow-up: 108 (psh) + 109 (csh) public, in playlists; no film today; 110/111 scheduled for 31 Dec. Checklist = same as the 13:10/16:10 messages.
