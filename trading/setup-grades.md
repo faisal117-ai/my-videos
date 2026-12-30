@@ -12,4 +12,4 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 29 Dec | 15:46 (filled ~16:45–17:00) | $50K 398365 | BUY | A (weak, borderline B) | 3/4 (TFs 0 · S/R 1 · news 1 · R:R 1) | 3,588.5 | 3,581.5 | 3,603 | +0.46R (user closed ~3,591.7 by 17:09) | +$64.40 | filled after the 16:45 cancel time; I had advised skipping the $50K; user's own exit |
 | 29 Dec | 15:46 (filled ~16:45–17:00) | $5K 374855 | BUY | A (weak) | 3/4 | 3,588.5 | 3,581.5 | 3,603 | +0.40R (user closed by 17:09) | +$5.66 | user's own exit |
 | 30 Dec | 10:34 | paper 41883041 | SELL | A | 3/4 | 3,565.51 | 3,572.5 | 3,551.5 | EXIT rule (15m close 3,569.55 > 3,568) @ 3,568.95, −0.49R | −$68.70 paper |
-| 30 Dec | 10:34 | FTM $50K 398365 + $5K 374855 | SELL | A | 3/4 | 3,565.5 | 3,572.5 | 3,551.5 | EXIT signalled 11:16 (15m close 3,569.55 > 3,568); fill price pending from user | pending |
+| 30 Dec | 10:34 | FTM $50K 398365 + $5K 374855 | SELL | A | 3/4 | 3,565.5 | 3,572.5 | 3,551.5 | SL hit ~11:25 (OANDA high 3,572.9; user held after the 11:16 exit signal) −1R — awaiting user confirmation | −$140 / −$14 (est.) |
