@@ -438,3 +438,4 @@ My rules for the user:
 - 30 Dec 14:06 PKT IN-TRADE: 14:05 5m o 3,553.3 h 3,557.4 l 3,552.7 c 3,555.8 (retest into the broken 3,555.6–3,557.3 zone, upper wick). Paper filled SELL 20 oz @ 3,557.0. User #34394284 ≈ flat. HOLD.
 - 30 Dec 14:21 PKT IN-TRADE: 14:15 5m o 3,554.2 h 3,554.2 l 3,550.0 c 3,550.1 (strong red); low 3,549.8, price 3,551.0 (~+$95 on #34394284). Pushed MOVE SL 3,562.5 → 3,557.5 (above the 3,557.4 retest high). Paper SL moved 3,562 → 3,557.5.
 - 30 Dec 14:44 PKT USER: "Closed 1 lot and mov SL to 3553" — #34394284: closed 0.10 (half) at ~3,550.4 ≈ +$53; remaining 0.10, SL 3,553 (locks ≈ +$27), TP 3,545.5 (≈ +$102 more). Trade cannot lose now.
+- 30 Dec 14:46 PKT USER: "Yes 0.1 left on 50k" — confirmed: #34394284 is on $50K 398365, 0.10 open, SL 3,553, TP 3,545.5.
