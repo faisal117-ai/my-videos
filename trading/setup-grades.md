@@ -25,3 +25,5 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 30 Dec | ~19:4x (closed 19:53) | $50K | SELL 0.2 | none (unsignalled; my calls were NO TRADE: rally/breakout, TF conflict) | - | 3,547.19 | ? | ? | → 3,553.08 stopped/closed, ≈ −0.5R of $250 | −$117.80 (2nd loss of the day → daily stop) |
 | 30 Dec | ~20:xx (closed 21:05) | $50K | SELL 0.2 | none (unsignalled, AFTER the 2-loss daily stop; my 21:01 call: NO TRADE, range + 4H hammer) | - | 3,545.05 | ? | ? | → 3,531.69, +$13.4 move | +$267.20 (won, but broke the stop rule) |
 | 31 Dec ~09:05 | $5K 374855 | SELL | NOT a signal (user; excluded from the 2-signal count) | – | 3,577.03 | 3,578 (moved by user from 3,585) | 3,562 | SL hit (user confirmed 11:0x) | ≈ −$2 |
+| 31 Dec ~10:3x | $5K 374855 | SELL 0.04 | NOT a signal (user; sold the 10:31 drop I flagged 'WAIT, DON'T CHASE') | – | 3,558.64 | → 3,564.04 | – | loss | −$21.60 |
+| 31 Dec ~11:5x–12:02 | $5K 374855 | SELL 0.04 | NOT a signal (user; during my NO TRADE range calls) | – | 3,566.41 | → 3,573.03 | – | loss | −$26.48 |
