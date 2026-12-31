@@ -760,3 +760,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Dec 09:00Z: asked user for Reach screenshots of Yunus UR jIlv34zF6tA (v2 thumb since 28 Dec; was CTR 1.3 %) and Nuh UR 2Ti7gNNC2iM (rule 36: <3 % → new packaging).
 - 30 Dec 11:10Z safety check: Short 109 YpzouAUAyFM checked, in csh.
 - 30 Dec 15:47Z Shorts follow-up: 108 (psh) + 109 (csh) public, in playlists; no film today; 110/111 scheduled for 31 Dec. Checklist = same as the 13:10/16:10 messages.
+- 31 Dec 08:10Z safety check: Short 110 8AHQTma7F7I checked, in psh.
