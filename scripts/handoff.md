@@ -762,3 +762,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 30 Dec 15:47Z Shorts follow-up: 108 (psh) + 109 (csh) public, in playlists; no film today; 110/111 scheduled for 31 Dec. Checklist = same as the 13:10/16:10 messages.
 - 31 Dec 08:10Z safety check: Short 110 8AHQTma7F7I checked, in psh.
 - 31 Dec channel watch: subs 371 (+4), views +442. Morning mystery-title Shorts all under median 473: Magicians 103 (3 d), One Rock 200 (2 d), Iron/Dawud 87 (1 d). Earlier 13:00 story-name Shorts were weak too (Tuwa 153, Shu'ayb 11) except Luqman 679 → topic (relatable family lesson) matters more than title style. 16:00: 1 Drink 550, 2 Ways 460, You Hated It 237. Nuh UR 40/d (138), Yunus 3/d. Recommended to user: next week's 13:00 Shorts = Luqman-style relatable life lessons from Quran stories; keep 112/114 titles. Awaiting OK + Reach screenshots.
+- 31 Dec 11:10Z safety check: Short 111 DgpadpdxepM checked, in csh.
