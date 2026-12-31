@@ -27,3 +27,9 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 31 Dec ~09:05 | $5K 374855 | SELL | NOT a signal (user; excluded from the 2-signal count) | – | 3,577.03 | 3,578 (moved by user from 3,585) | 3,562 | SL hit (user confirmed 11:0x) | ≈ −$2 |
 | 31 Dec ~10:3x | $5K 374855 | SELL 0.04 | NOT a signal (user; sold the 10:31 drop I flagged 'WAIT, DON'T CHASE') | – | 3,558.64 | → 3,564.04 | – | loss | −$21.60 |
 | 31 Dec ~11:5x–12:02 | $5K 374855 | SELL 0.04 | NOT a signal (user; during my NO TRADE range calls) | – | 3,566.41 | → 3,573.03 | – | loss | −$26.48 |
+| 31 Dec 13:1x | $5K 374855 | SELL 0.2 (!) | NOT a signal (user; 5× the 0.04 size) | – | 3,560.99 | – | – | closed 3,560.60 | +$7.80 |
+| 31 Dec 13:3x | $5K 374855 | SELL 0.05 | NOT a signal (user) | – | 3,566.18 | – | – | closed 3,560.70 | +$27.40 |
+| 31 Dec 15:2x | $5K 374855 | SELL 0.2 (!) | NOT a signal (user; sold the floor before the 16:00 1H close) | – | 3,555.48 | – | – | closed 3,552.78 | +$54.00 |
+| 31 Dec ~16:18 | $5K 374855 | SELL 0.04 | NOT a signal (user; chased below the floor, I said don't chase at 3,552) | – | 3,550.10 | – | – | stopped/closed 3,557.55 | −$29.80 |
+| 31 Dec 16:1x | $5K 374855 | SELL 0.04 | A+ 4/4 (signal 16:01) | TFs agree + retest rejection + no HI news + 2.9R | 3,556.81 (limit 3,555.0) | 3,561.0 | 3,537.5 | SL hit 3,561 (~16:4x; user confirmed; SL set late at 16:42) | −1R ≈ −$16.76 |
+| 31 Dec 16:4x–17:08 | $5K 374855 | SELL 0.04 | NOT a signal (user; sold 3,561.5 after the stop-out, below my 3,565 zone, no rejection trigger) | – | 3,561.51 | – | – | closed 3,556.32 | +$20.76 |
