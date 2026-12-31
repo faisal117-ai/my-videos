@@ -27,3 +27,4 @@ Review after ~20 trades: does A+ beat A? Only then raise A+ risk ($350–400 max
 | 31 Dec ~09:05 | $5K 374855 | SELL | NOT a signal (user; excluded from the 2-signal count) | – | 3,577.03 | 3,578 (moved by user from 3,585) | 3,562 | SL hit (user confirmed 11:0x) | ≈ −$2 |
 | 31 Dec ~10:3x | $5K 374855 | SELL 0.04 | NOT a signal (user; sold the 10:31 drop I flagged 'WAIT, DON'T CHASE') | – | 3,558.64 | → 3,564.04 | – | loss | −$21.60 |
 | 31 Dec ~11:5x–12:02 | $5K 374855 | SELL 0.04 | NOT a signal (user; during my NO TRADE range calls) | – | 3,566.41 | → 3,573.03 | – | loss | −$26.48 |
+| 31 Dec 16:1x | $5K 374855 | SELL 0.04 | A+ 4/4 (signal 16:01) | TFs agree + retest rejection + no HI news + 2.9R | 3,556.81 (limit 3,555.0) | 3,561.0 | 3,537.5 | open | – |
