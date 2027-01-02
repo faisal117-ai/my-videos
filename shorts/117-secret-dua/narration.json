@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "You pray for them in secret. Then someone says the same for you.",
+  "Not a friend. Not your family. Someone you will never see.",
+  "The Prophet, peace be upon him, said: when a Muslim prays for his brother behind his back, the angel says:",
+  "وَلَكَ بِمِثْلٍ",
+  "And for you, the same.",
+  "So ask for them what you need most. Send this to someone who needs it."
+ ]
+}

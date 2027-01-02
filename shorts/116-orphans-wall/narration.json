@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Your goodness can protect your children, even after you die.",
+  "A town refused Musa and Al-Khidr, peace be upon them, even a single meal.",
+  "Yet Al-Khidr rebuilt their falling wall, and asked for nothing. Why?",
+  "وَكَانَ أَبُوهُمَا صَالِحًا",
+  "Their father had been righteous. Beneath that wall lay the treasure of his two orphan sons.",
+  "His goodness guarded them, years later. Be that parent. Full movie, link below."
+ ]
+}

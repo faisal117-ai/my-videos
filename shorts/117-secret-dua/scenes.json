@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+ "scenes": {
+  "s1": "Close-up of an ordinary young South Asian Muslim man with a short beard and a white prayer cap, kneeling on a prayer mat at night, both palms raised together in front of his chest in dua, eyes closed, a tear on his cheek, a single warm lamp beside him, emotional.",
+  "s2": "A single lit window glowing warmly in a distant house across an empty dark street at night. The street is completely empty, nobody anywhere.",
+  "s3": "An old open book on a wooden desk lit by an oil lamp at night, pages softly glowing, nobody there.",
+  "s4": "A deep blue night sky full of stars above the quiet dome of a small mosque, peaceful.",
+  "s5": "Soft rays of moonlight falling through a high window onto an empty prayer rug in a quiet mosque. Nobody there.",
+  "s6": "Sunrise over the rooftops of a South Asian city, golden light touching many homes, birds in the sky."
+ },
+ "aspect": "9:16"
+}

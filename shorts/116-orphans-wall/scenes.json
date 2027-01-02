@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "An old mud-brick wall in an ancient Middle Eastern town leaning and cracking, about to collapse, dust falling, dramatic golden evening light. Nobody there.",
+  "s2": "A narrow street of an ancient desert town at dusk, every wooden door shut, empty and unwelcoming, long shadows. Nobody there.",
+  "s3": "The same old mud-brick wall now standing straight and freshly repaired with new mortar, a wooden trowel and a bucket of clay resting at its foot, warm light. Nobody there.",
+  "s4": "A straight ancient mud-brick wall glowing softly in sunrise light, quiet and protective, pale sky above. Nobody there.",
+  "s5": "Cross-section view of the earth under an ancient wall: a small clay pot of gold coins buried safely in the soil beneath the foundation, warm glow.",
+  "s6": "Two small pairs of simple leather children's sandals side by side at the doorstep of an old house at sunrise. Nobody there."
+ },
+ "aspect": "9:16"
+}

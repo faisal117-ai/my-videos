@@ -1,0 +1,91 @@
+{
+ "id": "116-orphans-wall",
+ "v2": true,
+ "lines": [
+  "Your goodness can protect your children, even after you die.",
+  "A town refused Musa and Al-Khidr, peace be upon them, even a single meal.",
+  "Yet Al-Khidr rebuilt their falling wall, and asked for nothing. Why?",
+  "وَكَانَ أَبُوهُمَا صَالِحًا",
+  "Their father had been righteous. Beneath that wall lay the treasure of his two orphan sons.",
+  "His goodness guarded them, years later. Be that parent. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "Your goodness can protect your CHILDREN.",
+   "ur": "آپ کی نیکی آپ کے بچوں کی حفاظت کر سکتی ہے",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "A town refused them even food.",
+   "ur": "ایک بستی نے انہیں کھانا تک نہ دیا",
+   "ref": "Al-Kahf 18:77",
+   "size": 96
+  },
+  {
+   "text": "Yet Khidr (AS) rebuilt their wall. Why?",
+   "ur": "پھر بھی خضرؑ نے ان کی دیوار بنا دی۔ کیوں؟",
+   "ref": "Al-Kahf 18:77",
+   "size": 92
+  },
+  {
+   "q": "18:82",
+   "ar_words": [
+    12,
+    14
+   ],
+   "en": "and their father had been righteous",
+   "ref": "Al-Kahf 18:82",
+   "ur_a": [
+    "اور ان کا باپ",
+    "نیک آدمی تھا"
+   ]
+  },
+  {
+   "text": "The wall hid his orphans’ TREASURE.",
+   "ur": "دیوار کے نیچے یتیموں کا خزانہ تھا",
+   "ref": "Al-Kahf 18:82",
+   "size": 96
+  },
+  {
+   "text": "Be that parent.",
+   "ur": "ایسے ماں باپ بنیں",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "An old mud-brick wall in an ancient Middle Eastern town leaning and cracking, about to collapse, dust falling, dramatic golden evening light. Nobody there.",
+   "s2": "A narrow street of an ancient desert town at dusk, every wooden door shut, empty and unwelcoming, long shadows. Nobody there.",
+   "s3": "The same old mud-brick wall now standing straight and freshly repaired with new mortar, a wooden trowel and a bucket of clay resting at its foot, warm light. Nobody there.",
+   "s4": "A straight ancient mud-brick wall glowing softly in sunrise light, quiet and protective, pale sky above. Nobody there.",
+   "s5": "Cross-section view of the earth under an ancient wall: a small clay pot of gold coins buried safely in the soil beneath the foundation, warm glow.",
+   "s6": "Two small pairs of simple leather children's sandals side by side at the doorstep of an old house at sunrise. Nobody there."
+  }
+ },
+ "clips": {
+  "s1": "Dust trickles from the cracks of the leaning wall and the evening light flickers; slow push-in; the place stays empty apart from this motion."
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}
