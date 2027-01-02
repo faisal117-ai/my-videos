@@ -1,0 +1,89 @@
+{
+ "id": "128-kaaba-build",
+ "v2": true,
+ "lines": [
+  "They built the most important house on earth, and still feared it wouldn't be accepted.",
+  "Ibrahim and his son Ismail, peace be upon them, raised the foundations of the House together.",
+  "Stone by stone, they prayed:",
+  "رَبَّنَا تَقَبَّلْ مِنَّا",
+  "Our Lord, accept this from us. Indeed You are the Hearing, the Knowing.",
+  "Do your best, then ask Allah to accept it. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "They built the most important HOUSE on earth…",
+   "ur": "انہوں نے زمین کا سب سے اہم گھر بنایا…",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "A father and son, together.",
+   "ur": "ایک باپ اور بیٹا، ساتھ ساتھ",
+   "size": 100,
+   "ref": "Al-Baqarah 2:127"
+  },
+  {
+   "text": "Stone by stone…",
+   "ur": "پتھر پر پتھر",
+   "size": 110
+  },
+  {
+   "q": "2:127",
+   "ar_words": [
+    8,
+    10
+   ],
+   "en": "Our Lord, accept [this] from us",
+   "ref": "Al-Baqarah 2:127",
+   "ur_a": [
+    "اے ہمارے رب",
+    "قبول فرما لے"
+   ]
+  },
+  {
+   "text": "Still they feared: is it ACCEPTED?",
+   "ur": "پھر بھی فکر: کیا قبول ہوا؟",
+   "size": 96
+  },
+  {
+   "text": "Do your best. Ask Him to accept.",
+   "ur": "پوری کوشش کریں، پھر قبولیت مانگیں",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Huge rough ancient stone blocks stacked as a low square foundation in a barren desert valley surrounded by dark mountains at golden hour, dust in the air. Nobody there.",
+   "s2": "A barren rocky desert valley between dark mountains under a huge blue sky, ancient and empty. Nobody there.",
+   "s3": "Close-up of rough dark granite stones fitted together with clay mortar, warm side light. Nobody there.",
+   "s4": "An ancient stone foundation under a sky full of stars in a desert valley. Nobody there.",
+   "s5": "A simple unfinished stone wall rising in a desert valley at sunset, a pile of stones beside it. Nobody there.",
+   "s6": "Sunrise over the dark mountains of a desert valley, golden light spilling down. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3,
+ "clips": {
+  "s1": "Dust drifts across the stone foundation and golden light slides over the mountains; slow push-in; the valley stays empty apart from this motion."
+ }
+}

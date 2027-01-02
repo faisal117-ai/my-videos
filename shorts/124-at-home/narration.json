@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "His wife was asked what the Prophet, peace be upon him, did at home.",
+  "Not in the mosque. Not leading the people. At home, with his family.",
+  "Aisha, may Allah be pleased with her, said:",
+  "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ",
+  "He used to serve his family. And when the time for prayer came, he went out to pray.",
+  "Help at home. It's the Sunnah of the Prophet, peace be upon him. Full movie, link below."
+ ]
+}

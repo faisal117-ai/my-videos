@@ -1,0 +1,91 @@
+{
+ "id": "120-my-brother",
+ "v2": true,
+ "lines": [
+  "The hardest mission on earth, and he asked Allah for one person.",
+  "Allah sent Musa, peace be upon him, to Pharaoh. Musa asked: ease my task, and untie my tongue.",
+  "Then he asked for a helper from his own family:",
+  "هَارُونَ أَخِي",
+  "Harun, my brother. Strengthen me through him. And Allah said: you have been granted your request.",
+  "Who is your Harun? Thank them today. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "The HARDEST mission… and he asked for 1 person.",
+   "ur": "سب سے مشکل مشن… اور ایک شخص مانگا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Sent to Pharaoh.",
+   "ur": "فرعون کی طرف بھیجا گیا",
+   "size": 104,
+   "ref": "Ta-Ha 20:24"
+  },
+  {
+   "text": "“A helper from my family…”",
+   "ur": "میرے اپنے کنبے سے ایک مددگار",
+   "size": 96,
+   "ref": "Ta-Ha 20:29"
+  },
+  {
+   "q": "20:30",
+   "ar_words": [
+    1,
+    2
+   ],
+   "en": "Aaron, my brother",
+   "ref": "Ta-Ha 20:30",
+   "ur_a": [
+    "ہارونؑ",
+    "بھائی ہے"
+   ]
+  },
+  {
+   "text": "“You have been granted your request.”",
+   "ur": "جو مانگا وہ دے دیا گیا",
+   "size": 92,
+   "ref": "Ta-Ha 20:36"
+  },
+  {
+   "text": "Who is your Harun?",
+   "ur": "آپ کا ہارون کون ہے؟",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A vast ancient Egyptian palace of giant stone columns at dusk under dark storm clouds, torches burning at the gates, intimidating. Nobody there.",
+   "s2": "A rocky desert mountain at sunrise with a lone green bush glowing at its foot, majestic and quiet. Nobody there.",
+   "s3": "Two oil lamps burning side by side on an old stone ledge, their flames leaning together. Nobody there.",
+   "s4": "The Nile river at dawn with tall reeds and palm trees, mist on the water, calm. Nobody there.",
+   "s5": "Two tall date palm trees growing side by side in the desert, their fronds touching, strong against the sky. Nobody there.",
+   "s6": "Two cups of tea side by side on a colourful rug in warm evening light. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3,
+ "clips": {
+  "s1": "Storm clouds roll over the palace and the torch flames flicker in the wind; slow push-in; the place stays empty apart from this motion."
+ }
+}

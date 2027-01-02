@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A simple ancient mud-brick home in Madinah at morning with a palm-fibre mat, a clay water jug and a small oil lamp, warm light through the doorway. Nobody there.",
+  "s2": "A humble ancient room with a low palm-wood door, a broom of palm fronds leaning by the wall, soft light. Nobody there.",
+  "s3": "Dates on a simple clay plate beside a wooden bowl of milk on a palm mat. Nobody there.",
+  "s4": "A goat tethered in the yard of a simple ancient mud house in soft morning light. No people.",
+  "s5": "An old leather sandal with a fresh stitched repair and a needle and thread beside it on a palm mat. Nobody there.",
+  "s6": "A modern family kitchen at evening with washed dishes drying on a rack and warm light. Nobody there."
+ },
+ "aspect": "9:16"
+}

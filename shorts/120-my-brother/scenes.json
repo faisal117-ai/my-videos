@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "A vast ancient Egyptian palace of giant stone columns at dusk under dark storm clouds, torches burning at the gates, intimidating. Nobody there.",
+  "s2": "A rocky desert mountain at sunrise with a lone green bush glowing at its foot, majestic and quiet. Nobody there.",
+  "s3": "Two oil lamps burning side by side on an old stone ledge, their flames leaning together. Nobody there.",
+  "s4": "The Nile river at dawn with tall reeds and palm trees, mist on the water, calm. Nobody there.",
+  "s5": "Two tall date palm trees growing side by side in the desert, their fronds touching, strong against the sky. Nobody there.",
+  "s6": "Two cups of tea side by side on a colourful rug in warm evening light. Nobody there."
+ },
+ "aspect": "9:16"
+}

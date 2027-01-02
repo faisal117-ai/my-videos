@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "He walked to visit a friend, and Allah sent someone to meet him on the road.",
+  "The Prophet, peace be upon him, told of a man going to visit his brother in another town.",
+  "An angel asked him: do you want something from him? No, he said. I love him for Allah's sake. The angel said:",
+  "إِنَّ اللَّهَ قَدْ أَحَبَّكَ كَمَا أَحْبَبْتَهُ فِيهِ",
+  "Allah loves you, as you have loved him for His sake.",
+  "Visit someone today, for Allah. Full movie, link below."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Luqman's advice to his son ends with a warning about donkeys.",
+  "He said: do not turn your cheek from people in pride, and do not walk the earth arrogantly.",
+  "Be moderate in your pace, and lower your voice.",
+  "إِنَّ أَنْكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ",
+  "Indeed, the most disagreeable of sounds is the voice of donkeys. Loud is not strong.",
+  "Humble steps, a gentle voice. Full movie, link below."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Huge ocean waves crashing into white foam under a dramatic sky, spray in golden light. Nobody there.",
+  "s2": "Prayer beads and a simple wristwatch resting on a wooden table in morning light. Nobody there.",
+  "s3": "An old open book on a wooden desk lit by an oil lamp at night. Nobody there.",
+  "s4": "Gentle white sea foam washing over smooth sand at sunrise. Nobody there.",
+  "s5": "A string of wooden prayer beads on a prayer mat in a shaft of sunlight. Nobody there.",
+  "s6": "A calm sea at sunrise, smooth as glass, golden light. Nobody there."
+ },
+ "aspect": "9:16"
+}

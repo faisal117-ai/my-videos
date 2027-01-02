@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "An empty desert road at dawn winding toward a distant ancient town, long shadows, a light breeze lifting sand. Nobody there.",
+  "s2": "The open wooden gate of a small ancient town in soft morning light. Nobody there.",
+  "s3": "Fresh footprints along a dusty ancient road between palm trees. Nobody there.",
+  "s4": "A deep blue night sky full of stars over a quiet desert road. Nobody there.",
+  "s5": "Two cups of tea and a plate of dates on a doorstep of an old house, warm light. Nobody there.",
+  "s6": "A road through green hills at sunrise leading toward a small village. Nobody there."
+ },
+ "aspect": "9:16"
+}

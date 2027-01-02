@@ -1,0 +1,164 @@
+{
+  "accent": "#f2b04a",
+  "embers": false,
+  "motes": 0.18,
+  "mote": "#f6dcae",
+  "flash": 0.0,
+  "bed_volume": 1.0,
+  "hold_end": 0.3,
+  "text_top": 300,
+  "text_bottom": 780,
+  "tr_size": 56,
+  "scene": "photos",
+  "photos": [
+    "assets/gen/s1.jpg",
+    "assets/gen/s2.jpg",
+    "assets/gen/s3.jpg",
+    "assets/gen/s4.jpg",
+    "assets/gen/s5.jpg",
+    "assets/gen/s6.jpg"
+  ],
+  "push": 0.12,
+  "shot2": 4.5,
+  "transform": 3,
+  "bright": true,
+  "vivid": true,
+  "shakes": [
+    {
+      "beat": 0,
+      "at": 0.3,
+      "amp": 8,
+      "dur": 1.0
+    },
+    {
+      "beat": 3,
+      "at": 0.0,
+      "amp": 10,
+      "dur": 1.4
+    }
+  ],
+  "glows": [
+    {
+      "beat": 3,
+      "at": 0.1,
+      "dur": 3.0,
+      "peak": 0.25
+    },
+    {
+      "beat": 3,
+      "at": 0.2,
+      "dur": 3.5,
+      "peak": 0.25
+    }
+  ],
+  "sound": [
+    {
+      "prompt": "lib",
+      "src": "../../long/01-yusuf/assets/sfx/992f69b875be.mp3",
+      "beat": 0,
+      "offset": 0,
+      "dur": 100,
+      "gain": -17,
+      "fade_in": 0.5,
+      "fade_out": 1.5
+    },
+    {
+      "prompt": "lib",
+      "src": "../03-cave/assets/sfx/03b5f68efefc.mp3",
+      "beat": 0,
+      "offset": 0.2,
+      "dur": 3,
+      "gain": -13,
+      "fade_in": 0.02,
+      "fade_out": 1
+    },
+    {
+      "prompt": "lib",
+      "src": "../../long/04-sulaiman/assets/sfx/93fa1b20e45f.mp3",
+      "beat": 1,
+      "offset": 0,
+      "dur": 8,
+      "gain": -13,
+      "fade_in": 0.5,
+      "fade_out": 1.5
+    },
+    {
+      "prompt": "lib",
+      "src": "../../long/04-sulaiman/assets/sfx/72cc4baec592.mp3",
+      "beat": 3,
+      "offset": -3.6,
+      "dur": 3.8,
+      "gain": -8,
+      "fade_in": 0.4,
+      "fade_out": 0.3
+    },
+    {
+      "prompt": "lib",
+      "src": "../../long/04-sulaiman/assets/sfx/f0b78dedaad6.mp3",
+      "beat": 3,
+      "offset": 0,
+      "dur": 4,
+      "gain": -7,
+      "fade_in": 0.02,
+      "fade_out": 1.5
+    },
+    {
+      "prompt": "lib",
+      "src": "../06-ant/assets/sfx/cabf6e6577de.mp3",
+      "beat": 3,
+      "offset": 0,
+      "dur": 30,
+      "gain": -13,
+      "fade_in": 1.0,
+      "fade_out": 1.5
+    }
+  ],
+  "beats": [
+    {
+      "text": "A father’s advice… with a warning about DONKEYS.",
+      "ur": "باپ کی نصیحت… اور گدھوں کی مثال",
+      "hook": true,
+      "reveal": false,
+      "split_hook": true
+    },
+    {
+      "text": "“Don’t turn your cheek from people.”",
+      "ur": "لوگوں سے منہ پھیر کر بات نہ کر",
+      "size": 92,
+      "ref": "Luqman 31:18"
+    },
+    {
+      "text": "“Lower your voice.”",
+      "ur": "اپنی آواز پست رکھ",
+      "size": 110,
+      "ref": "Luqman 31:19"
+    },
+    {
+      "q": "31:19",
+      "ar_words": [
+        7,
+        11
+      ],
+      "en": "indeed, the most disagreeable of sounds is the voice of donkeys",
+      "ref": "Luqman 31:19",
+      "ur_a": [
+        "سب آوازوں",
+        "آواز ہوتی ہے"
+      ],
+      "arabic": "إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ",
+      "translation": "“indeed, the most disagreeable of sounds is the voice of donkeys”",
+      "ur": "سب آوازوں سے زیادہ بُری آواز گدھوں کی آواز ہوتی ہے"
+    },
+    {
+      "text": "Loud isn’t strong.",
+      "ur": "اونچی آواز طاقت نہیں",
+      "size": 110
+    },
+    {
+      "text": "Humble steps. A gentle voice.",
+      "ur": "عاجز قدم، نرم آواز",
+      "follow": "Full movie, link below",
+      "stay": true
+    }
+  ]
+}

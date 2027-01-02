@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Sins as many as the foam of the sea, wiped away by one phrase.",
+  "Not a journey. Not money. Just a few minutes of your day.",
+  "The Prophet, peace be upon him, said: whoever says, one hundred times a day,",
+  "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "his sins are forgiven, even if they are like the foam of the sea.",
+  "Say it 100 times today. Send this to someone who needs it."
+ ]
+}

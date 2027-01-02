@@ -1,0 +1,79 @@
+{
+ "id": "129-sea-foam",
+ "v2": true,
+ "lines": [
+  "Sins as many as the foam of the sea, wiped away by one phrase.",
+  "Not a journey. Not money. Just a few minutes of your day.",
+  "The Prophet, peace be upon him, said: whoever says, one hundred times a day,",
+  "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "his sins are forgiven, even if they are like the foam of the sea.",
+  "Say it 100 times today. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Sins like SEA FOAM… wiped by 1 phrase.",
+   "ur": "سمندر کی جھاگ جتنے گناہ… ایک جملہ",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Just a few minutes.",
+   "ur": "بس چند منٹ",
+   "size": 110
+  },
+  {
+   "text": "“…100 times a day…”",
+   "ur": "دن میں سو بار",
+   "ref": "Sahih al-Bukhari 6405",
+   "size": 104
+  },
+  {
+   "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+   "translation": "Glory be to Allah, and praise be to Him",
+   "ref": "Sahih al-Bukhari 6405"
+  },
+  {
+   "text": "Forgiven, even like the foam of the SEA.",
+   "ur": "معاف، چاہے سمندر کی جھاگ جتنے ہوں",
+   "ref": "Sahih al-Bukhari 6405",
+   "size": 92
+  },
+  {
+   "text": "Say it 100 times today.",
+   "ur": "آج سو بار پڑھیں",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Huge ocean waves crashing into white foam under a dramatic sky, spray in golden light. Nobody there.",
+   "s2": "Prayer beads and a simple wristwatch resting on a wooden table in morning light. Nobody there.",
+   "s3": "An old open book on a wooden desk lit by an oil lamp at night. Nobody there.",
+   "s4": "Gentle white sea foam washing over smooth sand at sunrise. Nobody there.",
+   "s5": "A string of wooden prayer beads on a prayer mat in a shaft of sunlight. Nobody there.",
+   "s6": "A calm sea at sunrise, smooth as glass, golden light. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

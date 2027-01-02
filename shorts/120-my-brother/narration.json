@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "The hardest mission on earth, and he asked Allah for one person.",
+  "Allah sent Musa, peace be upon him, to Pharaoh. Musa asked: ease my task, and untie my tongue.",
+  "Then he asked for a helper from his own family:",
+  "هَارُونَ أَخِي",
+  "Harun, my brother. Strengthen me through him. And Allah said: you have been granted your request.",
+  "Who is your Harun? Thank them today. Full movie, link below."
+ ]
+}

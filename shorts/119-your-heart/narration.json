@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Allah doesn't look at your face, or your bank account.",
+  "You hate the mirror. You compare your life with everyone's. You feel you're not enough.",
+  "The Prophet, peace be upon him, said: Allah does not look at your forms or your wealth,",
+  "وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+  "but He looks at your hearts and your deeds.",
+  "Fix what He sees. Send this to someone who needs it."
+ ]
+}

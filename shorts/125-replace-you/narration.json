@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "If you never sinned, Allah would replace you.",
+  "You think your sins have shut the door. That Allah is done with you.",
+  "The Prophet, peace be upon him, said: if you did not sin, Allah would bring a people who sin,",
+  "فَيَسْتَغْفِرُونَ اللَّهَ فَيَغْفِرُ لَهُمْ",
+  "then they seek Allah's forgiveness, and He forgives them.",
+  "He loves the one who returns. Send this to someone who needs it."
+ ]
+}

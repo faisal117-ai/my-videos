@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "If doing right feels this hard, you may be on the right path.",
+  "Waking for Fajr when the bed is warm. Lowering your gaze. Holding your tongue when you're angry.",
+  "The Prophet, peace be upon him, said:",
+  "حُفَّتِ الْجَنَّةُ بِالْمَكَارِهِ وَحُفَّتِ النَّارُ بِالشَّهَوَاتِ",
+  "Paradise is surrounded by hardships, and the Fire is surrounded by desires.",
+  "The hard road leads home. Send this to someone who needs it."
+ ]
+}

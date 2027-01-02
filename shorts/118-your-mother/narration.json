@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "He asked one question, and got the same answer three times.",
+  "A man asked the Prophet, peace be upon him: who most deserves my good company?",
+  "He said: your mother. Then who? Your mother. Then who?",
+  "ثُمَّ أُمُّكَ",
+  "Then your mother. Only after that: your father.",
+  "Call her today, or pray for her. Full movie, link below."
+ ]
+}

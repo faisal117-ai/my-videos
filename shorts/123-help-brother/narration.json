@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Want Allah to help you? The Prophet, peace be upon him, gave one condition.",
+  "Whoever relieves a believer's distress in this world, Allah relieves his distress on the Day of Judgement.",
+  "And he said:",
+  "وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ",
+  "Allah helps His servant, as long as the servant helps his brother.",
+  "Help someone today. Send this to someone who needs it."
+ ]
+}

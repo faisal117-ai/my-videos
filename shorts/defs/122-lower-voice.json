@@ -1,0 +1,90 @@
+{
+ "id": "122-lower-voice",
+ "v2": true,
+ "lines": [
+  "Luqman's advice to his son ends with a warning about donkeys.",
+  "He said: do not turn your cheek from people in pride, and do not walk the earth arrogantly.",
+  "Be moderate in your pace, and lower your voice.",
+  "إِنَّ أَنْكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ",
+  "Indeed, the most disagreeable of sounds is the voice of donkeys. Loud is not strong.",
+  "Humble steps, a gentle voice. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "A father’s advice… with a warning about DONKEYS.",
+   "ur": "باپ کی نصیحت… اور گدھوں کی مثال",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“Don’t turn your cheek from people.”",
+   "ur": "لوگوں سے منہ پھیر کر بات نہ کر",
+   "size": 92,
+   "ref": "Luqman 31:18"
+  },
+  {
+   "text": "“Lower your voice.”",
+   "ur": "اپنی آواز پست رکھ",
+   "size": 110,
+   "ref": "Luqman 31:19"
+  },
+  {
+   "q": "31:19",
+   "ar_words": [
+    7,
+    11
+   ],
+   "en": "indeed, the most disagreeable of sounds is the voice of donkeys",
+   "ref": "Luqman 31:19",
+   "ur_a": [
+    "سب آوازوں",
+    "آواز ہوتی ہے"
+   ]
+  },
+  {
+   "text": "Loud isn’t strong.",
+   "ur": "اونچی آواز طاقت نہیں",
+   "size": 110
+  },
+  {
+   "text": "Humble steps. A gentle voice.",
+   "ur": "عاجز قدم، نرم آواز",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "Close-up of a grey donkey braying loudly with its mouth wide open in a narrow ancient village lane, dust in golden light. No people.",
+   "s2": "A quiet ancient courtyard at golden hour with an olive tree and a low stone bench. Nobody there.",
+   "s3": "Calm footprints walking in a straight line across smooth sand at sunset. Nobody there.",
+   "s4": "A quiet ancient village at dusk, lamps glowing in small windows, peaceful. Nobody there.",
+   "s5": "A single white feather floating gently in the air above still water, soft morning light.",
+   "s6": "Sunlight streaming through olive tree leaves, soft and gentle. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.45,
+  "2": 0.45,
+  "3": 0.5,
+  "4": 0.45,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3,
+ "clips": {
+  "s1": "The donkey tosses its head and brays, its ears flicking, dust drifting in the light; slow push-in; no people appear."
+ }
+}

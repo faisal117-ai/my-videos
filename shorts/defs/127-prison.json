@@ -1,0 +1,78 @@
+{
+ "id": "127-prison",
+ "v2": true,
+ "lines": [
+  "Feel trapped? This world was never meant to feel like home.",
+  "The bills. The pain. The people who leave. The prayers that feel unanswered.",
+  "The Prophet, peace be upon him, said:",
+  "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ",
+  "The world is a prison for the believer, and a paradise for the disbeliever.",
+  "A prison ends. Your home is waiting. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Feel TRAPPED? This was never home.",
+   "ur": "قید محسوس ہوتی ہے؟ یہ گھر کبھی تھا ہی نہیں",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "The bills. The pain.",
+   "ur": "بل، درد",
+   "size": 104
+  },
+  {
+   "text": "The Prophet ﷺ said:",
+   "ur": "نبی کریم ﷺ نے فرمایا",
+   "size": 104,
+   "ref": "Sahih Muslim 2956"
+  },
+  {
+   "arabic": "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ",
+   "translation": "The world is a prison for the believer and a paradise for the disbeliever",
+   "ref": "Sahih Muslim 2956"
+  },
+  {
+   "text": "A prison ENDS.",
+   "ur": "قید ختم ہو جاتی ہے",
+   "size": 110
+  },
+  {
+   "text": "Your home is waiting.",
+   "ur": "آپ کا گھر منتظر ہے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+  "scenes": {
+   "s1": "Close-up of an ordinary young South Asian woman in a hijab looking out through an old window with iron bars, sad eyes, soft grey light, emotional.",
+   "s2": "An empty chair at a small table with a pile of unpaid bills under a dim lamp. Nobody there.",
+   "s3": "An old open book on a wooden desk lit by an oil lamp at night. Nobody there.",
+   "s4": "An old iron gate swinging open onto a bright green garden full of light. Nobody there.",
+   "s5": "A wooden door opening onto dazzling sunlight and a river beyond. Nobody there.",
+   "s6": "A lush paradise garden with a clear river, fruit trees and soft golden light. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.45,
+  "2": 0.45,
+  "3": 0.5,
+  "4": 0.45,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

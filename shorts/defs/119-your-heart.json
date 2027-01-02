@@ -1,0 +1,79 @@
+{
+ "id": "119-your-heart",
+ "v2": true,
+ "lines": [
+  "Allah doesn't look at your face, or your bank account.",
+  "You hate the mirror. You compare your life with everyone's. You feel you're not enough.",
+  "The Prophet, peace be upon him, said: Allah does not look at your forms or your wealth,",
+  "وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+  "but He looks at your hearts and your deeds.",
+  "Fix what He sees. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "Allah doesn’t look at your FACE.",
+   "ur": "اللہ آپ کے چہرے کو نہیں دیکھتا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Comparing your life with everyone’s?",
+   "ur": "اپنی زندگی کا سب سے موازنہ؟",
+   "size": 92
+  },
+  {
+   "text": "Not your forms. Not your wealth.",
+   "ur": "نہ صورتیں، نہ مال",
+   "size": 96,
+   "ref": "Sahih Muslim 2564"
+  },
+  {
+   "arabic": "وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+   "translation": "But He looks at your hearts and your deeds",
+   "ref": "Sahih Muslim 2564"
+  },
+  {
+   "text": "Your HEART. Your deeds.",
+   "ur": "آپ کا دل، آپ کے اعمال",
+   "size": 104,
+   "ref": "Sahih Muslim 2564"
+  },
+  {
+   "text": "Fix what He sees.",
+   "ur": "وہ سنواریں جو وہ دیکھتا ہے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+  "scenes": {
+   "s1": "Close-up of an ordinary young South Asian woman in a simple hijab looking sadly at her reflection in a small mirror, a tear on her cheek, soft evening light, emotional.",
+   "s2": "A smartphone glowing in a dark bedroom on a pillow, blue light spilling across the sheets, lonely mood. Nobody visible.",
+   "s3": "An old open book on a wooden desk lit by an oil lamp, quiet night. Nobody there.",
+   "s4": "A clear glass of pure water on a windowsill with sunlight shining straight through it, sparkling. Nobody there.",
+   "s5": "A warm loaf of bread wrapped in cloth left quietly at the doorstep of a poor house at dawn. Nobody there.",
+   "s6": "Golden sunrise over green hills and a calm winding river, peaceful and hopeful. Completely empty landscape: no people, no figures anywhere."
+  }
+ },
+ "pauses": {
+  "1": 0.45,
+  "2": 0.45,
+  "3": 0.5,
+  "4": 0.45,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

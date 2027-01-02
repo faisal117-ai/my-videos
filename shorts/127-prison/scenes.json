@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+ "scenes": {
+  "s1": "Close-up of an ordinary young South Asian woman in a hijab looking out through an old window with iron bars, sad eyes, soft grey light, emotional.",
+  "s2": "An empty chair at a small table with a pile of unpaid bills under a dim lamp. Nobody there.",
+  "s3": "An old open book on a wooden desk lit by an oil lamp at night. Nobody there.",
+  "s4": "An old iron gate swinging open onto a bright green garden full of light. Nobody there.",
+  "s5": "A wooden door opening onto dazzling sunlight and a river beyond. Nobody there.",
+  "s6": "A lush paradise garden with a clear river, fruit trees and soft golden light. Nobody there."
+ },
+ "aspect": "9:16"
+}

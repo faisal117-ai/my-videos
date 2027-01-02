@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+ "scenes": {
+  "s1": "Close-up of an ordinary young South Asian woman in a simple hijab looking sadly at her reflection in a small mirror, a tear on her cheek, soft evening light, emotional.",
+  "s2": "A smartphone glowing in a dark bedroom on a pillow, blue light spilling across the sheets, lonely mood. Nobody visible.",
+  "s3": "An old open book on a wooden desk lit by an oil lamp, quiet night. Nobody there.",
+  "s4": "A clear glass of pure water on a windowsill with sunlight shining straight through it, sparkling. Nobody there.",
+  "s5": "A warm loaf of bread wrapped in cloth left quietly at the doorstep of a poor house at dawn. Nobody there.",
+  "s6": "Golden sunrise over green hills and a calm winding river, peaceful and hopeful. Completely empty landscape: no people, no figures anywhere."
+ },
+ "aspect": "9:16"
+}

@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "They built the most important house on earth, and still feared it wouldn't be accepted.",
+  "Ibrahim and his son Ismail, peace be upon them, raised the foundations of the House together.",
+  "Stone by stone, they prayed:",
+  "رَبَّنَا تَقَبَّلْ مِنَّا",
+  "Our Lord, accept this from us. Indeed You are the Hearing, the Knowing.",
+  "Do your best, then ask Allah to accept it. Full movie, link below."
+ ]
+}

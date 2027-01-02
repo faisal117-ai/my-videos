@@ -1,0 +1,83 @@
+{
+ "id": "118-your-mother",
+ "v2": true,
+ "lines": [
+  "He asked one question, and got the same answer three times.",
+  "A man asked the Prophet, peace be upon him: who most deserves my good company?",
+  "He said: your mother. Then who? Your mother. Then who?",
+  "ثُمَّ أُمُّكَ",
+  "Then your mother. Only after that: your father.",
+  "Call her today, or pray for her. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "1 question. The SAME answer, 3 times.",
+   "ur": "ایک سوال، تین بار ایک ہی جواب",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "“Who most deserves my good company?”",
+   "ur": "میرے حسنِ سلوک کا سب سے زیادہ حق دار کون؟",
+   "size": 92,
+   "ref": "Sahih al-Bukhari 5971"
+  },
+  {
+   "text": "“Your mother.” Then who?",
+   "ur": "تمہاری ماں۔ پھر کون؟",
+   "size": 100,
+   "ref": "Sahih al-Bukhari 5971"
+  },
+  {
+   "arabic": "ثُمَّ أُمُّكَ",
+   "translation": "Then your mother",
+   "ref": "Sahih al-Bukhari 5971"
+  },
+  {
+   "text": "Only then: your FATHER.",
+   "ur": "پھر تمہارا باپ",
+   "size": 100,
+   "ref": "Sahih al-Bukhari 5971"
+  },
+  {
+   "text": "Call her today.",
+   "ur": "آج انہیں فون کریں",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+  "scenes": {
+   "s1": "Close-up of an elderly South Asian mother in a soft white dupatta, gentle wrinkled face, warm eyes glistening with tears and a small loving smile, warm window light, emotional.",
+   "s2": "An empty ancient courtyard with date palms and a simple mud-brick wall in soft morning light. Completely empty: no people, no figures, no silhouettes anywhere.",
+   "s3": "A worn wooden rocking chair with a folded woollen shawl on it by a sunny window, a cup of tea on the sill. Nobody there.",
+   "s4": "A small oil lamp glowing on a wooden shelf beside a folded prayer mat at dusk, warm and tender. Nobody there.",
+   "s5": "A pair of old brown leather men's shoes placed neatly beside a pair of old women's sandals at a home's doorway, morning light. Nobody there.",
+   "s6": "A mobile phone lying on a wooden table beside a steaming cup of chai in morning sunlight, screen dark. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3,
+ "clips": {
+  "s1": "The mother blinks slowly and a tear rolls down her cheek as she smiles softly; gentle light; slow push-in."
+ }
+}

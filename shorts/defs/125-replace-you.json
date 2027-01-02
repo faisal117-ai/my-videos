@@ -1,0 +1,78 @@
+{
+ "id": "125-replace-you",
+ "v2": true,
+ "lines": [
+  "If you never sinned, Allah would replace you.",
+  "You think your sins have shut the door. That Allah is done with you.",
+  "The Prophet, peace be upon him, said: if you did not sin, Allah would bring a people who sin,",
+  "فَيَسْتَغْفِرُونَ اللَّهَ فَيَغْفِرُ لَهُمْ",
+  "then they seek Allah's forgiveness, and He forgives them.",
+  "He loves the one who returns. Send this to someone who needs it."
+ ],
+ "beats": [
+  {
+   "text": "If you never sinned, Allah would REPLACE you.",
+   "ur": "اگر تم گناہ نہ کرتے تو اللہ تمہیں بدل دیتا",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Think He’s done with you?",
+   "ur": "سمجھتے ہیں وہ آپ سے ناراض ہو چکا؟",
+   "size": 96
+  },
+  {
+   "text": "“…a people who sin…”",
+   "ur": "ایسے لوگ جو گناہ کریں",
+   "size": 104,
+   "ref": "Sahih Muslim 2749"
+  },
+  {
+   "arabic": "فَيَسْتَغْفِرُونَ اللَّهَ فَيَغْفِرُ لَهُمْ",
+   "translation": "Then they seek Allah’s forgiveness, and He forgives them",
+   "ref": "Sahih Muslim 2749"
+  },
+  {
+   "text": "He waits for you to RETURN.",
+   "ur": "وہ آپ کے لوٹنے کا منتظر ہے",
+   "size": 100
+  },
+  {
+   "text": "He loves the one who returns.",
+   "ur": "وہ لوٹنے والے کو پسند کرتا ہے",
+   "follow": "Send this to someone who needs it",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+  "scenes": {
+   "s1": "Close-up of an ordinary young South Asian man sitting alone at night, head lowered, a tear falling, lit by a faint streetlight through a window, emotional.",
+   "s2": "Rain streaming down a dark window pane at night, blurred city lights behind the glass, close-up. Completely empty: no people, no figures anywhere.",
+   "s3": "An old open book on a wooden desk lit by an oil lamp at night. Nobody there.",
+   "s4": "Dawn breaking over a dark open sea, the first golden light on the waves, wide seascape. Completely empty: no people, no figures, no silhouettes anywhere.",
+   "s5": "Rain washing a dusty window clean, sunlight breaking through behind it. Nobody there.",
+   "s6": "A green field at sunrise after rain, dew sparkling, a rainbow. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.25,
+  "2": 0.25,
+  "3": 0.3,
+  "4": 0.25,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3
+}

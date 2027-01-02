@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. Only the one ordinary person described where a person is described; otherwise nobody. No angels, no wings, no glowing or supernatural figures, no religious figures.",
+ "scenes": {
+  "s1": "Close-up of an ordinary worried middle-aged South Asian man at a small desk at night, hand on his forehead, papers and bills in front of him, lamp light, emotional.",
+  "s2": "Two cups of chai shared on a doorstep step at dusk, warm light from the open door. Nobody there.",
+  "s3": "An old open book on a wooden desk lit by an oil lamp at night. Nobody there.",
+  "s4": "An old stone bridge over a river at sunrise connecting two banks, mist on the water. Nobody there.",
+  "s5": "A sack of rice and a basket of fruit left at the door of a humble house at dawn. Nobody there.",
+  "s6": "Sunrise over the rooftops of a South Asian city, golden light on many homes, seen from high above. Completely empty rooftops: no people, no figures anywhere."
+ },
+ "aspect": "9:16"
+}

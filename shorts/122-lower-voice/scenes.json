@@ -1,0 +1,14 @@
+{
+ "look": "photoreal",
+ "light": "free",
+ "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+ "scenes": {
+  "s1": "Close-up of a grey donkey braying loudly with its mouth wide open in a narrow ancient village lane, dust in golden light. No people.",
+  "s2": "A quiet ancient courtyard at golden hour with an olive tree and a low stone bench. Nobody there.",
+  "s3": "Calm footprints walking in a straight line across smooth sand at sunset. Nobody there.",
+  "s4": "A quiet ancient village at dusk, lamps glowing in small windows, peaceful. Nobody there.",
+  "s5": "A single white feather floating gently in the air above still water, soft morning light.",
+  "s6": "Sunlight streaming through olive tree leaves, soft and gentle. Nobody there."
+ },
+ "aspect": "9:16"
+}

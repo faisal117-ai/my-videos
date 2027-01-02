@@ -1,0 +1,21 @@
+{
+ "lead": 0.3,
+ "eleven": {
+  "voice_id": "IRHApOXLvnW57QJPQH2P",
+  "model_id": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true
+  }
+ },
+ "lines": [
+  "Feel trapped? This world was never meant to feel like home.",
+  "The bills. The pain. The people who leave. The prayers that feel unanswered.",
+  "The Prophet, peace be upon him, said:",
+  "الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ",
+  "The world is a prison for the believer, and a paradise for the disbeliever.",
+  "A prison ends. Your home is waiting. Send this to someone who needs it."
+ ]
+}

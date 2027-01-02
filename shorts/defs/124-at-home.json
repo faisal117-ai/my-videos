@@ -1,0 +1,82 @@
+{
+ "id": "124-at-home",
+ "v2": true,
+ "lines": [
+  "His wife was asked what the Prophet, peace be upon him, did at home.",
+  "Not in the mosque. Not leading the people. At home, with his family.",
+  "Aisha, may Allah be pleased with her, said:",
+  "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ",
+  "He used to serve his family. And when the time for prayer came, he went out to pray.",
+  "Help at home. It's the Sunnah of the Prophet, peace be upon him. Full movie, link below."
+ ],
+ "beats": [
+  {
+   "text": "What did the Prophet ﷺ do at HOME?",
+   "ur": "نبی کریم ﷺ گھر میں کیا کرتے تھے؟",
+   "hook": true,
+   "reveal": false,
+   "split_hook": true
+  },
+  {
+   "text": "Not in the mosque. At HOME.",
+   "ur": "مسجد میں نہیں، گھر میں",
+   "size": 100
+  },
+  {
+   "text": "Aisha (RA) said:",
+   "ur": "حضرت عائشہؓ نے فرمایا",
+   "size": 104,
+   "ref": "Sahih al-Bukhari 676"
+  },
+  {
+   "arabic": "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ",
+   "translation": "He used to be in the service of his family",
+   "ref": "Sahih al-Bukhari 676"
+  },
+  {
+   "text": "He served his FAMILY.",
+   "ur": "وہ اپنے گھر والوں کی خدمت کرتے",
+   "size": 104,
+   "ref": "Sahih al-Bukhari 676"
+  },
+  {
+   "text": "Help at home. It’s Sunnah.",
+   "ur": "گھر میں ہاتھ بٹائیں، یہ سنت ہے",
+   "follow": "Full movie, link below",
+   "stay": true
+  }
+ ],
+ "photos": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "scenes": {
+  "look": "photoreal",
+  "light": "free",
+  "style": "Vertical 9:16, keep the top third fairly simple (text sits there), the subject in the lower two thirds. No text, no letters. Vivid rich colours, strong contrast. ABSOLUTELY NO PEOPLE, no human figure, no hands, no silhouettes anywhere.",
+  "scenes": {
+   "s1": "A simple ancient mud-brick home in Madinah at morning with a palm-fibre mat, a clay water jug and a small oil lamp, warm light through the doorway. Nobody there.",
+   "s2": "A humble ancient room with a low palm-wood door, a broom of palm fronds leaning by the wall, soft light. Nobody there.",
+   "s3": "Dates on a simple clay plate beside a wooden bowl of milk on a palm mat. Nobody there.",
+   "s4": "A goat tethered in the yard of a simple ancient mud house in soft morning light. No people.",
+   "s5": "An old leather sandal with a fresh stitched repair and a needle and thread beside it on a palm mat. Nobody there.",
+   "s6": "A modern family kitchen at evening with washed dishes drying on a rack and warm light. Nobody there."
+  }
+ },
+ "pauses": {
+  "1": 0.45,
+  "2": 0.45,
+  "3": 0.5,
+  "4": 0.45,
+  "5": 0.3
+ },
+ "turn": 3,
+ "hum": 3,
+ "clips": {
+  "s1": "Morning light slowly spreads across the palm mat and the lamp flame flickers; slow push-in; the room stays empty apart from this motion."
+ }
+}
