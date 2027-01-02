@@ -769,3 +769,4 @@ A new session can recreate these for itself (send_later / create_trigger) and de
 - 1 Jan 11:10Z safety check: Short 113 1FQLkgFY6DU checked, in csh.
 - 1 Jan 15:47Z Shorts follow-up: 112 (psh) + 113 (csh) public, in playlists; no film today; 114/115 + Adam film scheduled for 2 Jan. Checklist = same as the 13:10/16:10 messages.
 - 2 Jan 08:10Z safety check: Short 114 ipuZSCSg_10 checked, in hsh. After Meraj goes live 3 Jan, user may switch its Related video to 7aJrQFnfaRA.
+- 2 Jan channel watch: subs 375 (+2), views +592. Half a Date 404 day 1; 13:00 Maryam 107. Nuh UR dropped 40/d → 5/d (143 total; the suggested push ended, as Yunus did after ~3 days). Still no Shorts after today; waiting for user's Gemini top-up + 13:00 plan OK.
